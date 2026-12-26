@@ -12711,13 +12711,6 @@
     number: '0084'
     year: '2011'
     letter: E
-    sub_year: B
-  :file: data/astm-e0084-11b.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '0084'
-    year: '2011'
-    letter: E
     sub_year: C
   :file: data/astm-e0084-11c.yaml
 - :id:
@@ -21313,12 +21306,6 @@
     number: '0125'
     year: '2011'
     letter: C
-  :file: data/astm-c0125-11.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '0125'
-    year: '2011'
-    letter: C
     sub_year: A
   :file: data/astm-c0125-11a.yaml
 - :id:
@@ -21557,12 +21544,6 @@
     year: '2010'
     letter: C
   :file: data/astm-c0126-10.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '0126'
-    year: '2011'
-    letter: C
-  :file: data/astm-c0126-11.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0126'
@@ -31122,6 +31103,12 @@
   :file: data/astm-g0180.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0180'
+    year: '2003'
+    letter: E
+  :file: data/astm-e0180-03.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0181'
     year: '2000'
     letter: A
@@ -38820,6 +38807,12 @@
   :file: data/astm-g0228.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0228'
+    year: '2006'
+    letter: E
+  :file: data/astm-e0228-06.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0229'
     year: '2012'
     letter: A
@@ -43851,6 +43844,12 @@
   :file: data/astm-e0259.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0259'
+    year: '2006'
+    letter: E
+  :file: data/astm-e0259-06.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0260'
     year: '1947'
     letter: A
@@ -47056,6 +47055,12 @@
     number: '0284'
     letter: E
   :file: data/astm-e0284.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0284'
+    year: '2008'
+    letter: E
+  :file: data/astm-e0284-08.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0285'
@@ -70519,12 +70524,6 @@
 - :id:
     _type: pubid:astm:standard
     number: '0456'
-    year: '2011'
-    letter: B
-  :file: data/astm-b0456-11.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '0456'
     edition: '01'
     year: '2011'
     letter: B
@@ -77656,12 +77655,6 @@
     year: '2004'
     letter: D
   :file: data/astm-d0494-04.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '0494'
-    year: '2011'
-    letter: D
-  :file: data/astm-d0494-11.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0494'
@@ -104750,12 +104743,6 @@
 - :id:
     _type: pubid:astm:standard
     number: '0659'
-    year: '2014'
-    letter: E
-  :file: data/astm-e0659-14.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '0659'
     year: '2015'
     letter: E
   :file: data/astm-e0659-15.yaml
@@ -130144,12 +130131,6 @@
 - :id:
     _type: pubid:astm:standard
     number: '0830'
-    year: '2011'
-    letter: B
-  :file: data/astm-b0830-11.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '0830'
     year: '2018'
     letter: B
   :file: data/astm-b0830-18.yaml
@@ -131750,6 +131731,12 @@
     number: '0839'
     letter: F
   :file: data/astm-f0839.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0839'
+    year: '2005'
+    letter: E
+  :file: data/astm-e0839-05.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0840'
@@ -136175,6 +136162,12 @@
   :file: data/astm-f0865.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0865'
+    year: '2003'
+    letter: E
+  :file: data/astm-e0865-03.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0866'
     year: '2001'
     letter: A
@@ -138670,12 +138663,6 @@
     year: '2003'
     letter: B
   :file: data/astm-b0880-03.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '0880'
-    year: '2014'
-    letter: B
-  :file: data/astm-b0880-14.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0880'
@@ -144414,13 +144401,6 @@
 - :id:
     _type: pubid:astm:standard
     number: '0910'
-    year: '2013'
-    letter: D
-    sub_year: A
-  :file: data/astm-d0910-13a.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '0910'
     year: '2014'
     letter: D
   :file: data/astm-d0910-14.yaml
@@ -147540,6 +147520,12 @@
   :file: data/astm-f0927.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0927'
+    year: '2005'
+    letter: E
+  :file: data/astm-e0927-05.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0928'
     year: '2000'
     letter: A
@@ -150180,12 +150166,6 @@
     year: '2006'
     letter: B
   :file: data/astm-b0944-06.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '0944'
-    year: '2011'
-    letter: B
-  :file: data/astm-b0944-11.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0944'
@@ -155161,6 +155141,12 @@
   :file: data/astm-f0968.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0968'
+    year: '2002'
+    letter: E
+  :file: data/astm-e0968-02.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0969'
     year: '1997'
     letter: A
@@ -157648,6 +157634,12 @@
     number: '0981'
     letter: F
   :file: data/astm-f0981.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0981'
+    year: '2004'
+    letter: E
+  :file: data/astm-e0981-04.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0982'
@@ -161320,12 +161312,6 @@
     year: '2013'
     letter: F
   :file: data/astm-f1002-13.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '1002'
-    year: '2014'
-    letter: F
-  :file: data/astm-f1002-14.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1002'
@@ -180320,12 +180306,6 @@
 - :id:
     _type: pubid:astm:standard
     number: '1160'
-    year: '2013'
-    letter: D
-  :file: data/astm-d1160-13.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '1160'
     year: '2015'
     letter: D
   :file: data/astm-d1160-15.yaml
@@ -183289,12 +183269,6 @@
     year: '2009'
     letter: C
   :file: data/astm-c1193-09.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '1193'
-    year: '2011'
-    letter: C
-  :file: data/astm-c1193-11.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1193'
@@ -187214,6 +187188,12 @@
   :file: data/astm-f1233.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '1233'
+    year: '2006'
+    letter: E
+  :file: data/astm-e1233-06.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '1234'
     year: '2011'
     letter: C
@@ -190870,12 +190850,6 @@
     year: '2010'
     letter: C
   :file: data/astm-c1272-10.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '1272'
-    year: '2011'
-    letter: C
-  :file: data/astm-c1272-11.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1272'
@@ -211218,12 +211192,6 @@
 - :id:
     _type: pubid:astm:standard
     number: '1481'
-    year: '2011'
-    letter: C
-  :file: data/astm-c1481-11.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '1481'
     year: '2012'
     letter: C
   :file: data/astm-c1481-12.yaml
@@ -212058,6 +212026,12 @@
     number: '1488'
     letter: F
   :file: data/astm-f1488.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '1488'
+    year: '2008'
+    letter: E
+  :file: data/astm-e1488-08.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1489'
@@ -216558,6 +216532,12 @@
   :file: data/astm-f1528.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '1528'
+    year: '2006'
+    letter: E
+  :file: data/astm-e1528-06.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '1529'
     year: '2002'
     letter: C
@@ -219780,6 +219760,12 @@
     number: '1559'
     letter: F
   :file: data/astm-f1559.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '1559'
+    year: '2003'
+    letter: E
+  :file: data/astm-e1559-03.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1560'
@@ -229465,13 +229451,6 @@
 - :id:
     _type: pubid:astm:standard
     number: '1656'
-    year: '2011'
-    letter: E
-    dual_m: true
-  :file: data/astm-e1656-e1656m-11.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '1656'
     letter: E
     dual_m: true
   :file: data/astm-e1656-e1656m.yaml
@@ -229674,6 +229653,12 @@
     number: '1659'
     letter: F
   :file: data/astm-f1659.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '1659'
+    year: '2005'
+    letter: E
+  :file: data/astm-e1659-05.yaml
 - :id:
     _type: pubid:astm:standard
     number: '166'
@@ -230487,13 +230472,6 @@
     dual_m: true
     sub_year: A
   :file: data/astm-c1670-c1670m-13a.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '1670'
-    year: '2014'
-    letter: C
-    dual_m: true
-  :file: data/astm-c1670-c1670m-14.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1670'
@@ -241871,6 +241849,12 @@
   :file: data/astm-f1782.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '1782'
+    year: '2008'
+    letter: E
+  :file: data/astm-e1782-08.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '1783'
     year: '2015'
     letter: C
@@ -248601,6 +248585,12 @@
   :file: data/astm-f1850.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '1850'
+    year: '2004'
+    letter: E
+  :file: data/astm-e1850-04.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '1851'
     year: '2018'
     letter: C
@@ -250604,12 +250594,6 @@
     year: '2004'
     letter: E
   :file: data/astm-e1870-04.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '1870'
-    year: '2011'
-    letter: E
-  :file: data/astm-e1870-11.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1870'
@@ -257337,12 +257321,6 @@
     year: '2003'
     letter: D
   :file: data/astm-d1945-03.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '1945'
-    year: '2014'
-    letter: D
-  :file: data/astm-d1945-14.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1945'
@@ -264932,6 +264910,13 @@
   :file: data/astm-f2035.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2035'
+    edition: '01'
+    year: '2007'
+    letter: E
+  :file: data/astm-e2035-07e01.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2036'
     year: '2006'
     letter: D
@@ -265058,6 +265043,12 @@
     number: '2037'
     letter: F
   :file: data/astm-f2037.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2037'
+    year: '2007'
+    letter: E
+  :file: data/astm-e2037-07.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2038'
@@ -266067,6 +266058,11 @@
   :file: data/astm-f2052.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2052'
+    letter: E
+  :file: data/astm-e2052.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2053'
     year: '1999'
     letter: D
@@ -266837,6 +266833,12 @@
     number: '2062'
     letter: F
   :file: data/astm-f2062.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2062'
+    year: '2007'
+    letter: E
+  :file: data/astm-e2062-07.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2063'
@@ -267942,6 +267944,12 @@
     number: '2076'
     letter: F
   :file: data/astm-f2076.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2076'
+    year: '2005'
+    letter: E
+  :file: data/astm-e2076-05.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2077'
@@ -269315,6 +269323,12 @@
     number: '2093'
     letter: F
   :file: data/astm-f2093.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2093'
+    year: '2005'
+    letter: E
+  :file: data/astm-e2093-05.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2094'
@@ -273122,6 +273136,12 @@
   :file: data/astm-f2139.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2139'
+    year: '2005'
+    letter: E
+  :file: data/astm-e2139-05.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2140'
     year: '2003'
     letter: D
@@ -274419,12 +274439,6 @@
 - :id:
     _type: pubid:astm:standard
     number: '2159'
-    year: '2014'
-    letter: F
-  :file: data/astm-f2159-14.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '2159'
     year: '2018'
     letter: F
   :file: data/astm-f2159-18.yaml
@@ -275546,12 +275560,6 @@
 - :id:
     _type: pubid:astm:standard
     number: '2170'
-    year: '2011'
-    letter: F
-  :file: data/astm-f2170-11.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '2170'
     year: '2016'
     letter: F
   :file: data/astm-f2170-16.yaml
@@ -276022,6 +276030,12 @@
     number: '2176'
     letter: F
   :file: data/astm-f2176.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2176'
+    year: '2001'
+    letter: E
+  :file: data/astm-e2176-01.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2177'
@@ -278393,12 +278407,6 @@
 - :id:
     _type: pubid:astm:standard
     number: '2209'
-    year: '2014'
-    letter: F
-  :file: data/astm-f2209-14.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '2209'
     year: '2020'
     letter: F
   :file: data/astm-f2209-20.yaml
@@ -280325,6 +280333,12 @@
   :file: data/astm-f2233.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2233'
+    year: '2003'
+    letter: F
+  :file: data/astm-f2233-03.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2234'
     year: '2000'
     letter: D
@@ -281623,6 +281637,13 @@
   :file: data/astm-f2245.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2245'
+    year: '2007'
+    letter: F
+    sub_year: A
+  :file: data/astm-f2245-07a.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2246'
     letter: D
   :file: data/astm-d2246.yaml
@@ -281962,6 +281983,12 @@
     number: '2249'
     letter: F
   :file: data/astm-f2249.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2249'
+    year: '2003'
+    letter: F
+  :file: data/astm-f2249-03.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2250'
@@ -283460,6 +283487,12 @@
   :file: data/astm-f2269.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2269'
+    year: '2003'
+    letter: F
+  :file: data/astm-f2269-03.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2270'
     year: '2004'
     letter: D
@@ -284431,6 +284464,12 @@
   :file: data/astm-f2281.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2281'
+    year: '2008'
+    letter: E
+  :file: data/astm-e2281-08.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2282'
     year: '1999'
     letter: D
@@ -284619,6 +284658,12 @@
     number: '2285'
     letter: F
   :file: data/astm-f2285.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2285'
+    year: '2008'
+    letter: E
+  :file: data/astm-e2285-08.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2286'
@@ -286280,6 +286325,12 @@
   :file: data/astm-e2310.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2310'
+    year: '2004'
+    letter: E
+  :file: data/astm-e2310-04.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2311'
     letter: D
   :file: data/astm-d2311.yaml
@@ -286550,6 +286601,12 @@
   :file: data/astm-f2315.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2315'
+    year: '2003'
+    letter: F
+  :file: data/astm-f2315-03.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2316'
     letter: D
   :file: data/astm-d2316.yaml
@@ -286723,6 +286780,12 @@
     number: '2318'
     letter: F
   :file: data/astm-f2318.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2318'
+    year: '2004'
+    letter: F
+  :file: data/astm-f2318-04.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2319'
@@ -289864,6 +289927,12 @@
   :file: data/astm-f2369.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2369'
+    year: '2005'
+    letter: E
+  :file: data/astm-e2369-05.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '237'
     year: '1967'
     letter: A
@@ -290649,6 +290718,12 @@
   :file: data/astm-f2381.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2381'
+    year: '2004'
+    letter: F
+  :file: data/astm-f2381-04.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2382'
     letter: D
   :file: data/astm-d2382.yaml
@@ -290700,6 +290775,12 @@
     number: '2382'
     letter: F
   :file: data/astm-f2382.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2382'
+    year: '2004'
+    letter: E
+  :file: data/astm-e2382-04.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2383'
@@ -293975,6 +294056,12 @@
   :file: data/astm-f2433.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2433'
+    year: '2005'
+    letter: F
+  :file: data/astm-f2433-05.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2434'
     year: '2019'
     letter: D
@@ -294020,12 +294107,6 @@
     year: '2009'
     letter: F
   :file: data/astm-f2434-09.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '2434'
-    year: '2014'
-    letter: F
-  :file: data/astm-f2434-14.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2434'
@@ -297856,6 +297937,12 @@
   :file: data/astm-f2501.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2501'
+    year: '2006'
+    letter: F
+  :file: data/astm-f2501-06.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2502'
     year: '2004'
     letter: D
@@ -298430,6 +298517,13 @@
     number: '2511'
     letter: F
   :file: data/astm-f2511.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2511'
+    edition: '01'
+    year: '2005'
+    letter: F
+  :file: data/astm-f2511-05e01.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2512'
@@ -299460,6 +299554,12 @@
   :file: data/astm-f2524.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2524'
+    year: '2006'
+    letter: F
+  :file: data/astm-f2524-06.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2525'
     year: '2013'
     letter: D
@@ -299595,6 +299695,12 @@
     number: '2528'
     letter: F
   :file: data/astm-f2528.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2528'
+    year: '2006'
+    letter: F
+  :file: data/astm-f2528-06.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2529'
@@ -299851,6 +299957,12 @@
     number: '2533'
     letter: F
   :file: data/astm-f2533.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2533'
+    year: '2007'
+    letter: F
+  :file: data/astm-f2533-07.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2534'
@@ -301306,6 +301418,13 @@
     letter: F
     dual_m: true
   :file: data/astm-f2562-f2562m.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2562'
+    year: '2008'
+    letter: F
+    dual_m: true
+  :file: data/astm-f2562-f2562m-08.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2563'
@@ -303876,6 +303995,12 @@
   :file: data/astm-f2601.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2601'
+    year: '2007'
+    letter: F
+  :file: data/astm-f2601-07.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2602'
     letter: D
   :file: data/astm-d2602.yaml
@@ -304499,6 +304624,12 @@
     number: '2613'
     letter: F
   :file: data/astm-f2613.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2613'
+    year: '2007'
+    letter: F
+  :file: data/astm-f2613-07.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2614'
@@ -305203,6 +305334,12 @@
     number: '2623'
     letter: F
   :file: data/astm-f2623.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2623'
+    year: '2008'
+    letter: F
+  :file: data/astm-f2623-08.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2624'
@@ -306096,6 +306233,12 @@
     number: '2638'
     letter: F
   :file: data/astm-f2638.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2638'
+    year: '2007'
+    letter: F
+  :file: data/astm-f2638-07.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2639'
@@ -307789,6 +307932,12 @@
   :file: data/astm-f2661.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2661'
+    year: '2007'
+    letter: F
+  :file: data/astm-f2661-07.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2662'
     year: '1996'
     letter: D
@@ -309065,6 +309214,12 @@
   :file: data/astm-f2682.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2682'
+    year: '2007'
+    letter: F
+  :file: data/astm-f2682-07.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2683'
     year: '2004'
     letter: D
@@ -309230,6 +309385,12 @@
     number: '2684'
     letter: F
   :file: data/astm-f2684.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2684'
+    year: '2007'
+    letter: F
+  :file: data/astm-f2684-07.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2685'
@@ -323428,12 +323589,6 @@
 - :id:
     _type: pubid:astm:standard
     number: '2913'
-    year: '2014'
-    letter: D
-  :file: data/astm-d2913-14.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '2913'
     year: '2020'
     letter: D
   :file: data/astm-d2913-20.yaml
@@ -335021,12 +335176,6 @@
 - :id:
     _type: pubid:astm:standard
     number: '3103'
-    year: '2014'
-    letter: F
-  :file: data/astm-f3103-14.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '3103'
     letter: F
   :file: data/astm-f3103.yaml
 - :id:
@@ -344593,12 +344742,6 @@
     year: '2006'
     letter: D
   :file: data/astm-d3262-06.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '3262'
-    year: '2011'
-    letter: D
-  :file: data/astm-d3262-11.yaml
 - :id:
     _type: pubid:astm:standard
     number: '3262'
@@ -356871,12 +357014,6 @@
     year: '2006'
     letter: D
   :file: data/astm-d3517-06.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '3517'
-    year: '2011'
-    letter: D
-  :file: data/astm-d3517-11.yaml
 - :id:
     _type: pubid:astm:standard
     number: '3517'
@@ -388670,11 +388807,6 @@
   :file: data/astm-d4721-12.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '4721'
-    letter: D
-  :file: data/astm-d4721.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '4723'
     year: '2007'
     letter: D
@@ -389179,11 +389311,6 @@
     year: '1998'
     letter: D
   :file: data/astm-d4734-98.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '4734'
-    letter: D
-  :file: data/astm-d4734.yaml
 - :id:
     _type: pubid:astm:standard
     number: '4735'
@@ -390429,11 +390556,6 @@
   :file: data/astm-d4776-d4776m.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '4776'
-    letter: D
-  :file: data/astm-d4776.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '4778'
     year: '2005'
     letter: D
@@ -391618,11 +391740,6 @@
   :file: data/astm-d4812-99.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '4812'
-    letter: D
-  :file: data/astm-d4812.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '4814'
     year: '2000'
     letter: D
@@ -392537,11 +392654,6 @@
   :file: data/astm-d4835-08.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '4835'
-    letter: D
-  :file: data/astm-d4835.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '4836'
     year: '2004'
     letter: D
@@ -392623,11 +392735,6 @@
     number: '4842'
     letter: D
   :file: data/astm-d4842.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '4843'
-    letter: D
-  :file: data/astm-d4843.yaml
 - :id:
     _type: pubid:astm:standard
     number: '4844'
@@ -393269,11 +393376,6 @@
     year: '1998'
     letter: D
   :file: data/astm-d4865-98.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '4865'
-    letter: D
-  :file: data/astm-d4865.yaml
 - :id:
     _type: pubid:astm:standard
     number: '4866'
@@ -394489,11 +394591,6 @@
   :file: data/astm-d4913-00.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '4913'
-    letter: D
-  :file: data/astm-d4913.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '4914'
     year: '2008'
     letter: D
@@ -395048,11 +395145,6 @@
     year: '1996'
     letter: D
   :file: data/astm-d4937-96e01.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '4937'
-    letter: D
-  :file: data/astm-d4937.yaml
 - :id:
     _type: pubid:astm:standard
     number: '4938'
@@ -396734,11 +396826,6 @@
     year: '1995'
     letter: D
   :file: data/astm-d4998-95.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '4998'
-    letter: D
-  :file: data/astm-d4998.yaml
 - :id:
     _type: pubid:astm:standard
     number: '4999'
@@ -398607,11 +398694,6 @@
   :file: data/astm-d5069-d5069m.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5069'
-    letter: D
-  :file: data/astm-d5069.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5070'
     letter: D
   :file: data/astm-d5070.yaml
@@ -398809,11 +398891,6 @@
   :file: data/astm-d5081-d5081m.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5081'
-    letter: D
-  :file: data/astm-d5081.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5082'
     year: '1999'
     letter: D
@@ -398938,11 +399015,6 @@
     year: '1995'
     letter: D
   :file: data/astm-d5085-95.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5085'
-    letter: D
-  :file: data/astm-d5085.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5086'
@@ -399844,11 +399916,6 @@
   :file: data/astm-d5128.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5129'
-    letter: D
-  :file: data/astm-d5129.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5130'
     letter: D
   :file: data/astm-d5130.yaml
@@ -400115,11 +400182,6 @@
     year: '2024'
     letter: D
   :file: data/astm-d5136-24.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5136'
-    letter: D
-  :file: data/astm-d5136.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5137'
@@ -400526,11 +400588,6 @@
     year: '2024'
     letter: D
   :file: data/astm-d5150-24.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5150'
-    letter: D
-  :file: data/astm-d5150.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5151'
@@ -401708,12 +401765,6 @@
   :file: data/astm-d5192.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5193'
-    letter: D
-    dual_m: true
-  :file: data/astm-d5193-d5193m.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5194'
     year: '2004'
     letter: D
@@ -401770,11 +401821,6 @@
   :file: data/astm-d5194-96.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5194'
-    letter: D
-  :file: data/astm-d5194.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5195'
     year: '2002'
     letter: D
@@ -401810,11 +401856,6 @@
     year: '1926'
     letter: D
   :file: data/astm-d5195-26.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5195'
-    letter: D
-  :file: data/astm-d5195.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5196'
@@ -403441,11 +403482,6 @@
   :file: data/astm-d5254-d5254m.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5254'
-    letter: D
-  :file: data/astm-d5254.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5255'
     year: '2001'
     letter: D
@@ -403544,11 +403580,6 @@
     year: '2022'
     letter: D
   :file: data/astm-d5258-22.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5258'
-    letter: D
-  :file: data/astm-d5258.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5259'
@@ -403838,11 +403869,6 @@
   :file: data/astm-d5270-d5270m.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5270'
-    letter: D
-  :file: data/astm-d5270.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5271'
     year: '2002'
     letter: D
@@ -403963,11 +403989,6 @@
   :file: data/astm-d5277-22.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5277'
-    letter: D
-  :file: data/astm-d5277.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5278'
     year: '2009'
     letter: D
@@ -404084,11 +404105,6 @@
     year: '2018'
     letter: D
   :file: data/astm-d5283-18.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5283'
-    letter: D
-  :file: data/astm-d5283.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5284'
@@ -405461,11 +405477,6 @@
   :file: data/astm-d5335-99.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5335'
-    letter: D
-  :file: data/astm-d5335.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5336'
     year: '2000'
     letter: D
@@ -406695,11 +406706,6 @@
   :file: data/astm-d5388.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5389'
-    letter: D
-  :file: data/astm-d5389.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5390'
     year: '2021'
     letter: D
@@ -406900,11 +406906,6 @@
     year: '2015'
     letter: D
   :file: data/astm-d5400-15.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5400'
-    letter: D
-  :file: data/astm-d5400.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5401'
@@ -407608,11 +407609,6 @@
   :file: data/astm-d5427-98.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5427'
-    letter: D
-  :file: data/astm-d5427.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5428'
     year: '2002'
     letter: D
@@ -407957,12 +407953,6 @@
     year: '2004'
     letter: D
   :file: data/astm-d5443-04.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5443'
-    year: '2014'
-    letter: D
-  :file: data/astm-d5443-14.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5443'
@@ -409095,11 +409085,6 @@
   :file: data/astm-d5470-95.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5470'
-    letter: D
-  :file: data/astm-d5470.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5471'
     edition: '01'
     year: '2004'
@@ -409924,11 +409909,6 @@
     year: '1925'
     letter: D
   :file: data/astm-d5502-25.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5502'
-    letter: D
-  :file: data/astm-d5502.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5503'
@@ -410841,11 +410821,6 @@
   :file: data/astm-d5542-16.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5542'
-    letter: D
-  :file: data/astm-d5542.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5543'
     year: '2009'
     letter: D
@@ -411175,11 +411150,6 @@
   :file: data/astm-d5560-95.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5560'
-    letter: D
-  :file: data/astm-d5560.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5562'
     year: '1995'
     letter: D
@@ -411281,11 +411251,6 @@
     year: '1995'
     letter: D
   :file: data/astm-d5568-95.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5568'
-    letter: D
-  :file: data/astm-d5568.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5569'
@@ -411871,11 +411836,6 @@
     year: '1997'
     letter: D
   :file: data/astm-d5589-97.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5589'
-    letter: D
-  :file: data/astm-d5589.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5590'
@@ -412643,11 +412603,6 @@
   :file: data/astm-d5624-94.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5624'
-    letter: D
-  :file: data/astm-d5624.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5625'
     year: '1997'
     letter: D
@@ -413328,11 +413283,6 @@
     year: '1997'
     letter: D
   :file: data/astm-d5650-97.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5650'
-    letter: D
-  :file: data/astm-d5650.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5651'
@@ -414392,11 +414342,6 @@
   :file: data/astm-d5702-95.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5702'
-    letter: D
-  :file: data/astm-d5702.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5703'
     year: '1995'
     letter: D
@@ -414959,12 +414904,6 @@
 - :id:
     _type: pubid:astm:standard
     number: '5713'
-    year: '2014'
-    letter: D
-  :file: data/astm-d5713-14.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5713'
     year: '2023'
     letter: D
   :file: data/astm-d5713-23.yaml
@@ -414985,11 +414924,6 @@
     year: '1995'
     letter: D
   :file: data/astm-d5714-95.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5714'
-    letter: D
-  :file: data/astm-d5714.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5715'
@@ -415839,11 +415773,6 @@
     year: '1998'
     letter: D
   :file: data/astm-d5752-98.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5752'
-    letter: D
-  :file: data/astm-d5752.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5753'
@@ -416815,11 +416744,6 @@
     letter: D
     dual_m: true
   :file: data/astm-d5779-d5779m.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5779'
-    letter: D
-  :file: data/astm-d5779.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5780'
@@ -417852,11 +417776,6 @@
   :file: data/astm-d5814-95.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5814'
-    letter: D
-  :file: data/astm-d5814.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5815'
     year: '1995'
     letter: D
@@ -418633,11 +418552,6 @@
   :file: data/astm-d5849-d5849m.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5849'
-    letter: D
-  :file: data/astm-d5849.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5850'
     year: '2018'
     letter: D
@@ -418665,11 +418579,6 @@
     year: '1995'
     letter: D
   :file: data/astm-d5851-95.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5851'
-    letter: D
-  :file: data/astm-d5851.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5852'
@@ -418781,11 +418690,6 @@
   :file: data/astm-d5854-96.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5854'
-    letter: D
-  :file: data/astm-d5854.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5855'
     year: '1995'
     letter: D
@@ -418810,11 +418714,6 @@
     letter: D
     dual_m: true
   :file: data/astm-d5855-d5855m.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '5855'
-    letter: D
-  :file: data/astm-d5855.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5856'
@@ -421670,11 +421569,6 @@
   :file: data/astm-d5960-97.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '5960'
-    letter: D
-  :file: data/astm-d5960.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '5961'
     year: '2001'
     letter: D
@@ -424144,11 +424038,6 @@
   :file: data/astm-d6041-97.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '6041'
-    letter: D
-  :file: data/astm-d6041.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '6042'
     year: '2004'
     letter: D
@@ -424733,11 +424622,6 @@
   :file: data/astm-d6067-d6067m.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '6067'
-    letter: D
-  :file: data/astm-d6067.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '6068'
     year: '2010'
     letter: D
@@ -425251,11 +425135,6 @@
     letter: D
     dual_m: true
   :file: data/astm-d6083-d6083m.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '6083'
-    letter: D
-  :file: data/astm-d6083.yaml
 - :id:
     _type: pubid:astm:standard
     number: '6084'
@@ -427296,11 +427175,6 @@
   :file: data/astm-d6142-97.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '6142'
-    letter: D
-  :file: data/astm-d6142.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '6143'
     year: '2005'
     letter: D
@@ -427415,11 +427289,6 @@
     year: '1997'
     letter: D
   :file: data/astm-d6147-97.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '6147'
-    letter: D
-  :file: data/astm-d6147.yaml
 - :id:
     _type: pubid:astm:standard
     number: '6148'
@@ -427730,11 +427599,6 @@
     year: '1997'
     letter: D
   :file: data/astm-d6159-97.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '6159'
-    letter: D
-  :file: data/astm-d6159.yaml
 - :id:
     _type: pubid:astm:standard
     number: '6160'
@@ -431654,11 +431518,6 @@
   :file: data/astm-d6297-98.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '6297'
-    letter: D
-  :file: data/astm-d6297.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '6298'
     year: '2000'
     letter: D
@@ -432109,11 +431968,6 @@
     year: '1999'
     letter: D
   :file: data/astm-d6300-99.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '6300'
-    letter: D
-  :file: data/astm-d6300.yaml
 - :id:
     _type: pubid:astm:standard
     number: '6301'
@@ -432931,11 +432785,6 @@
     year: '1998'
     letter: D
   :file: data/astm-d6331-98.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '6331'
-    letter: D
-  :file: data/astm-d6331.yaml
 - :id:
     _type: pubid:astm:standard
     number: '6332'
@@ -433830,11 +433679,6 @@
     year: '1999'
     letter: D
   :file: data/astm-d6364-99.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '6364'
-    letter: D
-  :file: data/astm-d6364.yaml
 - :id:
     _type: pubid:astm:standard
     number: '6365'
@@ -435098,11 +434942,6 @@
   :file: data/astm-d6404-99.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '6404'
-    letter: D
-  :file: data/astm-d6404.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '6405'
     year: '1999'
     letter: D
@@ -435174,12 +435013,6 @@
     letter: D
     dual_m: true
   :file: data/astm-d6411-d6411m-99.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '6411'
-    letter: D
-    dual_m: true
-  :file: data/astm-d6411-d6411m.yaml
 - :id:
     _type: pubid:astm:standard
     number: '6412'
@@ -435890,11 +435723,6 @@
   :file: data/astm-d6432-99.yaml
 - :id:
     _type: pubid:astm:standard
-    number: '6432'
-    letter: D
-  :file: data/astm-d6432.yaml
-- :id:
-    _type: pubid:astm:standard
     number: '6433'
     year: '2003'
     letter: D
@@ -436091,11 +435919,6 @@
     year: '1999'
     letter: D
   :file: data/astm-d6439-99.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '6439'
-    letter: D
-  :file: data/astm-d6439.yaml
 - :id:
     _type: pubid:astm:standard
     number: '6440'
@@ -436654,11 +436477,6 @@
     letter: D
     dual_m: true
   :file: data/astm-d6461-d6461m.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '6461'
-    letter: D
-  :file: data/astm-d6461.yaml
 - :id:
     _type: pubid:astm:standard
     number: '6462'
@@ -441779,12 +441597,6 @@
     year: '2012'
     letter: D
   :file: data/astm-d6624-12.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '6624'
-    year: '2014'
-    letter: D
-  :file: data/astm-d6624-14.yaml
 - :id:
     _type: pubid:astm:standard
     number: '6624'
@@ -458060,13 +457872,6 @@
 - :id:
     _type: pubid:astm:standard
     number: '7185'
-    year: '2011'
-    letter: D
-    sub_year: A
-  :file: data/astm-d7185-11a.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '7185'
     year: '2012'
     letter: D
   :file: data/astm-d7185-12.yaml
@@ -458835,12 +458640,6 @@
     year: '2005'
     letter: D
   :file: data/astm-d7213-05e01.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '7213'
-    year: '2011'
-    letter: D
-  :file: data/astm-d7213-11.yaml
 - :id:
     _type: pubid:astm:standard
     number: '7213'
@@ -467965,13 +467764,6 @@
 - :id:
     _type: pubid:astm:standard
     number: '7549'
-    year: '2014'
-    letter: D
-    sub_year: A
-  :file: data/astm-d7549-14a.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '7549'
     year: '2015'
     letter: D
   :file: data/astm-d7549-15.yaml
@@ -471683,13 +471475,6 @@
 - :id:
     _type: pubid:astm:standard
     number: '7711'
-    edition: '01'
-    year: '2011'
-    letter: D
-  :file: data/astm-d7711-11e01.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '7711'
     year: '2023'
     letter: D
   :file: data/astm-d7711-23.yaml
@@ -472094,12 +471879,6 @@
     number: '7727'
     letter: D
   :file: data/astm-d7727.yaml
-- :id:
-    _type: pubid:astm:standard
-    number: '7728'
-    year: '2011'
-    letter: D
-  :file: data/astm-d7728-11.yaml
 - :id:
     _type: pubid:astm:standard
     number: '7728'
