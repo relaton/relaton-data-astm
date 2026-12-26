@@ -1,0 +1,59 @@
+---
+id: ASTMA0048M94E01
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: A0048_A0048M |Specification for Gray Iron Castings
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0048m-94e01
+- type: src
+  content: http://www.astm.org/doiLink.cgi?A48M
+docidentifier:
+- content: ASTM A0048M-94E01
+  type: ASTM
+  primary: true
+- content: 10.1520/a0048m-94e01
+  type: DOI
+date:
+- type: issued
+  at: '1998'
+- type: published
+  at: '1998'
+- type: approved
+  at: '1998-11-11'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A04 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

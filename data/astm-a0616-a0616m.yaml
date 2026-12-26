@@ -1,0 +1,62 @@
+---
+id: ASTMA0616A0616M
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Rail-Steel Deformed and Plain Bars for Concrete Reinforcement
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0616_a0616m
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A616A616M
+docidentifier:
+- content: ASTM A0616/A0616M
+  type: ASTM
+  primary: true
+- content: 10.1520/a0616_a0616m
+  type: DOI
+date:
+- type: approved
+  at: '1996-07-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

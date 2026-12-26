@@ -1,0 +1,62 @@
+---
+id: ASTMD8008
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Practice for Representative Field Sampling of Traffic Paints
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d8008
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D8008
+docidentifier:
+- content: ASTM D8008
+  type: ASTM
+  primary: true
+- content: 10.1520/d8008
+  type: DOI
+date:
+- type: created
+  at: '2015-08-21'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

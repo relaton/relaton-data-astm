@@ -1,0 +1,64 @@
+---
+id: ASTME071784R99
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide for Preparation of the Accreditation Annex of Acoustical Test Standards
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e0717-84r99
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E717-84R99
+docidentifier:
+- content: ASTM E0717-84R99
+  type: ASTM
+  primary: true
+- content: 10.1520/e0717-84r99
+  type: DOI
+date:
+- type: published
+  at: '1984'
+- type: approved
+  at: '1999-09-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E33 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

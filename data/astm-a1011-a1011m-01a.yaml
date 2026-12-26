@@ -1,0 +1,66 @@
+---
+id: ASTMA1011A1011M01A
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Steel, Sheet and Strip, Hot-Rolled, Carbon, Structural,
+    High-Strength Low-Alloy, High-Strength Low-Alloy with Improved Formability, and
+    Ultra-High Strength
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a1011_a1011m-01a
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A1011A1011M-01A
+docidentifier:
+- content: ASTM A1011/A1011M-01A
+  type: ASTM
+  primary: true
+- content: 10.1520/a1011_a1011m-01a
+  type: DOI
+date:
+- type: published
+  at: '2001'
+- type: approved
+  at: '2001-09-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

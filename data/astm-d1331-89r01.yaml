@@ -1,0 +1,65 @@
+---
+id: ASTMD133189R01
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Methods for Surface and Interfacial Tension of Solutions of Paints,
+    Solvents, Solutions of Surface-Active Agents, and Related Materials
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d1331-89r01
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D1331-89R01
+docidentifier:
+- content: ASTM D1331-89R01
+  type: ASTM
+  primary: true
+- content: 10.1520/d1331-89r01
+  type: DOI
+date:
+- type: published
+  at: '1989'
+- type: approved
+  at: '2001-08-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D12 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,63 @@
+---
+id: ASTMF2881
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for 12 to 60 in. [300 to 1500 mm] Polypropylene (PP) Dual
+    Wall Pipe and Fittings for Non-Pressure Storm Sewer Applications
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f2881
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F2881
+docidentifier:
+- content: ASTM F2881
+  type: ASTM
+  primary: true
+- content: 10.1520/f2881
+  type: DOI
+date:
+- type: created
+  at: '2015-06-18'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F17 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

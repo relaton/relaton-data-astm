@@ -1,0 +1,60 @@
+---
+id: ASTMD1670D1670M04R11E01
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: D1670 |Test Method for Failure End Point in Accelerated and Outdoor Weathering
+    of Bituminous Materials
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d1670_d1670m-04r11e01
+- type: src
+  content: http://www.astm.org/doiLink.cgi?D1670_D1670M
+docidentifier:
+- content: ASTM D1670/D1670M-04R11E01
+  type: ASTM
+  primary: true
+- content: 10.1520/d1670_d1670m-04r11e01
+  type: DOI
+date:
+- type: issued
+  at: '2011'
+- type: published
+  at: '2011'
+- type: approved
+  at: '2011-07-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D08 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

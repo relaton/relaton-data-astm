@@ -1,0 +1,64 @@
+---
+id: ASTMG012715R23
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide for the Selection of Cleaning Agents for Oxygen-Enriched Systems
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/g0127-15r23
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?G127-15R23
+docidentifier:
+- content: ASTM G0127-15R23
+  type: ASTM
+  primary: true
+- content: 10.1520/g0127-15r23
+  type: DOI
+date:
+- type: published
+  at: '2015'
+- type: approved
+  at: '2023-03-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: G04 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

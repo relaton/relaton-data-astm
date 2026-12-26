@@ -1,0 +1,63 @@
+---
+id: ASTME0148
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Apparatus for Microdetermination of Nitrogen by the Dumas
+    Method
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e0148
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E148
+docidentifier:
+- content: ASTM E0148
+  type: ASTM
+  primary: true
+- content: 10.1520/e0148
+  type: DOI
+date:
+- type: approved
+  at: '1986-10-31'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E41 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

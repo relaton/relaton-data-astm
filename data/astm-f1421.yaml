@@ -1,0 +1,60 @@
+---
+id: ASTMF1421
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide for Training the Emergency Medical Technician (Basic) To Manage Obstetrical
+    Emergencies
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f1421
+- type: src
+  content: http://www.astm.org/doiLink.cgi?F1421
+docidentifier:
+- content: ASTM F1421
+  type: ASTM
+  primary: true
+- content: 10.1520/f1421
+  type: DOI
+date:
+- type: issued
+  at: '2007'
+- type: published
+  at: '2007'
+- type: approved
+  at: '2007-02-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F30 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

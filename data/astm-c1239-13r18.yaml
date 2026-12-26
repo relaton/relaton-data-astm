@@ -1,0 +1,65 @@
+---
+id: ASTMC123913R18
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Reporting Uniaxial Strength Data and Estimating Weibull Distribution
+    Parameters for Advanced Ceramics
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/c1239-13r18
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?C1239-13R18
+docidentifier:
+- content: ASTM C1239-13R18
+  type: ASTM
+  primary: true
+- content: 10.1520/c1239-13r18
+  type: DOI
+date:
+- type: published
+  at: '2013'
+- type: approved
+  at: '2018-07-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: C28 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

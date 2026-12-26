@@ -1,0 +1,64 @@
+---
+id: ASTMB0090B0090M98R05
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Magnesium-Alloy Sheet and Plate
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/b0090_b0090m-98r05
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?B90B90M-98R05
+docidentifier:
+- content: ASTM B0090/B0090M-98R05
+  type: ASTM
+  primary: true
+- content: 10.1520/b0090_b0090m-98r05
+  type: DOI
+date:
+- type: published
+  at: '1998'
+- type: approved
+  at: '2005-02-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: B07 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

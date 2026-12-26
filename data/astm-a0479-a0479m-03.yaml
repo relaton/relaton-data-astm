@@ -1,0 +1,65 @@
+---
+id: ASTMA0479A0479M03
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Stainless Steel Bars and Shapes for Use in Boilers and
+    Other Pressure Vessels
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0479_a0479m-03
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A479A479M-03
+docidentifier:
+- content: ASTM A0479/A0479M-03
+  type: ASTM
+  primary: true
+- content: 10.1520/a0479_a0479m-03
+  type: DOI
+date:
+- type: published
+  at: '2003'
+- type: approved
+  at: '2003-04-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

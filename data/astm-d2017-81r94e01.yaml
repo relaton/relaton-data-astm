@@ -1,0 +1,65 @@
+---
+id: ASTMD201781R94E01
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method of Accelerated Laboratory Test of Natural Decay Resistance
+    of Woods
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d2017-81r94e01
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D2017-81R94E1
+docidentifier:
+- content: ASTM D2017-81R94E01
+  type: ASTM
+  primary: true
+- content: 10.1520/d2017-81r94e01
+  type: DOI
+date:
+- type: published
+  at: '1981'
+- type: approved
+  at: '1994-11-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D07 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

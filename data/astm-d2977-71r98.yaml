@@ -1,0 +1,64 @@
+---
+id: ASTMD297771R98
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Particle Size Range of Peat Materials for Horticultural Purposes
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d2977-71r98
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D2977-71R98
+docidentifier:
+- content: ASTM D2977-71R98
+  type: ASTM
+  primary: true
+- content: 10.1520/d2977-71r98
+  type: DOI
+date:
+- type: published
+  at: '1971'
+- type: approved
+  at: '1998-12-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D18 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

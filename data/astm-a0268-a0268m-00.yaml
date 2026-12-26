@@ -1,0 +1,65 @@
+---
+id: ASTMA0268A0268M00
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Seamless and Welded Ferritic and Martensitic Stainless
+    Steel Tubing for General Service
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0268_a0268m-00
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A268A268M-00
+docidentifier:
+- content: ASTM A0268/A0268M-00
+  type: ASTM
+  primary: true
+- content: 10.1520/a0268_a0268m-00
+  type: DOI
+date:
+- type: published
+  at: '2000'
+- type: approved
+  at: '2000-04-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

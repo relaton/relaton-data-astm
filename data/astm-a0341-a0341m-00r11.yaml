@@ -1,0 +1,65 @@
+---
+id: ASTMA0341A0341M00R11
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Direct Current Magnetic Properties of Materials Using D-C
+    Permeameters and the Ballistic Test Methods
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0341_a0341m-00r11
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A341A341M-00R11
+docidentifier:
+- content: ASTM A0341/A0341M-00R11
+  type: ASTM
+  primary: true
+- content: 10.1520/a0341_a0341m-00r11
+  type: DOI
+date:
+- type: published
+  at: '2000'
+- type: approved
+  at: '2011-10-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A06 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

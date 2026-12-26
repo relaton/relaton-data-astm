@@ -1,0 +1,60 @@
+---
+id: ASTMF0574
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Test Method for:Evaluation of Polysilicon (Discontinued 1996-Replaced
+    by F1723)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f0574
+- type: src
+  content: http://www.astm.org/doiLink.cgi?F574
+docidentifier:
+- content: ASTM F0574
+  type: ASTM
+  primary: true
+- content: 10.1520/f0574
+  type: DOI
+date:
+- type: issued
+  at: '1996'
+- type: published
+  at: '1996'
+- type: approved
+  at: '1996-12-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F01 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

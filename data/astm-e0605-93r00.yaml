@@ -1,0 +1,65 @@
+---
+id: ASTME060593R00
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Methods for Thickness and Density of Sprayed Fire-Resistive Material
+    (SFRM) Applied to Structural Members
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e0605-93r00
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E605-93R00
+docidentifier:
+- content: ASTM E0605-93R00
+  type: ASTM
+  primary: true
+- content: 10.1520/e0605-93r00
+  type: DOI
+date:
+- type: published
+  at: '1993'
+- type: approved
+  at: '2000-10-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E06 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

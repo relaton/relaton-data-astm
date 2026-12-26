@@ -1,0 +1,59 @@
+---
+id: ASTMB0918
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Heat Treatment of Wrought Aluminum Alloys
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/b0918
+- type: src
+  content: http://www.astm.org/doiLink.cgi?B918
+docidentifier:
+- content: ASTM B0918
+  type: ASTM
+  primary: true
+- content: 10.1520/b0918
+  type: DOI
+date:
+- type: issued
+  at: '1900'
+- type: published
+  at: '1900'
+- type: approved
+  at: '1900-07-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: B07 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

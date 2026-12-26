@@ -1,0 +1,65 @@
+---
+id: ASTMD684202E01
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide for Designing Cost-Effective Sampling and Measurement Plans by Use
+    of Estimated Uncertainty and Its Components in Waste Management Decision-Making
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d6842-02e01
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D6842-02E1
+docidentifier:
+- content: ASTM D6842-02E01
+  type: ASTM
+  primary: true
+- content: 10.1520/d6842-02e01
+  type: DOI
+date:
+- type: published
+  at: '2002'
+- type: approved
+  at: '2003-04-24'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D34 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

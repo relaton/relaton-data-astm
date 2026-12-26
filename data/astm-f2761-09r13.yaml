@@ -1,0 +1,66 @@
+---
+id: ASTMF276109R13
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: 'Medical Devices and Medical Systems - Essential safety requirements for
+    equipment comprising the patient-centric integrated clinical environment (ICE)
+    - Part 1: General requirements and conceptual model'
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f2761-09r13
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F2761-09R13
+docidentifier:
+- content: ASTM F2761-09R13
+  type: ASTM
+  primary: true
+- content: 10.1520/f2761-09r13
+  type: DOI
+date:
+- type: published
+  at: '2009'
+- type: approved
+  at: '2009-03-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F29 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,65 @@
+---
+id: ASTMG006186R98
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Conducting Cyclic Potentiodynamic Polarization Measurements
+    for Localized Corrosion Susceptibility of Iron-, Nickel-, or Cobalt-Based Alloys
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/g0061-86r98
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?G61-86R98
+docidentifier:
+- content: ASTM G0061-86R98
+  type: ASTM
+  primary: true
+- content: 10.1520/g0061-86r98
+  type: DOI
+date:
+- type: published
+  at: '1986'
+- type: approved
+  at: '1998-04-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: G01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

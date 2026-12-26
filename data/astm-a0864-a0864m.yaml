@@ -1,0 +1,60 @@
+---
+id: ASTMA0864A0864M
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for:Steel Wire, Deformed, for Prestressed Concrete Railroad
+    Ties
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0864_a0864m
+- type: src
+  content: http://www.astm.org/doiLink.cgi?A864A864M
+docidentifier:
+- content: ASTM A0864/A0864M
+  type: ASTM
+  primary: true
+- content: 10.1520/a0864_a0864m
+  type: DOI
+date:
+- type: issued
+  at: '1997'
+- type: published
+  at: '1997'
+- type: approved
+  at: '1997-01-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

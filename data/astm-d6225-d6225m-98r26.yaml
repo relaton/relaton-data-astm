@@ -1,0 +1,64 @@
+---
+id: ASTMD6225D6225M98R26
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Granule Cover of Mineral-Surfaced Roofing
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d6225_d6225m-98r26
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D6225D6225M-98R26
+docidentifier:
+- content: ASTM D6225/D6225M-98R26
+  type: ASTM
+  primary: true
+- content: 10.1520/d6225_d6225m-98r26
+  type: DOI
+date:
+- type: published
+  at: '1998'
+- type: approved
+  at: '2026-11-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D08 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,65 @@
+---
+id: ASTMC117599A
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide to Test Methods and Standards for Nondestructive Testing of Advanced
+    Ceramics
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/c1175-99a
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?C1175-99A
+docidentifier:
+- content: ASTM C1175-99A
+  type: ASTM
+  primary: true
+- content: 10.1520/c1175-99a
+  type: DOI
+date:
+- type: published
+  at: '1999'
+- type: approved
+  at: '1999-05-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: C28 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

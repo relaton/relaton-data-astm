@@ -1,0 +1,64 @@
+---
+id: ASTMD618498
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Oil Separation from Lubricating Grease (Conical Sieve Method)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d6184-98
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D6184-98
+docidentifier:
+- content: ASTM D6184-98
+  type: ASTM
+  primary: true
+- content: 10.1520/d6184-98
+  type: DOI
+date:
+- type: published
+  at: '1998'
+- type: approved
+  at: '1998-06-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D02 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,64 @@
+---
+id: ASTMF3283F3283M
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Specification for the Manufacturing of High-Voltage Proximity
+    Alarm to be used  for the Detection of Overhead High Voltage Alternating Current
+    (AC)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f3283_f3283m
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F3283F3283M
+docidentifier:
+- content: ASTM F3283/F3283M
+  type: ASTM
+  primary: true
+- content: 10.1520/f3283_f3283m
+  type: DOI
+date:
+- type: created
+  at: '2019-12-03'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F18 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

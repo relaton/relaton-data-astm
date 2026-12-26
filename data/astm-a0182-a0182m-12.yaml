@@ -1,0 +1,60 @@
+---
+id: ASTMA0182A0182M12
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Forged or Rolled Alloy and Stainless Steel Pipe Flanges,
+    Forged Fittings, and Valves and Parts for High-Temperature Service
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0182_a0182m-12
+- type: src
+  content: http://www.astm.org/doiLink.cgi?A182A182M
+docidentifier:
+- content: ASTM A0182/A0182M-12
+  type: ASTM
+  primary: true
+- content: 10.1520/a0182_a0182m-12
+  type: DOI
+date:
+- type: issued
+  at: '2012'
+- type: published
+  at: '2012'
+- type: approved
+  at: '2012-05-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

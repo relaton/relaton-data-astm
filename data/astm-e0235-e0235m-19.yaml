@@ -1,0 +1,65 @@
+---
+id: ASTME0235E0235M19
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Type K and Type N Mineral-Insulated, Metal-Sheathed Thermocouples
+    for Nuclear or for Other High-Reliability Applications
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e0235_e0235m-19
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E235E235M-19
+docidentifier:
+- content: ASTM E0235/E0235M-19
+  type: ASTM
+  primary: true
+- content: 10.1520/e0235_e0235m-19
+  type: DOI
+date:
+- type: published
+  at: '2019'
+- type: approved
+  at: '2019-05-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E20 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

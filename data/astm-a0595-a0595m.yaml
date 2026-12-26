@@ -1,0 +1,63 @@
+---
+id: ASTMA0595A0595M
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Steel Tubes, Low-Carbon or High-Strength Low-Alloy, Tapered
+    for Structural Use
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0595_a0595m
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A595A595M
+docidentifier:
+- content: ASTM A0595/A0595M
+  type: ASTM
+  primary: true
+- content: 10.1520/a0595_a0595m
+  type: DOI
+date:
+- type: created
+  at: '2008-12-18'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

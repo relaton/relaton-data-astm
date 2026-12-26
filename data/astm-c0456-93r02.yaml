@@ -1,0 +1,64 @@
+---
+id: ASTMC045693R02
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Hydration Resistance of Basic Bricks and Shapes
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/c0456-93r02
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?C456-93R02
+docidentifier:
+- content: ASTM C0456-93R02
+  type: ASTM
+  primary: true
+- content: 10.1520/c0456-93r02
+  type: DOI
+date:
+- type: published
+  at: '1993'
+- type: approved
+  at: '2002-11-25'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: C08 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

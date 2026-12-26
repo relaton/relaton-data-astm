@@ -1,0 +1,67 @@
+---
+id: ASTMF060602
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Methods for Determining the Mechanical Properties of Externally and
+    Internally Threaded Fasteners, Washers, and Rivets (Metric) F0606_F0606M |Test
+    Methods for Determining the Mechanical Properties of Externally and Internally
+    Threaded Fasteners, Washers, Direct Tension Indicators, and Rivets
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f0606-02
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F606-02
+docidentifier:
+- content: ASTM F0606-02
+  type: ASTM
+  primary: true
+- content: 10.1520/f0606-02
+  type: DOI
+date:
+- type: published
+  at: '2002'
+- type: approved
+  at: '2002-08-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F16 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

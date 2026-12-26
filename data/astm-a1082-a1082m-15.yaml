@@ -1,0 +1,65 @@
+---
+id: ASTMA1082A1082M15
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for High Strength Precipitation Hardening and Duplex Stainless
+    Steel Bolting for Special Purpose Applications
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a1082_a1082m-15
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A1082A1082M-15
+docidentifier:
+- content: ASTM A1082/A1082M-15
+  type: ASTM
+  primary: true
+- content: 10.1520/a1082_a1082m-15
+  type: DOI
+date:
+- type: published
+  at: '2015'
+- type: approved
+  at: '2015-04-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,64 @@
+---
+id: ASTMA0503A0503M01R11
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Ultrasonic Examination of Forged Crankshafts
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0503_a0503m-01r11
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A503A503M-01R11
+docidentifier:
+- content: ASTM A0503/A0503M-01R11
+  type: ASTM
+  primary: true
+- content: 10.1520/a0503_a0503m-01r11
+  type: DOI
+date:
+- type: published
+  at: '2001'
+- type: approved
+  at: '2011-04-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

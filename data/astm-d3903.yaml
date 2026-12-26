@@ -1,0 +1,63 @@
+---
+id: ASTMD3903
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Rubber Seals Used in Air-Heat Transport of Solar Energy
+    Systems
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d3903
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D3903
+docidentifier:
+- content: ASTM D3903
+  type: ASTM
+  primary: true
+- content: 10.1520/d3903
+  type: DOI
+date:
+- type: created
+  at: '2008-12-18'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D11 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

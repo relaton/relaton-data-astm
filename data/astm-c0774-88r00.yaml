@@ -1,0 +1,65 @@
+---
+id: ASTMC077488R00
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Yield Strength of Enameling Steels After Straining and
+    Firing
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/c0774-88r00
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?C774-88R00
+docidentifier:
+- content: ASTM C0774-88R00
+  type: ASTM
+  primary: true
+- content: 10.1520/c0774-88r00
+  type: DOI
+date:
+- type: published
+  at: '1988'
+- type: approved
+  at: '2000-10-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: B08 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

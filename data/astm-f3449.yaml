@@ -1,0 +1,63 @@
+---
+id: ASTMF3449
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Guide for Inclusion of Cyber Risks into Maritime Safety Management
+    Systems  in Accordance with IMO Resolution MSC.428(98)Cyber Risks and  Challenges
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f3449
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F3449
+docidentifier:
+- content: ASTM F3449
+  type: ASTM
+  primary: true
+- content: 10.1520/f3449
+  type: DOI
+date:
+- type: created
+  at: '2020-07-02'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F25 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

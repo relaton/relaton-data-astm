@@ -1,0 +1,66 @@
+---
+id: ASTMD558013
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Determination of Benzene, Toluene, Ethylbenzene, p/m-Xylene,
+    o-Xylene, C9 and Heavier Aromatics, and Total Aromatics in Finished Gasoline by
+    Gas Chromatography
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d5580-13
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D5580-13
+docidentifier:
+- content: ASTM D5580-13
+  type: ASTM
+  primary: true
+- content: 10.1520/d5580-13
+  type: DOI
+date:
+- type: published
+  at: '2013'
+- type: approved
+  at: '2013-09-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D02 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

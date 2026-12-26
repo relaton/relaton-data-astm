@@ -1,0 +1,66 @@
+---
+id: ASTMF324019R23
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Installation of Seamless Molded Hydrophilic Gaskets (SMHG)
+    for Long-Term Watertightness of Cured-in-Place Rehabilitation of Main and Lateral
+    Pipelines
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f3240-19r23
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F3240-19R23
+docidentifier:
+- content: ASTM F3240-19R23
+  type: ASTM
+  primary: true
+- content: 10.1520/f3240-19r23
+  type: DOI
+date:
+- type: published
+  at: '2019'
+- type: approved
+  at: '2023-12-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F17 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

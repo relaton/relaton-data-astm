@@ -1,0 +1,62 @@
+---
+id: ASTMC0891C0891M
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Installation of Underground Precast Concrete Utility Structures
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/c0891_c0891m
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?C891C891M
+docidentifier:
+- content: ASTM C0891/C0891M
+  type: ASTM
+  primary: true
+- content: 10.1520/c0891_c0891m
+  type: DOI
+date:
+- type: created
+  at: '2026-02-02'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: C27 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

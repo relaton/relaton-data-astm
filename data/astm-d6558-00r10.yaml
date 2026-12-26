@@ -1,0 +1,60 @@
+---
+id: ASTMD655800R10
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Determination of TGA CO2 Reactivity of Baked Carbon Anodes
+    and Cathode Blocks
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d6558-00r10
+- type: src
+  content: http://www.astm.org/doiLink.cgi?D6558
+docidentifier:
+- content: ASTM D6558-00R10
+  type: ASTM
+  primary: true
+- content: 10.1520/d6558-00r10
+  type: DOI
+date:
+- type: issued
+  at: '2010'
+- type: published
+  at: '2010'
+- type: approved
+  at: '2010-05-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D02 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

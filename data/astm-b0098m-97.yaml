@@ -1,0 +1,59 @@
+---
+id: ASTMB0098M97
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: B0098_B0098M |Specification for Copper-Silicon Alloy Rod, Bar and Shapes
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/b0098m-97
+- type: src
+  content: http://www.astm.org/doiLink.cgi?B98M
+docidentifier:
+- content: ASTM B0098M-97
+  type: ASTM
+  primary: true
+- content: 10.1520/b0098m-97
+  type: DOI
+date:
+- type: issued
+  at: '1997'
+- type: published
+  at: '1997'
+- type: approved
+  at: '1997-02-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: B05 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

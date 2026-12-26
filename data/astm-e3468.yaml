@@ -1,0 +1,63 @@
+---
+id: ASTME3468
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Practice for Validation of Test Methods for the Counting and Sizing
+    of Particulate  Matter on the Surfaces of Single-Use Bioprocessing Equipment
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e3468
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E3468
+docidentifier:
+- content: ASTM E3468
+  type: ASTM
+  primary: true
+- content: 10.1520/e3468
+  type: DOI
+date:
+- type: created
+  at: '2025-01-17'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E55 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

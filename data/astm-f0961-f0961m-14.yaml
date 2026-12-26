@@ -1,0 +1,67 @@
+---
+id: ASTMF0961F0961M14
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: F0961 |Specification for 35Cobalt-35Nickel-20Chromium-10Molybdenum Alloy
+    Forgings for Surgical Implants (UNS R30035)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f0961_f0961m-14
+- type: src
+  content: http://www.astm.org/doiLink.cgi?F961F961M
+docidentifier:
+- content: ASTM F0961/F0961M-14
+  type: ASTM
+  primary: true
+- content: 10.1520/f0961_f0961m-14
+  type: DOI
+date:
+- type: issued
+  at: '2014'
+- type: published
+  at: '2014'
+- type: approved
+  at: '2014-10-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F04 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

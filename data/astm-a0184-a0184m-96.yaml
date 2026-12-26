@@ -1,0 +1,64 @@
+---
+id: ASTMA0184A0184M96
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Welded Deformed Steel Bar Mats for Concrete Reinforcement
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0184_a0184m-96
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A184A184M-96
+docidentifier:
+- content: ASTM A0184/A0184M-96
+  type: ASTM
+  primary: true
+- content: 10.1520/a0184_a0184m-96
+  type: DOI
+date:
+- type: published
+  at: '1996'
+- type: approved
+  at: '1996-06-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

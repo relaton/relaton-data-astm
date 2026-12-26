@@ -1,0 +1,65 @@
+---
+id: ASTMA0555A0555M05R09
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for General Requirements for Stainless Steel Wire and Wire
+    Rods
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0555_a0555m-05r09
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A555A555M-05R09
+docidentifier:
+- content: ASTM A0555/A0555M-05R09
+  type: ASTM
+  primary: true
+- content: 10.1520/a0555_a0555m-05r09
+  type: DOI
+date:
+- type: published
+  at: '2005'
+- type: approved
+  at: '2009-05-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

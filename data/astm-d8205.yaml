@@ -1,0 +1,62 @@
+---
+id: ASTMD8205
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Guide for Video Surveillance System
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d8205
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D8205
+docidentifier:
+- content: ASTM D8205
+  type: ASTM
+  primary: true
+- content: 10.1520/d8205
+  type: DOI
+date:
+- type: created
+  at: '2020-02-28'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D37 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,64 @@
+---
+id: ASTMA093196R02
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Tension Testing of Wire Ropes and Strand
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0931-96r02
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A931-96R02
+docidentifier:
+- content: ASTM A0931-96R02
+  type: ASTM
+  primary: true
+- content: 10.1520/a0931-96r02
+  type: DOI
+date:
+- type: published
+  at: '1996'
+- type: approved
+  at: '2002-03-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

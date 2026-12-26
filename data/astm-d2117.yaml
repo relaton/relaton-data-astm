@@ -1,0 +1,62 @@
+---
+id: ASTMD2117
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Methods for Carbon Black--Surface Area by Nitrogen Adsorption
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d2117
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D2117
+docidentifier:
+- content: ASTM D2117
+  type: ASTM
+  primary: true
+- content: 10.1520/d2117
+  type: DOI
+date:
+- type: approved
+  at: '1988-03-25'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D20 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

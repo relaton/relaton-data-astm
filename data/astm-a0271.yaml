@@ -1,0 +1,60 @@
+---
+id: ASTMA0271
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Specification for:Seamless Austenitic Chromium-Nickel Steel Still
+    Tubes for Refinery Service (Discontinued 1999) Replaced by A 213/A 213M
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0271
+- type: src
+  content: http://www.astm.org/doiLink.cgi?A271
+docidentifier:
+- content: ASTM A0271
+  type: ASTM
+  primary: true
+- content: 10.1520/a0271
+  type: DOI
+date:
+- type: issued
+  at: '1999'
+- type: published
+  at: '1999'
+- type: approved
+  at: '1999-03-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

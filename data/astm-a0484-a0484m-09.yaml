@@ -1,0 +1,65 @@
+---
+id: ASTMA0484A0484M09
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for General Requirements for Stainless Steel Bars, Billets,
+    and Forgings
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0484_a0484m-09
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A484A484M-09
+docidentifier:
+- content: ASTM A0484/A0484M-09
+  type: ASTM
+  primary: true
+- content: 10.1520/a0484_a0484m-09
+  type: DOI
+date:
+- type: published
+  at: '2009'
+- type: approved
+  at: '2009-10-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

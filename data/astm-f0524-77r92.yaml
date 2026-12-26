@@ -1,0 +1,65 @@
+---
+id: ASTMF052477R92
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Tentative Test Methods for:Measuring Beam Divergence of Pulsed Lasers by
+    the Apertured-Detector Technique
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f0524-77r92
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F524-77R92
+docidentifier:
+- content: ASTM F0524-77R92
+  type: ASTM
+  primary: true
+- content: 10.1520/f0524-77r92
+  type: DOI
+date:
+- type: published
+  at: '1977'
+- type: approved
+  at: '2001-08-16'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

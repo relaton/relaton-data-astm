@@ -1,0 +1,63 @@
+---
+id: ASTMD5116
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide for Small-Scale Environmental Chamber Determinations of Organic Emissions
+    from Indoor Materials/Products
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d5116
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D5116
+docidentifier:
+- content: ASTM D5116
+  type: ASTM
+  primary: true
+- content: 10.1520/d5116
+  type: DOI
+date:
+- type: created
+  at: '2008-08-29'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D22 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

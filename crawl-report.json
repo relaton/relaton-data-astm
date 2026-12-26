@@ -1,0 +1,2567 @@
+{
+  "counts": {
+    "records_seen": 110554,
+    "records_enumerated": 110554,
+    "records_skipped": 0,
+    "records_fetched": 110554,
+    "records_unchanged": 0,
+    "records_written": 110554,
+    "records_failed": 0,
+    "records_unindexed": 29700,
+    "records_pruned": 0,
+    "prune_refused": 0,
+    "collisions": 0,
+    "sources_fetched": 0,
+    "files_written": 0
+  },
+  "timings": {},
+  "upstream_errors": {},
+  "lists": {
+    "failed": [],
+    "unindexed": [
+      {
+        "file": "data/astm-10-1520-iec-astm62885-6-18.yaml",
+        "id": "ASTM 10.1520/IEC/ASTM62885.6-18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ', '-', '–', '—', '−', '#'] at line 1 char 8."
+      },
+      {
+        "file": "data/astm-a0001-00r05.yaml",
+        "id": "ASTM A0001-00R05",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0001-00r10.yaml",
+        "id": "ASTM A0001-00R10",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0001-00r18.yaml",
+        "id": "ASTM A0001-00R18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0001-00r26.yaml",
+        "id": "ASTM A0001-00R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0002-02r08.yaml",
+        "id": "ASTM A0002-02R08",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0002-02r14.yaml",
+        "id": "ASTM A0002-02R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0002-02r20.yaml",
+        "id": "ASTM A0002-02R20",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0002-90r97.yaml",
+        "id": "ASTM A0002-90R97",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0003-01r06.yaml",
+        "id": "ASTM A0003-01R06",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0003-01r12.yaml",
+        "id": "ASTM A0003-01R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0003-01r19.yaml",
+        "id": "ASTM A0003-01R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0003-87r95.yaml",
+        "id": "ASTM A0003-87R95",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0021-94r99.yaml",
+        "id": "ASTM A0021-94R99",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0027-a0027m-13r16.yaml",
+        "id": "ASTM A0027/A0027M-13R16",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0027-a0027m-95r00.yaml",
+        "id": "ASTM A0027/A0027M-95R00",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0031-04r09.yaml",
+        "id": "ASTM A0031-04R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0031-14r20.yaml",
+        "id": "ASTM A0031-14R20",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0031-14r25.yaml",
+        "id": "ASTM A0031-14R25",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0034-a0034m-06r12.yaml",
+        "id": "ASTM A0034/A0034M-06R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0034-a0034m-06r18.yaml",
+        "id": "ASTM A0034/A0034M-06R18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0034-a0034m-06r21.yaml",
+        "id": "ASTM A0034/A0034M-06R21",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0034-a0034m-06r26.yaml",
+        "id": "ASTM A0034/A0034M-06R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0047-a0047m-99r04.yaml",
+        "id": "ASTM A0047/A0047M-99R04",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0047-a0047m-99r09.yaml",
+        "id": "ASTM A0047/A0047M-99R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0047-a0047m-99r14.yaml",
+        "id": "ASTM A0047/A0047M-99R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0047-a0047m-99r18e01.yaml",
+        "id": "ASTM A0047/A0047M-99R18E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0047-a0047m-99r22e01.yaml",
+        "id": "ASTM A0047/A0047M-99R22E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0047-a0047m-99r26.yaml",
+        "id": "ASTM A0047/A0047M-99R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0048-a0048m-03r08.yaml",
+        "id": "ASTM A0048/A0048M-03R08",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0048-a0048m-03r12.yaml",
+        "id": "ASTM A0048/A0048M-03R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0048-a0048m-03r16.yaml",
+        "id": "ASTM A0048/A0048M-03R16",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0048-a0048m-03r21.yaml",
+        "id": "ASTM A0048/A0048M-03R21",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0048-a0048m-22r26.yaml",
+        "id": "ASTM A0048/A0048M-22R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0049-01r06.yaml",
+        "id": "ASTM A0049-01R06",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0049-12r19.yaml",
+        "id": "ASTM A0049-12R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0065-07r13.yaml",
+        "id": "ASTM A0065-07R13",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0065-87r95.yaml",
+        "id": "ASTM A0065-87R95",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0066-07r13.yaml",
+        "id": "ASTM A0066-07R13",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0066-87r95.yaml",
+        "id": "ASTM A0066-87R95",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0067-00r05.yaml",
+        "id": "ASTM A0067-00R05",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0067-00r10.yaml",
+        "id": "ASTM A0067-00R10",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0067-00r16.yaml",
+        "id": "ASTM A0067-00R16",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0067-00r21.yaml",
+        "id": "ASTM A0067-00R21",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0090-a0090m-13r18.yaml",
+        "id": "ASTM A0090/A0090M-13R18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0090-a0090m-95ar99.yaml",
+        "id": "ASTM A0090/A0090M-95AR99",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0099-03r09.yaml",
+        "id": "ASTM A0099-03R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0099-03r14.yaml",
+        "id": "ASTM A0099-03R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0099-03r19.yaml",
+        "id": "ASTM A0099-03R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0099-82r00.yaml",
+        "id": "ASTM A0099-82R00",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0100-07r12.yaml",
+        "id": "ASTM A0100-07R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0100-07r18.yaml",
+        "id": "ASTM A0100-07R18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0100-07r24.yaml",
+        "id": "ASTM A0100-07R24",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0100-93r00.yaml",
+        "id": "ASTM A0100-93R00",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0101-04r09.yaml",
+        "id": "ASTM A0101-04R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0101-04r14.yaml",
+        "id": "ASTM A0101-04R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0101-04r14e01.yaml",
+        "id": "ASTM A0101-04R14E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0101-04r19.yaml",
+        "id": "ASTM A0101-04R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0101-04r25.yaml",
+        "id": "ASTM A0101-04R25",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0101-93r00.yaml",
+        "id": "ASTM A0101-93R00",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0102-04r09.yaml",
+        "id": "ASTM A0102-04R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0102-04r14.yaml",
+        "id": "ASTM A0102-04R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0102-04r19.yaml",
+        "id": "ASTM A0102-04R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0102-04r25.yaml",
+        "id": "ASTM A0102-04R25",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0102-93r00.yaml",
+        "id": "ASTM A0102-93R00",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0109-a0109m-16r18.yaml",
+        "id": "ASTM A0109/A0109M-16R18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0111-99ar04e01.yaml",
+        "id": "ASTM A0111-99AR04E01",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0111-99ar09.yaml",
+        "id": "ASTM A0111-99AR09",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0111-99ar14.yaml",
+        "id": "ASTM A0111-99AR14",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0111-99ar20.yaml",
+        "id": "ASTM A0111-99AR20",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0111-99ar26.yaml",
+        "id": "ASTM A0111-99AR26",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0111-99r09.yaml",
+        "id": "ASTM A0111-99R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0116-11r16.yaml",
+        "id": "ASTM A0116-11R16",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0121-13r17.yaml",
+        "id": "ASTM A0121-13R17",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0121-99r04.yaml",
+        "id": "ASTM A0121-99R04",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0123-a0123m-97ar99e01.yaml",
+        "id": "ASTM A0123/A0123M-97AR99E01",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0125-96r01.yaml",
+        "id": "ASTM A0125-96R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0125-96r07.yaml",
+        "id": "ASTM A0125-96R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0125-96r13.yaml",
+        "id": "ASTM A0125-96R13",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0125-96r13e01.yaml",
+        "id": "ASTM A0125-96R13E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0125-96r18.yaml",
+        "id": "ASTM A0125-96R18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0126-04r09.yaml",
+        "id": "ASTM A0126-04R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0126-04r14.yaml",
+        "id": "ASTM A0126-04R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0126-04r19.yaml",
+        "id": "ASTM A0126-04R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0126-04r23.yaml",
+        "id": "ASTM A0126-04R23",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0126-95r01.yaml",
+        "id": "ASTM A0126-95R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0128-a0128m-19r25.yaml",
+        "id": "ASTM A0128/A0128M-19R25",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0128-a0128m-93r03.yaml",
+        "id": "ASTM A0128/A0128M-93R03",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0128-a0128m-93r07.yaml",
+        "id": "ASTM A0128/A0128M-93R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0128-a0128m-93r12.yaml",
+        "id": "ASTM A0128/A0128M-93R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0128-a0128m-93r17.yaml",
+        "id": "ASTM A0128/A0128M-93R17",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0128-a0128m-93r98.yaml",
+        "id": "ASTM A0128/A0128M-93R98",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0132-04r09.yaml",
+        "id": "ASTM A0132-04R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0132-04r14.yaml",
+        "id": "ASTM A0132-04R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0132-04r19.yaml",
+        "id": "ASTM A0132-04R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0132-04r25.yaml",
+        "id": "ASTM A0132-04R25",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0132-89r00.yaml",
+        "id": "ASTM A0132-89R00",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0134-96r01.yaml",
+        "id": "ASTM A0134-96R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0134-96r05.yaml",
+        "id": "ASTM A0134-96R05",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0134-96r12.yaml",
+        "id": "ASTM A0134-96R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0134-a0134m-19r26.yaml",
+        "id": "ASTM A0134/A0134M-19R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0135-a0135m-09r14.yaml",
+        "id": "ASTM A0135/A0135M-09R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0139-a0139m-04r10.yaml",
+        "id": "ASTM A0139/A0139M-04R10",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0139-a0139m-04r15.yaml",
+        "id": "ASTM A0139/A0139M-04R15",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0143-74r99.yaml",
+        "id": "ASTM A0143-74R99",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0143-a0143m-07r14.yaml",
+        "id": "ASTM A0143/A0143M-07R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0143-a0143m-07r20.yaml",
+        "id": "ASTM A0143/A0143M-07R20",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0144-04r09.yaml",
+        "id": "ASTM A0144-04R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0144-04r14.yaml",
+        "id": "ASTM A0144-04R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0144-04r19.yaml",
+        "id": "ASTM A0144-04R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0144-73r90e01.yaml",
+        "id": "ASTM A0144-73R90E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0146-04r09.yaml",
+        "id": "ASTM A0146-04R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0146-04r14.yaml",
+        "id": "ASTM A0146-04R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0146-04r19.yaml",
+        "id": "ASTM A0146-04R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0146-04r25.yaml",
+        "id": "ASTM A0146-04R25",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0146-64r00.yaml",
+        "id": "ASTM A0146-64R00",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0148-a0148m-93br98.yaml",
+        "id": "ASTM A0148/A0148M-93BR98",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0153-a0153m-98r99e01.yaml",
+        "id": "ASTM A0153/A0153M-98R99E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0159-83r01.yaml",
+        "id": "ASTM A0159-83R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0159-83r06.yaml",
+        "id": "ASTM A0159-83R06",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0159-83r11.yaml",
+        "id": "ASTM A0159-83R11",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0159-83r15.yaml",
+        "id": "ASTM A0159-83R15",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0159-83r20.yaml",
+        "id": "ASTM A0159-83R20",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0159-83r24.yaml",
+        "id": "ASTM A0159-83R24",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0159-83r93.yaml",
+        "id": "ASTM A0159-83R93",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0167-99r04.yaml",
+        "id": "ASTM A0167-99R04",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0167-99r09.yaml",
+        "id": "ASTM A0167-99R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0176-99r04.yaml",
+        "id": "ASTM A0176-99R04",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0176-99r09.yaml",
+        "id": "ASTM A0176-99R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0178-a0178m-02r07.yaml",
+        "id": "ASTM A0178/A0178M-02R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0178-a0178m-02r12.yaml",
+        "id": "ASTM A0178/A0178M-02R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0178-a0178m-95r00.yaml",
+        "id": "ASTM A0178/A0178M-95R00",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0179-a0179m-90ar01.yaml",
+        "id": "ASTM A0179/A0179M-90AR01",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0179-a0179m-90ar05.yaml",
+        "id": "ASTM A0179/A0179M-90AR05",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0179-a0179m-90ar12.yaml",
+        "id": "ASTM A0179/A0179M-90AR12",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0179-a0179m-90ar96e01.yaml",
+        "id": "ASTM A0179/A0179M-90AR96E01",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0181-a0181m-06r11.yaml",
+        "id": "ASTM A0181/A0181M-06R11",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0181-a0181m-14r20.yaml",
+        "id": "ASTM A0181/A0181M-14R20",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0183-03r09.yaml",
+        "id": "ASTM A0183-03R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0183-14r20.yaml",
+        "id": "ASTM A0183-14R20",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0184-a0184m-06r11.yaml",
+        "id": "ASTM A0184/A0184M-06R11",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0192-a0192m-02r07.yaml",
+        "id": "ASTM A0192/A0192M-02R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0192-a0192m-02r12.yaml",
+        "id": "ASTM A0192/A0192M-02R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0192-a0192m-91r01.yaml",
+        "id": "ASTM A0192/A0192M-91R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0192-a0192m-91r96e01.yaml",
+        "id": "ASTM A0192/A0192M-91R96E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0197-a0197m-00r06.yaml",
+        "id": "ASTM A0197/A0197M-00R06",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0197-a0197m-00r11.yaml",
+        "id": "ASTM A0197/A0197M-00R11",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0197-a0197m-00r15.yaml",
+        "id": "ASTM A0197/A0197M-00R15",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0197-a0197m-00r19.yaml",
+        "id": "ASTM A0197/A0197M-00R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0197-a0197m-00r23e01.yaml",
+        "id": "ASTM A0197/A0197M-00R23E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0199-a0199.yaml",
+        "id": "ASTM A0199/A0199",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], 'M'] at line 1 char 17."
+      },
+      {
+        "file": "data/astm-a0202-a0202m-93r99.yaml",
+        "id": "ASTM A0202/A0202M-93R99",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0203-a0203m-97r03.yaml",
+        "id": "ASTM A0203/A0203M-97R03",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0203-a0203m-97r07.yaml",
+        "id": "ASTM A0203/A0203M-97R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0203-a0203m-97r07e01.yaml",
+        "id": "ASTM A0203/A0203M-97R07E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0204-a0204m-03r07.yaml",
+        "id": "ASTM A0204/A0204M-03R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0204-a0204m-17r22.yaml",
+        "id": "ASTM A0204/A0204M-17R22",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0204-a0204m-93r99.yaml",
+        "id": "ASTM A0204/A0204M-93R99",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0209-a0209m-03r07.yaml",
+        "id": "ASTM A0209/A0209M-03R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0209-a0209m-03r12.yaml",
+        "id": "ASTM A0209/A0209M-03R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0209-a0209m-03r17.yaml",
+        "id": "ASTM A0209/A0209M-03R17",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0209-a0209m-03r22.yaml",
+        "id": "ASTM A0209/A0209M-03R22",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0209-a0209m-03r26.yaml",
+        "id": "ASTM A0209/A0209M-03R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0210-a0210m-02r07.yaml",
+        "id": "ASTM A0210/A0210M-02R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0210-a0210m-02r12.yaml",
+        "id": "ASTM A0210/A0210M-02R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0210-a0210m-96r01.yaml",
+        "id": "ASTM A0210/A0210M-96R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0214-a0214m-96r01.yaml",
+        "id": "ASTM A0214/A0214M-96R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0214-a0214m-96r05.yaml",
+        "id": "ASTM A0214/A0214M-96R05",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0214-a0214m-96r12.yaml",
+        "id": "ASTM A0214/A0214M-96R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0214-a0214m-96r18.yaml",
+        "id": "ASTM A0214/A0214M-96R18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0216-a0216m-93r03.yaml",
+        "id": "ASTM A0216/A0216M-93R03",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0216-a0216m-93r98.yaml",
+        "id": "ASTM A0216/A0216M-93R98",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0220-a0220m-99r04.yaml",
+        "id": "ASTM A0220/A0220M-99R04",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0220-a0220m-99r09.yaml",
+        "id": "ASTM A0220/A0220M-99R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0220-a0220m-99r14.yaml",
+        "id": "ASTM A0220/A0220M-99R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0220-a0220m-99r18e01.yaml",
+        "id": "ASTM A0220/A0220M-99R18E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0220-a0220m-99r22e01.yaml",
+        "id": "ASTM A0220/A0220M-99R22E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0220-a0220m-99r26.yaml",
+        "id": "ASTM A0220/A0220M-99R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0225-a0225m-03r07.yaml",
+        "id": "ASTM A0225/A0225M-03R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0225-a0225m-17r22.yaml",
+        "id": "ASTM A0225/A0225M-17R22",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0225-a0225m-93r99.yaml",
+        "id": "ASTM A0225/A0225M-93R99",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0227-a0227m-06r11.yaml",
+        "id": "ASTM A0227/A0227M-06R11",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0227-a0227m-06r17.yaml",
+        "id": "ASTM A0227/A0227M-06R17",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0227-a0227m-99r05.yaml",
+        "id": "ASTM A0227/A0227M-99R05",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0228-a0228m-18r24e01.yaml",
+        "id": "ASTM A0228/A0228M-18R24E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0229-a0229m-99r05.yaml",
+        "id": "ASTM A0229/A0229M-99R05",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0230-a0230m-05r11e01.yaml",
+        "id": "ASTM A0230/A0230M-05R11E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0230-a0230m-19r25.yaml",
+        "id": "ASTM A0230/A0230M-19R25",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0231-a0231m-96r02.yaml",
+        "id": "ASTM A0231/A0231M-96R02",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0232-a0232m-05r11e01.yaml",
+        "id": "ASTM A0232/A0232M-05R11E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0239-14r19.yaml",
+        "id": "ASTM A0239-14R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0239-95r04.yaml",
+        "id": "ASTM A0239-95R04",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0239-95r09e01.yaml",
+        "id": "ASTM A0239-95R09E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0239-95r99.yaml",
+        "id": "ASTM A0239-95R99",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0242-a0242m-04r09.yaml",
+        "id": "ASTM A0242/A0242M-04R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0242-a0242m-13r18.yaml",
+        "id": "ASTM A0242/A0242M-13R18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0247-67r98.yaml",
+        "id": "ASTM A0247-67R98",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0247-67r98e01.yaml",
+        "id": "ASTM A0247-67R98E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0249-a0249m-18ar23.yaml",
+        "id": "ASTM A0249/A0249M-18AR23",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0250-a0250m-05r09.yaml",
+        "id": "ASTM A0250/A0250M-05R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0250-a0250m-05r14.yaml",
+        "id": "ASTM A0250/A0250M-05R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0250-a0250m-95r01.yaml",
+        "id": "ASTM A0250/A0250M-95R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0252-10r18.yaml",
+        "id": "ASTM A0252-10R18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0252-98r02.yaml",
+        "id": "ASTM A0252-98R02",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0252-98r07.yaml",
+        "id": "ASTM A0252-98R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0254-97r02.yaml",
+        "id": "ASTM A0254-97R02",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0254-97r07.yaml",
+        "id": "ASTM A0254-97R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0254-a0254m-12r19.yaml",
+        "id": "ASTM A0254/A0254M-12R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0255-10r14.yaml",
+        "id": "ASTM A0255-10R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0255-10r18.yaml",
+        "id": "ASTM A0255-10R18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0256-46r82.yaml",
+        "id": "ASTM A0256-46R82",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0262-02ar08.yaml",
+        "id": "ASTM A0262-02AR08",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0262-15r21.yaml",
+        "id": "ASTM A0262-15R21",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0263-12r19.yaml",
+        "id": "ASTM A0263-12R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0263-12r26.yaml",
+        "id": "ASTM A0263-12R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0263-94ar99.yaml",
+        "id": "ASTM A0263-94AR99",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0264-12r19.yaml",
+        "id": "ASTM A0264-12R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0264-12r26.yaml",
+        "id": "ASTM A0264-12R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0264-94ar99.yaml",
+        "id": "ASTM A0264-94AR99",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0265-12r19.yaml",
+        "id": "ASTM A0265-12R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0265-12r26.yaml",
+        "id": "ASTM A0265-12R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0265-94ar99.yaml",
+        "id": "ASTM A0265-94AR99",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0266-a0266m-03ar08.yaml",
+        "id": "ASTM A0266/A0266M-03AR08",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0268-a0268m-10r16.yaml",
+        "id": "ASTM A0268/A0268M-10R16",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0269-a0269m-15ar19.yaml",
+        "id": "ASTM A0269/A0269M-15AR19",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0270-03ar08e01.yaml",
+        "id": "ASTM A0270-03AR08E01",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0270-a0270m-15r19.yaml",
+        "id": "ASTM A0270/A0270M-15R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0273-64r69.yaml",
+        "id": "ASTM A0273-64R69",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0274-64r69.yaml",
+        "id": "ASTM A0274-64R69",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0275-a0275m-08r13.yaml",
+        "id": "ASTM A0275/A0275M-08R13",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0275-a0275m-18r23.yaml",
+        "id": "ASTM A0275/A0275M-18R23",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0275-a0275m-98r03.yaml",
+        "id": "ASTM A0275/A0275M-98R03",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0278-a0278m-01r06.yaml",
+        "id": "ASTM A0278/A0278M-01R06",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0278-a0278m-01r11.yaml",
+        "id": "ASTM A0278/A0278M-01R11",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0278-a0278m-01r15.yaml",
+        "id": "ASTM A0278/A0278M-01R15",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0278-a0278m-01r20.yaml",
+        "id": "ASTM A0278/A0278M-01R20",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0278-a0278m-01r24.yaml",
+        "id": "ASTM A0278/A0278M-01R24",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0283-a0283m-03r07.yaml",
+        "id": "ASTM A0283/A0283M-03R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0284-a0284.yaml",
+        "id": "ASTM A0284/A0284",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], 'M'] at line 1 char 17."
+      },
+      {
+        "file": "data/astm-a0285-a0285m-03r07.yaml",
+        "id": "ASTM A0285/A0285M-03R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0285-a0285m-90r01.yaml",
+        "id": "ASTM A0285/A0285M-90R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0285-a0285m-90r96e01.yaml",
+        "id": "ASTM A0285/A0285M-90R96E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0288-18r23.yaml",
+        "id": "ASTM A0288-18R23",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0288-91r03.yaml",
+        "id": "ASTM A0288-91R03",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0288-91r08.yaml",
+        "id": "ASTM A0288-91R08",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0288-91r13.yaml",
+        "id": "ASTM A0288-91R13",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0288-91r18.yaml",
+        "id": "ASTM A0288-91R18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0288-91r98.yaml",
+        "id": "ASTM A0288-91R98",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0289-a0289m-97r03.yaml",
+        "id": "ASTM A0289/A0289M-97R03",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0289-a0289m-97r08.yaml",
+        "id": "ASTM A0289/A0289M-97R08",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0289-a0289m-97r13.yaml",
+        "id": "ASTM A0289/A0289M-97R13",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0289-a0289m-97r18.yaml",
+        "id": "ASTM A0289/A0289M-97R18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0290-95r99.yaml",
+        "id": "ASTM A0290-95R99",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0290-a0290m-05r10.yaml",
+        "id": "ASTM A0290/A0290M-05R10",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0290-a0290m-05r15.yaml",
+        "id": "ASTM A0290/A0290M-05R15",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0290-a0290m-16r21.yaml",
+        "id": "ASTM A0290/A0290M-16R21",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0291-95r99.yaml",
+        "id": "ASTM A0291-95R99",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0291-a0291m-05r10.yaml",
+        "id": "ASTM A0291/A0291M-05R10",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0291-a0291m-05r15.yaml",
+        "id": "ASTM A0291/A0291M-05R15",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0291-a0291m-19r25.yaml",
+        "id": "ASTM A0291/A0291M-19R25",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0295-a0295m-14r20.yaml",
+        "id": "ASTM A0295/A0295M-14R20",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0297-a0297m-97r98.yaml",
+        "id": "ASTM A0297/A0297M-97R98",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0299-a0299m-09r14.yaml",
+        "id": "ASTM A0299/A0299M-09R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0299-a0299m-17r22.yaml",
+        "id": "ASTM A0299/A0299M-17R22",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0302-a0302m-03r07.yaml",
+        "id": "ASTM A0302/A0302M-03R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0302-a0302m-17r22.yaml",
+        "id": "ASTM A0302/A0302M-17R22",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0304-05r11.yaml",
+        "id": "ASTM A0304-05R11",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0306-64r72.yaml",
+        "id": "ASTM A0306-64R72",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0309-01r07.yaml",
+        "id": "ASTM A0309-01R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0309-01r12.yaml",
+        "id": "ASTM A0309-01R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0309-94ar99.yaml",
+        "id": "ASTM A0309-94AR99",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0311-a0311m-04r10.yaml",
+        "id": "ASTM A0311/A0311M-04R10",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0311-a0311m-04r15.yaml",
+        "id": "ASTM A0311/A0311M-04R15",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0311-a0311m-04r20.yaml",
+        "id": "ASTM A0311/A0311M-04R20",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0311-a0311m-95r00.yaml",
+        "id": "ASTM A0311/A0311M-95R00",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0313-a0313m-18r25.yaml",
+        "id": "ASTM A0313/A0313M-18R25",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0314-97r02.yaml",
+        "id": "ASTM A0314-97R02",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0317-54r65.yaml",
+        "id": "ASTM A0317-54R65",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0319-71r01.yaml",
+        "id": "ASTM A0319-71R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0319-71r06.yaml",
+        "id": "ASTM A0319-71R06",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0319-71r11.yaml",
+        "id": "ASTM A0319-71R11",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0319-71r15.yaml",
+        "id": "ASTM A0319-71R15",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0319-71r20.yaml",
+        "id": "ASTM A0319-71R20",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0319-71r24.yaml",
+        "id": "ASTM A0319-71R24",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0319-71r95.yaml",
+        "id": "ASTM A0319-71R95",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0321-90r01.yaml",
+        "id": "ASTM A0321-90R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0321-90r95e01.yaml",
+        "id": "ASTM A0321-90R95E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0322-13r18.yaml",
+        "id": "ASTM A0322-13R18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0322-13r18e01.yaml",
+        "id": "ASTM A0322-13R18E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0322-91r01.yaml",
+        "id": "ASTM A0322-91R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0322-91r01e01.yaml",
+        "id": "ASTM A0322-91R01E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0322-91r96.yaml",
+        "id": "ASTM A0322-91R96",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0323-05r10.yaml",
+        "id": "ASTM A0323-05R10",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0323-05r15.yaml",
+        "id": "ASTM A0323-05R15",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0323-05r20.yaml",
+        "id": "ASTM A0323-05R20",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0323-05r25.yaml",
+        "id": "ASTM A0323-05R25",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0323-93r00.yaml",
+        "id": "ASTM A0323-93R00",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0323-93r04.yaml",
+        "id": "ASTM A0323-93R04",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0324-08r13.yaml",
+        "id": "ASTM A0324-08R13",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0324-08r19.yaml",
+        "id": "ASTM A0324-08R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0324-08r25.yaml",
+        "id": "ASTM A0324-08R25",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0324-73r00.yaml",
+        "id": "ASTM A0324-73R00",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0324-73r04.yaml",
+        "id": "ASTM A0324-73R04",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0326-67r85e1.yaml",
+        "id": "ASTM A0326-67R85E1",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0327-91r06.yaml",
+        "id": "ASTM A0327-91R06",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0327-91r97.yaml",
+        "id": "ASTM A0327-91R97",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0327-a0327m-11r17.yaml",
+        "id": "ASTM A0327/A0327M-11R17",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0327m-91r06.yaml",
+        "id": "ASTM A0327M-91R06",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0327m-91r97.yaml",
+        "id": "ASTM A0327M-91R97",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0328-a0328m-07r12.yaml",
+        "id": "ASTM A0328/A0328M-07R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0328-a0328m-13ar18.yaml",
+        "id": "ASTM A0328/A0328M-13AR18",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0331-95r00.yaml",
+        "id": "ASTM A0331-95R00",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0334-a0334m-04ar10.yaml",
+        "id": "ASTM A0334/A0334M-04AR10",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0334-a0334m-04ar16.yaml",
+        "id": "ASTM A0334/A0334M-04AR16",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0334-a0334m-04ar21.yaml",
+        "id": "ASTM A0334/A0334M-04AR21",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0338-84r04.yaml",
+        "id": "ASTM A0338-84R04",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0338-84r09.yaml",
+        "id": "ASTM A0338-84R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0338-84r14.yaml",
+        "id": "ASTM A0338-84R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0338-84r18.yaml",
+        "id": "ASTM A0338-84R18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0338-84r22.yaml",
+        "id": "ASTM A0338-84R22",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0338-84r26.yaml",
+        "id": "ASTM A0338-84R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0338-84r98.yaml",
+        "id": "ASTM A0338-84R98",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0340-03ar11.yaml",
+        "id": "ASTM A0340-03AR11",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0341-a0341m-00r05.yaml",
+        "id": "ASTM A0341/A0341M-00R05",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0341-a0341m-00r05e01.yaml",
+        "id": "ASTM A0341/A0341M-00R05E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0341-a0341m-00r11.yaml",
+        "id": "ASTM A0341/A0341M-00R11",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0341-a0341m-00r11e01.yaml",
+        "id": "ASTM A0341/A0341M-00R11E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0341-a0341m-16r22.yaml",
+        "id": "ASTM A0341/A0341M-16R22",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0342-a0342m-04r12.yaml",
+        "id": "ASTM A0342/A0342M-04R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0343-a0343m-03r08.yaml",
+        "id": "ASTM A0343/A0343M-03R08",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0343-a0343m-14r19.yaml",
+        "id": "ASTM A0343/A0343M-14R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0344-68r72.yaml",
+        "id": "ASTM A0344-68R72",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0348-a0348m-05r11.yaml",
+        "id": "ASTM A0348/A0348M-05R11",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0348-a0348m-05r15.yaml",
+        "id": "ASTM A0348/A0348M-05R15",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0348-a0348m-05r21.yaml",
+        "id": "ASTM A0348/A0348M-05R21",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0349-68r77.yaml",
+        "id": "ASTM A0349-68R77",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0351-a0351m-94ar99.yaml",
+        "id": "ASTM A0351/A0351M-94AR99",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0352-a0352m-06r12.yaml",
+        "id": "ASTM A0352/A0352M-06R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0352-a0352m-93r98.yaml",
+        "id": "ASTM A0352/A0352M-93R98",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0353-a0353m-09r14.yaml",
+        "id": "ASTM A0353/A0353M-09R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0353-a0353m-17r22.yaml",
+        "id": "ASTM A0353/A0353M-17R22",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0353-a0353m-93r99.yaml",
+        "id": "ASTM A0353/A0353M-93R99",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0354-17r25.yaml",
+        "id": "ASTM A0354-17R25",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0355-89r00.yaml",
+        "id": "ASTM A0355-89R00",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0355-89r06.yaml",
+        "id": "ASTM A0355-89R06",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0355-89r12.yaml",
+        "id": "ASTM A0355-89R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0355-89r17.yaml",
+        "id": "ASTM A0355-89R17",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0355-89r22.yaml",
+        "id": "ASTM A0355-89R22",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0355-89r94e01.yaml",
+        "id": "ASTM A0355-89R94E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0356-a0356m-11r16.yaml",
+        "id": "ASTM A0356/A0356M-11R16",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0356-a0356m-98r03.yaml",
+        "id": "ASTM A0356/A0356M-98R03",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0360-86r91.yaml",
+        "id": "ASTM A0360-86R91",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0363-03r09e01.yaml",
+        "id": "ASTM A0363-03R09E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0363-03r14.yaml",
+        "id": "ASTM A0363-03R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0363-03r20e01.yaml",
+        "id": "ASTM A0363-03R20E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0363-03r26.yaml",
+        "id": "ASTM A0363-03R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0367-11r17.yaml",
+        "id": "ASTM A0367-11R17",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0367-60r05.yaml",
+        "id": "ASTM A0367-60R05",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0367-60r99.yaml",
+        "id": "ASTM A0367-60R99",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0368-95ar00.yaml",
+        "id": "ASTM A0368-95AR00",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0368-95ar04.yaml",
+        "id": "ASTM A0368-95AR04",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0368-95ar09.yaml",
+        "id": "ASTM A0368-95AR09",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0368-95ar13.yaml",
+        "id": "ASTM A0368-95AR13",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0368-95ar19.yaml",
+        "id": "ASTM A0368-95AR19",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0369-a0369m-11r16.yaml",
+        "id": "ASTM A0369/A0369M-11R16",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0372-a0372m-03r08.yaml",
+        "id": "ASTM A0372/A0372M-03R08",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0372-a0372m-20r25.yaml",
+        "id": "ASTM A0372/A0372M-20R25",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0376-a0376m-06r11.yaml",
+        "id": "ASTM A0376/A0376M-06R11",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0377-03r08e01.yaml",
+        "id": "ASTM A0377-03R08E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0377-03r14.yaml",
+        "id": "ASTM A0377-03R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0377-18r22e01.yaml",
+        "id": "ASTM A0377-18R22E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0377-18r26.yaml",
+        "id": "ASTM A0377-18R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0380-99r05.yaml",
+        "id": "ASTM A0380-99R05",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0381-96r01.yaml",
+        "id": "ASTM A0381-96R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0381-96r05.yaml",
+        "id": "ASTM A0381-96R05",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0381-96r12.yaml",
+        "id": "ASTM A0381-96R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0384-76r91.yaml",
+        "id": "ASTM A0384-76R91",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0384-76r96.yaml",
+        "id": "ASTM A0384-76R96",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0384-a0384m-07r13.yaml",
+        "id": "ASTM A0384/A0384M-07R13",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0384-a0384m-07r19.yaml",
+        "id": "ASTM A0384/A0384M-07R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0387-a0387m-17ar23.yaml",
+        "id": "ASTM A0387/A0387M-17AR23",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0388-a0388m-95r00.yaml",
+        "id": "ASTM A0388/A0388M-95R00",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0388-a0388m-95r01e01.yaml",
+        "id": "ASTM A0388/A0388M-95R01E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0389-a0389m-03r07.yaml",
+        "id": "ASTM A0389/A0389M-03R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0389-a0389m-13r18.yaml",
+        "id": "ASTM A0389/A0389M-13R18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0389-a0389m-93r98.yaml",
+        "id": "ASTM A0389/A0389M-93R98",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0390-06r11.yaml",
+        "id": "ASTM A0390-06R11",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0390-06r16.yaml",
+        "id": "ASTM A0390-06R16",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0390-06r21.yaml",
+        "id": "ASTM A0390-06R21",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0390-06r26.yaml",
+        "id": "ASTM A0390-06R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0390-95r01.yaml",
+        "id": "ASTM A0390-95R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0391-a0391m-07r12.yaml",
+        "id": "ASTM A0391/A0391M-07R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0392-11ar17.yaml",
+        "id": "ASTM A0392-11AR17",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0392-11ar22.yaml",
+        "id": "ASTM A0392-11AR22",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0392-11ar26.yaml",
+        "id": "ASTM A0392-11AR26",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0392-96r03.yaml",
+        "id": "ASTM A0392-96R03",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0394-08r15.yaml",
+        "id": "ASTM A0394-08R15",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0394-08r24.yaml",
+        "id": "ASTM A0394-08R24",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0395-a0395m-99r04.yaml",
+        "id": "ASTM A0395/A0395M-99R04",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0395-a0395m-99r09.yaml",
+        "id": "ASTM A0395/A0395M-99R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0395-a0395m-99r14.yaml",
+        "id": "ASTM A0395/A0395M-99R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0395-a0395m-99r18.yaml",
+        "id": "ASTM A0395/A0395M-99R18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0395-a0395m-99r22.yaml",
+        "id": "ASTM A0395/A0395M-99R22",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0395-a0395m-99r26.yaml",
+        "id": "ASTM A0395/A0395M-99R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0400-69r00.yaml",
+        "id": "ASTM A0400-69R00",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0400-69r06.yaml",
+        "id": "ASTM A0400-69R06",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0400-69r12.yaml",
+        "id": "ASTM A0400-69R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0400-69r95e01.yaml",
+        "id": "ASTM A0400-69R95E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0407-07r13.yaml",
+        "id": "ASTM A0407-07R13",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0407-93r04.yaml",
+        "id": "ASTM A0407-93R04",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0407-93r98.yaml",
+        "id": "ASTM A0407-93R98",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0409-a0409m-01r05.yaml",
+        "id": "ASTM A0409/A0409M-01R05",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0411-08r13.yaml",
+        "id": "ASTM A0411-08R13",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0411-08r17.yaml",
+        "id": "ASTM A0411-08R17",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0411-08r22.yaml",
+        "id": "ASTM A0411-08R22",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0413-a0413m-07r12.yaml",
+        "id": "ASTM A0413/A0413M-07R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0414-a0414m-14r19.yaml",
+        "id": "ASTM A0414/A0414M-14R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0417-93r04.yaml",
+        "id": "ASTM A0417-93R04",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0417-93r98.yaml",
+        "id": "ASTM A0417-93R98",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0418-99r03.yaml",
+        "id": "ASTM A0418-99R03",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0418-a0418m-15r20.yaml",
+        "id": "ASTM A0418/A0418M-15R20",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0419-61r68.yaml",
+        "id": "ASTM A0419-61R68",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0423-a0423m-09r14.yaml",
+        "id": "ASTM A0423/A0423M-09R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0423-a0423m-19r26.yaml",
+        "id": "ASTM A0423/A0423M-19R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0423-a0423m-95r00.yaml",
+        "id": "ASTM A0423/A0423M-95R00",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0423-a0423m-95r04.yaml",
+        "id": "ASTM A0423/A0423M-95R04",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0424-a0424m-09ar16.yaml",
+        "id": "ASTM A0424/A0424M-09AR16",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0426-92r02.yaml",
+        "id": "ASTM A0426-92R02",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0426-92r97.yaml",
+        "id": "ASTM A0426-92R97",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0427-02r07.yaml",
+        "id": "ASTM A0427-02R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0427-74r01.yaml",
+        "id": "ASTM A0427-74R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0427-74r96e01.yaml",
+        "id": "ASTM A0427-74R96E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0427-a0427m-10r15.yaml",
+        "id": "ASTM A0427/A0427M-10R15",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0428-a0428m-10r14.yaml",
+        "id": "ASTM A0428/A0428M-10R14",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0428-a0428m-10r19.yaml",
+        "id": "ASTM A0428/A0428M-10R19",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0430-a0430.yaml",
+        "id": "ASTM A0430/A0430",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], 'M'] at line 1 char 17."
+      },
+      {
+        "file": "data/astm-a0434-06r12.yaml",
+        "id": "ASTM A0434-06R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0434-90ar00.yaml",
+        "id": "ASTM A0434-90AR00",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0434-90ar95e01.yaml",
+        "id": "ASTM A0434-90AR95E01",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0435-a0435m-17r23.yaml",
+        "id": "ASTM A0435/A0435M-17R23",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0435-a0435m-90r01.yaml",
+        "id": "ASTM A0435/A0435M-90R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0435-a0435m-90r07.yaml",
+        "id": "ASTM A0435/A0435M-90R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0435-a0435m-90r12.yaml",
+        "id": "ASTM A0435/A0435M-90R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0435-a0435m-90r96.yaml",
+        "id": "ASTM A0435/A0435M-90R96",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0436-84r01.yaml",
+        "id": "ASTM A0436-84R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0436-84r06.yaml",
+        "id": "ASTM A0436-84R06",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0436-84r11.yaml",
+        "id": "ASTM A0436-84R11",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0436-84r15.yaml",
+        "id": "ASTM A0436-84R15",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0436-84r20.yaml",
+        "id": "ASTM A0436-84R20",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0436-84r97e01.yaml",
+        "id": "ASTM A0436-84R97E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0437-a0437m-15r21.yaml",
+        "id": "ASTM A0437/A0437M-15R21",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0438-80r97.yaml",
+        "id": "ASTM A0438-80R97",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0439-83r04.yaml",
+        "id": "ASTM A0439-83R04",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0439-83r09.yaml",
+        "id": "ASTM A0439-83R09",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0439-83r99.yaml",
+        "id": "ASTM A0439-83R99",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0439-a0439m-18r22.yaml",
+        "id": "ASTM A0439/A0439M-18R22",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0439-a0439m-18r26.yaml",
+        "id": "ASTM A0439/A0439M-18R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0441-a0441.yaml",
+        "id": "ASTM A0441/A0441",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], 'M'] at line 1 char 17."
+      },
+      {
+        "file": "data/astm-a0442-a0442.yaml",
+        "id": "ASTM A0442/A0442",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], 'M'] at line 1 char 17."
+      },
+      {
+        "file": "data/astm-a0447-a0447m-11r16.yaml",
+        "id": "ASTM A0447/A0447M-11R16",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0447-a0447m-11r21.yaml",
+        "id": "ASTM A0447/A0447M-11R21",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0447-a0447m-93r03.yaml",
+        "id": "ASTM A0447/A0447M-93R03",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0447-a0447m-93r07.yaml",
+        "id": "ASTM A0447/A0447M-93R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0447-a0447m-93r98.yaml",
+        "id": "ASTM A0447/A0447M-93R98",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0449-14r20.yaml",
+        "id": "ASTM A0449-14R20",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0449-14r26.yaml",
+        "id": "ASTM A0449-14R26",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0450-a0450m-96ar01.yaml",
+        "id": "ASTM A0450/A0450M-96AR01",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0451-93r02.yaml",
+        "id": "ASTM A0451-93R02",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0451-93r97.yaml",
+        "id": "ASTM A0451-93R97",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0451-a0451m-06r10.yaml",
+        "id": "ASTM A0451/A0451M-06R10",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0453-a0453m-17r24.yaml",
+        "id": "ASTM A0453/A0453M-17R24",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0455-a0455m-03r07.yaml",
+        "id": "ASTM A0455/A0455M-03R07",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0455-a0455m-12ar17.yaml",
+        "id": "ASTM A0455/A0455M-12AR17",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0455-a0455m-12ar23.yaml",
+        "id": "ASTM A0455/A0455M-12AR23",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 22."
+      },
+      {
+        "file": "data/astm-a0455-a0455m-90r01.yaml",
+        "id": "ASTM A0455/A0455M-90R01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0455-a0455m-90r96e01.yaml",
+        "id": "ASTM A0455/A0455M-90R96E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0456-a0456m-08r13.yaml",
+        "id": "ASTM A0456/A0456M-08R13",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0456-a0456m-08r18.yaml",
+        "id": "ASTM A0456/A0456M-08R18",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0456-a0456m-08r23.yaml",
+        "id": "ASTM A0456/A0456M-08R23",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0456-a0456m-99r03.yaml",
+        "id": "ASTM A0456/A0456M-99R03",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0459-08r13.yaml",
+        "id": "ASTM A0459-08R13",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0459-08r20.yaml",
+        "id": "ASTM A0459-08R20",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0459-97r03.yaml",
+        "id": "ASTM A0459-97R03",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0460-11r16.yaml",
+        "id": "ASTM A0460-11R16",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0460-11r21.yaml",
+        "id": "ASTM A0460-11R21",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0460-11r25.yaml",
+        "id": "ASTM A0460-11R25",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0460-94r04e01.yaml",
+        "id": "ASTM A0460-94R04E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0460-94r99.yaml",
+        "id": "ASTM A0460-94R99",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 14."
+      },
+      {
+        "file": "data/astm-a0463-a0463m-10r15.yaml",
+        "id": "ASTM A0463/A0463M-10R15",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0463-a0463m-15r20e01.yaml",
+        "id": "ASTM A0463/A0463M-15R20E01",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0466-a0466m-07r12.yaml",
+        "id": "ASTM A0466/A0466M-07R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0466-a0466m-07r20.yaml",
+        "id": "ASTM A0466/A0466M-07R20",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0467-a0467m-01r06.yaml",
+        "id": "ASTM A0467/A0467M-01R06",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0467-a0467m-07r12.yaml",
+        "id": "ASTM A0467/A0467M-07R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0469-94ar99.yaml",
+        "id": "ASTM A0469-94AR99",
+        "error": "Failed to match: expected one of [' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 15."
+      },
+      {
+        "file": "data/astm-a0469-a0469m-07r12.yaml",
+        "id": "ASTM A0469/A0469M-07R12",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0469-a0469m-07r17.yaml",
+        "id": "ASTM A0469/A0469M-07R17",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0469-a0469m-07r22.yaml",
+        "id": "ASTM A0469/A0469M-07R22",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0470-a0470m-05r10.yaml",
+        "id": "ASTM A0470/A0470M-05R10",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      },
+      {
+        "file": "data/astm-a0470-a0470m-05r15.yaml",
+        "id": "ASTM A0470/A0470M-05R15",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x61-\\x63], [\\x41-\\x43], ' ', '(', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 21."
+      }
+    ],
+    "pruned": [],
+    "collisions": []
+  },
+  "lists_truncated": [
+    "unindexed"
+  ],
+  "started_at": "2026-12-26T12:42:03+00:00",
+  "finished_at": "2026-12-26T13:30:41+00:00",
+  "duration_seconds": 2917.532,
+  "version": 1,
+  "dataset": "astm",
+  "repository": "relaton/relaton-data-astm",
+  "run_id": "51949206766",
+  "source_revision": "28dab9e34ba73ea5d65104329a09c7a6465a269f",
+  "options": {
+    "output": ".",
+    "limit": null,
+    "resume": false,
+    "skip_existing": false,
+    "force": false,
+    "prune": true,
+    "workers": 4,
+    "delay": 1.5,
+    "rows_file": null,
+    "since": null,
+    "index_name": null,
+    "no_index": false,
+    "dry_run": false,
+    "extra": {},
+    "positionals": []
+  },
+  "http": {
+    "requests": 112,
+    "retries": 0,
+    "throttled": 0
+  },
+  "pacing": {
+    "gap": 1.5,
+    "requests": 112,
+    "slept": 0.0,
+    "throttle_rounds": 0,
+    "throttled": 0,
+    "gave_up": false
+  }
+}

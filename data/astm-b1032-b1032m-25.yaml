@@ -1,0 +1,65 @@
+---
+id: ASTMB1032B1032M25
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Guide for Melting Copper Granules (Choppings) to Cast a Test Block
+    for  Chemical Analysis and Copper Content Determination
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/b1032_b1032m-25
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?B1032B1032M-25
+docidentifier:
+- content: ASTM B1032/B1032M-25
+  type: ASTM
+  primary: true
+- content: 10.1520/b1032_b1032m-25
+  type: DOI
+date:
+- type: published
+  at: '1925'
+- type: approved
+  at: '2025-04-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: B05 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,64 @@
+---
+id: ASTMA0427A0427M10
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Wrought Alloy Steel Rolls for Cold and Hot Reduction
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0427_a0427m-10
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A427A427M-10
+docidentifier:
+- content: ASTM A0427/A0427M-10
+  type: ASTM
+  primary: true
+- content: 10.1520/a0427_a0427m-10
+  type: DOI
+date:
+- type: published
+  at: '2010'
+- type: approved
+  at: '2010-04-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

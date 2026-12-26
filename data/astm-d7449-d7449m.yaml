@@ -1,0 +1,63 @@
+---
+id: ASTMD7449D7449M
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Measuring Relative Complex Permittivity and Relative Magnetic
+    Permeability of Solid Materials at Microwave Frequencies Using Coaxial Air Line
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d7449_d7449m
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D7449D7449M
+docidentifier:
+- content: ASTM D7449/D7449M
+  type: ASTM
+  primary: true
+- content: 10.1520/d7449_d7449m
+  type: DOI
+date:
+- type: created
+  at: '2013-05-13'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D09 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

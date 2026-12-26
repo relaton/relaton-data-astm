@@ -1,0 +1,64 @@
+---
+id: ASTME133290R03
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Classification for Rating Outdoor-Indoor Sound Attenuation
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e1332-90r03
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E1332-90R03
+docidentifier:
+- content: ASTM E1332-90R03
+  type: ASTM
+  primary: true
+- content: 10.1520/e1332-90r03
+  type: DOI
+date:
+- type: published
+  at: '1990'
+- type: approved
+  at: '2003-10-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E33 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

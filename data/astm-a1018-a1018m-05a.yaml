@@ -1,0 +1,66 @@
+---
+id: ASTMA1018A1018M05A
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Steel, Sheet and Strip, Heavy-Thickness Coils, Hot-Rolled,
+    Carbon, Commercial, Drawing, Structural, High-Strength Low-Alloy, High-Strength
+    Low-Alloy with Improved Formability, and Ultra-High Strength
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a1018_a1018m-05a
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A1018A1018M-05A
+docidentifier:
+- content: ASTM A1018/A1018M-05A
+  type: ASTM
+  primary: true
+- content: 10.1520/a1018_a1018m-05a
+  type: DOI
+date:
+- type: published
+  at: '2005'
+- type: approved
+  at: '2005-09-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

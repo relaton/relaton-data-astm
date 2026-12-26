@@ -1,0 +1,65 @@
+---
+id: ASTMA034468R72
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Methods of Electrical and Mechanical Properties of Magnetic Materials;
+    Replaced by A 370, A 712, A 717, A 718, A 719, A 720
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0344-68r72
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A344-68R72
+docidentifier:
+- content: ASTM A0344-68R72
+  type: ASTM
+  primary: true
+- content: 10.1520/a0344-68r72
+  type: DOI
+date:
+- type: published
+  at: '1968'
+- type: approved
+  at: '1972-01-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

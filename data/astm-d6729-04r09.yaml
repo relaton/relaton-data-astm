@@ -1,0 +1,65 @@
+---
+id: ASTMD672904R09
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Determination of Individual Components in Spark Ignition
+    Engine Fuels by 100 Metre Capillary High Resolution Gas Chromatography
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d6729-04r09
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D6729-04R09
+docidentifier:
+- content: ASTM D6729-04R09
+  type: ASTM
+  primary: true
+- content: 10.1520/d6729-04r09
+  type: DOI
+date:
+- type: published
+  at: '2004'
+- type: approved
+  at: '2009-04-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D02 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

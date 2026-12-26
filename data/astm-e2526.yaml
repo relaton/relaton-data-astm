@@ -1,0 +1,63 @@
+---
+id: ASTME2526
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Evaluation of Cytotoxicity of Nanoparticulate Materials
+    in Porcine Kidney Cells and Human Hepatocarcinoma Cells
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e2526
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E2526
+docidentifier:
+- content: ASTM E2526
+  type: ASTM
+  primary: true
+- content: 10.1520/e2526
+  type: DOI
+date:
+- type: approved
+  at: '2022-04-14'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E56 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

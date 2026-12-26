@@ -1,0 +1,65 @@
+---
+id: ASTMA0675A0675M90AR00
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Steel Bars, Carbon, Hot-Wrought, Special Quality, Mechanical
+    Properties
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0675_a0675m-90ar00
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A675A675M-90AR00
+docidentifier:
+- content: ASTM A0675/A0675M-90AR00
+  type: ASTM
+  primary: true
+- content: 10.1520/a0675_a0675m-90ar00
+  type: DOI
+date:
+- type: published
+  at: '1990'
+- type: approved
+  at: '2000-09-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

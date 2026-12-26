@@ -1,0 +1,65 @@
+---
+id: ASTMF0610F0610M00AR09
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Evaluating the Quality of Molded Poly(Vinyl Chloride) (PVC)
+    Plastic Pipe Fittings by the Heat Reversion Technique
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f0610_f0610m-00ar09
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F610F610M-00AR09
+docidentifier:
+- content: ASTM F0610/F0610M-00AR09
+  type: ASTM
+  primary: true
+- content: 10.1520/f0610_f0610m-00ar09
+  type: DOI
+date:
+- type: published
+  at: '2000'
+- type: approved
+  at: '2009-08-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F17 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

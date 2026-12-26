@@ -1,0 +1,65 @@
+---
+id: ASTME002794
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Method for Spectrographic Analysis of Zinc and Zinc Alloys by the Solution-Residue
+    Technique
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e0027-94
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E27-94
+docidentifier:
+- content: ASTM E0027-94
+  type: ASTM
+  primary: true
+- content: 10.1520/e0027-94
+  type: DOI
+date:
+- type: published
+  at: '1994'
+- type: approved
+  at: '1994-01-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D11 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,64 @@
+---
+id: ASTME0008E0008M16AE01
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Methods for Tension Testing of Metallic Materials
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e0008_e0008m-16ae01
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E8E8M-16AE1
+docidentifier:
+- content: ASTM E0008/E0008M-16AE01
+  type: ASTM
+  primary: true
+- content: 10.1520/e0008_e0008m-16ae01
+  type: DOI
+date:
+- type: published
+  at: '2016'
+- type: approved
+  at: '2016-08-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E28 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,65 @@
+---
+id: ASTMF100886R93E01
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide for Ecological Considerations for the Use of Chemical Dispersants
+    in Oil Spill Response--Salt Marshes (Discontinued 2001)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f1008-86r93e01
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F1008-86R93E1
+docidentifier:
+- content: ASTM F1008-86R93E01
+  type: ASTM
+  primary: true
+- content: 10.1520/f1008-86r93e01
+  type: DOI
+date:
+- type: published
+  at: '1986'
+- type: approved
+  at: '1993-01-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F20 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

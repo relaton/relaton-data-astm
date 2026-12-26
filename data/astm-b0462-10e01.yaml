@@ -1,0 +1,67 @@
+---
+id: ASTMB046210E01
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Forged or Rolled UNS N06030, UNS N06022, UNS N06035,
+    UNS N06200, UNS N06059, UNS N10362, UNS N06686, UNS N08020, UNS N08024, UNS N08026,
+    UNS N08367, UNS N10276, UNS N10665, UNS N10675, UNS N10629, UNS N08031, UNS N06045,
+    UNS N06025, UNS R20033 Alloy Pipe
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/b0462-10e01
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?B462-10E1
+docidentifier:
+- content: ASTM B0462-10E01
+  type: ASTM
+  primary: true
+- content: 10.1520/b0462-10e01
+  type: DOI
+date:
+- type: published
+  at: '2010'
+- type: approved
+  at: '2010-10-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: B02 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,65 @@
+---
+id: ASTMC096994R00
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Infiltration and Exfiltration Acceptance Testing of Installed
+    Precast Concrete Pipe Sewer Lines
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/c0969-94r00
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?C969-94R00
+docidentifier:
+- content: ASTM C0969-94R00
+  type: ASTM
+  primary: true
+- content: 10.1520/c0969-94r00
+  type: DOI
+date:
+- type: published
+  at: '1994'
+- type: approved
+  at: '2000-10-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: C13 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

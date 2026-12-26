@@ -1,0 +1,61 @@
+---
+id: ASTMD518502E01
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Determination of Additive Elements, Wear Metals, and Contaminants
+    in Used Lubricating Oils and Determination of Selected Elements in Base Oils by
+    Inductively Coupled Plasma Atomic Emission Spectrometry (ICP-AES)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d5185-02e01
+- type: src
+  content: http://www.astm.org/doiLink.cgi?D5185
+docidentifier:
+- content: ASTM D5185-02E01
+  type: ASTM
+  primary: true
+- content: 10.1520/d5185-02e01
+  type: DOI
+date:
+- type: issued
+  at: '2003'
+- type: published
+  at: '2003'
+- type: approved
+  at: '2003-11-05'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D02 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

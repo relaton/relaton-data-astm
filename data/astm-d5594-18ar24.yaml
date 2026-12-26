@@ -1,0 +1,65 @@
+---
+id: ASTMD559418AR24
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Determination of the Vinyl Acetate Content of Ethylene-Vinyl
+    Acetate (EVA) Copolymers by Fourier Transform Infrared Spectroscopy (FT-IR)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d5594-18ar24
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D5594-18AR24
+docidentifier:
+- content: ASTM D5594-18AR24
+  type: ASTM
+  primary: true
+- content: 10.1520/d5594-18ar24
+  type: DOI
+date:
+- type: published
+  at: '2018'
+- type: approved
+  at: '2024-04-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D20 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

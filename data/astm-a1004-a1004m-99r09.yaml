@@ -1,0 +1,66 @@
+---
+id: ASTMA1004A1004M99R09
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Establishing Conformance to the Minimum Expected Corrosion
+    Characteristics of Metallic, Painted-Metallic, and Nonmetallic-Coated Steel Sheet
+    Intended for Use as Cold Formed Framing Members
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a1004_a1004m-99r09
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A1004A1004M-99R09
+docidentifier:
+- content: ASTM A1004/A1004M-99R09
+  type: ASTM
+  primary: true
+- content: 10.1520/a1004_a1004m-99r09
+  type: DOI
+date:
+- type: published
+  at: '1999'
+- type: approved
+  at: '2009-12-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A05 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

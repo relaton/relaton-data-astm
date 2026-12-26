@@ -1,0 +1,62 @@
+---
+id: ASTMF2191F2191M
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Packing Material, Graphitic or Carbon Braided Yarn
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f2191_f2191m
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F2191F2191M
+docidentifier:
+- content: ASTM F2191/F2191M
+  type: ASTM
+  primary: true
+- content: 10.1520/f2191_f2191m
+  type: DOI
+date:
+- type: created
+  at: '2014-01-17'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F25 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

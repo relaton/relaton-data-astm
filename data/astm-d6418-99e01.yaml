@@ -1,0 +1,65 @@
+---
+id: ASTMD641899E01
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Using the Disposable En Core Sampler for Sampling and Storing
+    Soil for Volatile Organic Analysis
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d6418-99e01
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D6418-99E1
+docidentifier:
+- content: ASTM D6418-99E01
+  type: ASTM
+  primary: true
+- content: 10.1520/d6418-99e01
+  type: DOI
+date:
+- type: published
+  at: '1999'
+- type: approved
+  at: '2001-02-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D34 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

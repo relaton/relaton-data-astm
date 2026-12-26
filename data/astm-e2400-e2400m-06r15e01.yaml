@@ -1,0 +1,65 @@
+---
+id: ASTME2400E2400M06R15E01
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide for Selection, Installation, and Maintenance of Plants for Green
+    Roof Systems
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e2400_e2400m-06r15e01
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E2400E2400M-06R15E1
+docidentifier:
+- content: ASTM E2400/E2400M-06R15E01
+  type: ASTM
+  primary: true
+- content: 10.1520/e2400_e2400m-06r15e01
+  type: DOI
+date:
+- type: published
+  at: '2006'
+- type: approved
+  at: '2015-01-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D08 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

@@ -1,0 +1,62 @@
+---
+id: ASTME0740E0740M
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Fracture Testing with Surface-Crack Tension Specimens
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e0740_e0740m
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E740E740M
+docidentifier:
+- content: ASTM E0740/E0740M
+  type: ASTM
+  primary: true
+- content: 10.1520/e0740_e0740m
+  type: DOI
+date:
+- type: created
+  at: '2013-05-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E08 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

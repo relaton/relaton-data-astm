@@ -1,0 +1,60 @@
+---
+id: ASTMF0867M
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Guide for:Ionizing Radiation Effects (Total Dose Testing of Semiconductor
+    Devices
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f0867m
+- type: src
+  content: http://www.astm.org/doiLink.cgi?F867M
+docidentifier:
+- content: ASTM F0867M
+  type: ASTM
+  primary: true
+- content: 10.1520/f0867m
+  type: DOI
+date:
+- type: issued
+  at: '1998'
+- type: published
+  at: '1998'
+- type: approved
+  at: '1998-05-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F01 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,65 @@
+---
+id: ASTMB0500B0500M98
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Metallic Coated or Aluminum Clad Stranded Steel Core
+    for Use in Overhead Electrical Conductors
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/b0500_b0500m-98
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?B500B500M-98
+docidentifier:
+- content: ASTM B0500/B0500M-98
+  type: ASTM
+  primary: true
+- content: 10.1520/b0500_b0500m-98
+  type: DOI
+date:
+- type: published
+  at: '1998'
+- type: approved
+  at: '1998-09-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: B01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

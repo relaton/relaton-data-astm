@@ -1,0 +1,65 @@
+---
+id: ASTMB094506R14
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Aluminum Alloy Extrusions Press Cooled from an Elevated Temperature
+    Shaping Process for Production of T1, T2, T5 and T10-Type Tempers
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/b0945-06r14
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?B945-06R14
+docidentifier:
+- content: ASTM B0945-06R14
+  type: ASTM
+  primary: true
+- content: 10.1520/b0945-06r14
+  type: DOI
+date:
+- type: published
+  at: '2006'
+- type: approved
+  at: '2014-11-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: B07 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

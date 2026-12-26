@@ -1,0 +1,65 @@
+---
+id: ASTMC102293
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Methods for Chemical and Atomic Absorption Analysis of Uranium-Ore
+    Concentrate
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/c1022-93
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?C1022-93
+docidentifier:
+- content: ASTM C1022-93
+  type: ASTM
+  primary: true
+- content: 10.1520/c1022-93
+  type: DOI
+date:
+- type: published
+  at: '1993'
+- type: approved
+  at: '1993-11-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: C26 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

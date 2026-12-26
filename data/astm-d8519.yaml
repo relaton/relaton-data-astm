@@ -1,0 +1,64 @@
+---
+id: ASTMD8519
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Test Method for Determination of Hydrocarbon Types in Waste Plastic
+    Process Oil Using Gas Chromatography with Vacuum Ultraviolet Absorption Spectroscopy
+    Detection (GC-VUV)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d8519
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D8519
+docidentifier:
+- content: ASTM D8519
+  type: ASTM
+  primary: true
+- content: 10.1520/d8519
+  type: DOI
+date:
+- type: created
+  at: '2023-08-08'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D02 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

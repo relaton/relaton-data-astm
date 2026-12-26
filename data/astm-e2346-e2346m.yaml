@@ -1,0 +1,63 @@
+---
+id: ASTME2346E2346M
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide for Sensory Evaluation of Household Hard Surface-Cleaning Products
+    with Emphasis on Spray Triggers
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e2346_e2346m
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E2346E2346M
+docidentifier:
+- content: ASTM E2346/E2346M
+  type: ASTM
+  primary: true
+- content: 10.1520/e2346_e2346m
+  type: DOI
+date:
+- type: created
+  at: '2014-03-14'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E18 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

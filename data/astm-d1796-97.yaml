@@ -1,0 +1,65 @@
+---
+id: ASTMD179697
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Water and Sediment in Fuel Oils by the Centrifuge Method
+    (Laboratory Procedure)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d1796-97
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D1796-97
+docidentifier:
+- content: ASTM D1796-97
+  type: ASTM
+  primary: true
+- content: 10.1520/d1796-97
+  type: DOI
+date:
+- type: published
+  at: '1997'
+- type: approved
+  at: '1997-01-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D02 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

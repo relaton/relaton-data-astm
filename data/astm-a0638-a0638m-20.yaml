@@ -1,0 +1,65 @@
+---
+id: ASTMA0638A0638M20
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Precipitation Hardening Iron Base Superalloy Bars, Forgings,
+    and Forging Stock for High-Temperature Service
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0638_a0638m-20
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A638A638M-20
+docidentifier:
+- content: ASTM A0638/A0638M-20
+  type: ASTM
+  primary: true
+- content: 10.1520/a0638_a0638m-20
+  type: DOI
+date:
+- type: published
+  at: '2020'
+- type: approved
+  at: '2020-03-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,65 @@
+---
+id: ASTMD6347D6347M99
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Determination of Bulk Density of Coal Using Nuclear Backscatter
+    Depth Density Methods
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d6347_d6347m-99
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D6347D6347M-99
+docidentifier:
+- content: ASTM D6347/D6347M-99
+  type: ASTM
+  primary: true
+- content: 10.1520/d6347_d6347m-99
+  type: DOI
+date:
+- type: published
+  at: '1999'
+- type: approved
+  at: '1999-09-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D05 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

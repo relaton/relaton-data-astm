@@ -1,0 +1,65 @@
+---
+id: ASTME145503R10
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Obtaining Colorimetric Data from a Visual Display Unit Using
+    Tristimulus Colorimeters
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e1455-03r10
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E1455-03R10
+docidentifier:
+- content: ASTM E1455-03R10
+  type: ASTM
+  primary: true
+- content: 10.1520/e1455-03r10
+  type: DOI
+date:
+- type: published
+  at: '2003'
+- type: approved
+  at: '2010-03-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E12 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

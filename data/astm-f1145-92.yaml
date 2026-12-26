@@ -1,0 +1,64 @@
+---
+id: ASTMF114592
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Turnbuckles, Swaged, Welded, Forged
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f1145-92
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F1145-92
+docidentifier:
+- content: ASTM F1145-92
+  type: ASTM
+  primary: true
+- content: 10.1520/f1145-92
+  type: DOI
+date:
+- type: published
+  at: '1992'
+- type: approved
+  at: '1992-08-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F25 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

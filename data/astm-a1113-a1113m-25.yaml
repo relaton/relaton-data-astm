@@ -1,0 +1,65 @@
+---
+id: ASTMA1113A1113M25
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Corrugated Steel Structural Plate, Polymer-Coated, for
+    Field-Bolted Pipe, Pipe-Arches, and Arches
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a1113_a1113m-25
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A1113A1113M-25
+docidentifier:
+- content: ASTM A1113/A1113M-25
+  type: ASTM
+  primary: true
+- content: 10.1520/a1113_a1113m-25
+  type: DOI
+date:
+- type: published
+  at: '1925'
+- type: approved
+  at: '2025-10-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A05 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

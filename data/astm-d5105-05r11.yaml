@@ -1,0 +1,65 @@
+---
+id: ASTMD510505R11
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Performing Accelerated Outdoor Weathering of Pressure-Sensitive
+    Tapes Using Concentrated Natural Sunlight
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d5105-05r11
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D5105-05R11
+docidentifier:
+- content: ASTM D5105-05R11
+  type: ASTM
+  primary: true
+- content: 10.1520/d5105-05r11
+  type: DOI
+date:
+- type: published
+  at: '2005'
+- type: approved
+  at: '2011-08-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D10 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

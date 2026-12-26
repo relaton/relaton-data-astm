@@ -1,0 +1,65 @@
+---
+id: ASTME0154E0154M08AR19
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Methods for Water Vapor Retarders Used in Contact with Earth Under
+    Concrete Slabs, on Walls, or as Ground Cover
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e0154_e0154m-08ar19
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E154E154M-08AR19
+docidentifier:
+- content: ASTM E0154/E0154M-08AR19
+  type: ASTM
+  primary: true
+- content: 10.1520/e0154_e0154m-08ar19
+  type: DOI
+date:
+- type: published
+  at: '2008'
+- type: approved
+  at: '2019-07-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E06 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

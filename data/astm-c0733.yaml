@@ -1,0 +1,62 @@
+---
+id: ASTMC0733
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Volume Shrinkage of Latex Sealants
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/c0733
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?C733
+docidentifier:
+- content: ASTM C0733
+  type: ASTM
+  primary: true
+- content: 10.1520/c0733
+  type: DOI
+date:
+- type: approved
+  at: '2012-07-24'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: C24 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

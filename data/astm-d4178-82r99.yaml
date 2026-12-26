@@ -1,0 +1,59 @@
+---
+id: ASTMD417882R99
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Calibrating Moisture Analyzers
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d4178-82r99
+- type: src
+  content: http://www.astm.org/doiLink.cgi?D4178
+docidentifier:
+- content: ASTM D4178-82R99
+  type: ASTM
+  primary: true
+- content: 10.1520/d4178-82r99
+  type: DOI
+date:
+- type: issued
+  at: '1999'
+- type: published
+  at: '1999'
+- type: approved
+  at: '1999-06-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D02 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

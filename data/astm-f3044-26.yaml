@@ -1,0 +1,65 @@
+---
+id: ASTMF304426
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Evaluating the Potential for Galvanic Corrosion for Medical
+    Implants
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f3044-26
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F3044-26
+docidentifier:
+- content: ASTM F3044-26
+  type: ASTM
+  primary: true
+- content: 10.1520/f3044-26
+  type: DOI
+date:
+- type: published
+  at: '1926'
+- type: approved
+  at: '2026-02-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F04 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

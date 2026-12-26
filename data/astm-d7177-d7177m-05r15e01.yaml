@@ -1,0 +1,65 @@
+---
+id: ASTMD7177D7177M05R15E01
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Air Channel Evaluation of Polyvinyl Chloride (PVC) Dual
+    Track Seamed Geomembranes
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d7177_d7177m-05r15e01
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D7177D7177M-05R15E1
+docidentifier:
+- content: ASTM D7177/D7177M-05R15E01
+  type: ASTM
+  primary: true
+- content: 10.1520/d7177_d7177m-05r15e01
+  type: DOI
+date:
+- type: published
+  at: '2005'
+- type: approved
+  at: '2015-05-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D35 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

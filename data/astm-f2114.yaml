@@ -1,0 +1,60 @@
+---
+id: ASTMF2114
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide for ASTM Standard Test Methods, Standard Practices, and Typical Values
+    of a Membrane Switch
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f2114
+- type: src
+  content: http://www.astm.org/doiLink.cgi?F2114
+docidentifier:
+- content: ASTM F2114
+  type: ASTM
+  primary: true
+- content: 10.1520/f2114
+  type: DOI
+date:
+- type: issued
+  at: '2009'
+- type: published
+  at: '2009'
+- type: approved
+  at: '2009-06-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F01 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

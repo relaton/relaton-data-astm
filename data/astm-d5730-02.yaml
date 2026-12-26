@@ -1,0 +1,65 @@
+---
+id: ASTMD573002
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide for Site Characterization for Environmental Purposes With Emphasis
+    on Soil, Rock, the Vadose Zone and Groundwater
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d5730-02
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D5730-02
+docidentifier:
+- content: ASTM D5730-02
+  type: ASTM
+  primary: true
+- content: 10.1520/d5730-02
+  type: DOI
+date:
+- type: published
+  at: '2002'
+- type: approved
+  at: '2002-07-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D18 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

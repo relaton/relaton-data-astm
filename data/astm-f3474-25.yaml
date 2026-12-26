@@ -1,0 +1,65 @@
+---
+id: ASTMF347425
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Establishing Exoskeleton Functional Ergonomic Parameters and
+    Test Metrics
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f3474-25
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F3474-25
+docidentifier:
+- content: ASTM F3474-25
+  type: ASTM
+  primary: true
+- content: 10.1520/f3474-25
+  type: DOI
+date:
+- type: published
+  at: '1925'
+- type: approved
+  at: '2025-06-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F48 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

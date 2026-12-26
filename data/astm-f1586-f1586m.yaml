@@ -1,0 +1,60 @@
+---
+id: ASTMF1586F1586M
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: F1586 |Specification for Wrought Nitrogen Strengthened 21Chromium--10Nickel--3Manganese--2.5Molybdenum
+    Stainless Steel Alloy Bar for Surgical Implants (UNS S31675)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f1586_f1586m
+- type: src
+  content: http://www.astm.org/doiLink.cgi?F1586_F1586M
+docidentifier:
+- content: ASTM F1586/F1586M
+  type: ASTM
+  primary: true
+- content: 10.1520/f1586_f1586m
+  type: DOI
+date:
+- type: issued
+  at: '2013'
+- type: published
+  at: '2013'
+- type: approved
+  at: '2013-06-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F04 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

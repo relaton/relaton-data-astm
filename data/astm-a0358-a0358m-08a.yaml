@@ -1,0 +1,65 @@
+---
+id: ASTMA0358A0358M08A
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Electric-Fusion-Welded Austenitic Chromium-Nickel Stainless
+    Steel Pipe for High-Temperature Service and General Applications
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0358_a0358m-08a
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A358A358M-08A
+docidentifier:
+- content: ASTM A0358/A0358M-08A
+  type: ASTM
+  primary: true
+- content: 10.1520/a0358_a0358m-08a
+  type: DOI
+date:
+- type: published
+  at: '2008'
+- type: approved
+  at: '2008-12-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,60 @@
+---
+id: ASTME121397R08
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Minimum Resolvable Temperature Difference for Thermal Imaging
+    Systems
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e1213-97r08
+- type: src
+  content: http://www.astm.org/doiLink.cgi?E1213
+docidentifier:
+- content: ASTM E1213-97R08
+  type: ASTM
+  primary: true
+- content: 10.1520/e1213-97r08
+  type: DOI
+date:
+- type: issued
+  at: '2009'
+- type: published
+  at: '2009'
+- type: approved
+  at: '2009-03-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E07 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,59 @@
+---
+id: ASTMD1668
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Glass Fabrics (Woven and Treated) for Roofing and Waterproofing
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d1668
+- type: src
+  content: http://www.astm.org/doiLink.cgi?D1668
+docidentifier:
+- content: ASTM D1668
+  type: ASTM
+  primary: true
+- content: 10.1520/d1668
+  type: DOI
+date:
+- type: issued
+  at: '1900'
+- type: published
+  at: '1900'
+- type: approved
+  at: '1900-01-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D08 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

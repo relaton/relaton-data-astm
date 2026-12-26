@@ -1,0 +1,63 @@
+---
+id: ASTMA1091A1091M
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Specification for Steel Castings, Creep-Strength Enhanced Ferritic
+    Alloy, for Pressure-Containing Parts, Suitable for High Temperature Service
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a1091_a1091m
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A1091A1091M
+docidentifier:
+- content: ASTM A1091/A1091M
+  type: ASTM
+  primary: true
+- content: 10.1520/a1091_a1091m
+  type: DOI
+date:
+- type: created
+  at: '2016-05-11'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

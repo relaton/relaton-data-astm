@@ -1,0 +1,65 @@
+---
+id: ASTMA0911A0911M21
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Low-Relaxation Steel Bars for Prestressed Concrete Railroad
+    Ties
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0911_a0911m-21
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A911A911M-21
+docidentifier:
+- content: ASTM A0911/A0911M-21
+  type: ASTM
+  primary: true
+- content: 10.1520/a0911_a0911m-21
+  type: DOI
+date:
+- type: published
+  at: '2021'
+- type: approved
+  at: '2021-04-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

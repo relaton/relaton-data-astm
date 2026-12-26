@@ -1,0 +1,65 @@
+---
+id: ASTMA015036
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for High Tensile Strength Carbon-Silicon Steel Plates for
+    Boilers and Other Pressure Vessel; Replaced by A 212
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0150-36
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A150-36
+docidentifier:
+- content: ASTM A0150-36
+  type: ASTM
+  primary: true
+- content: 10.1520/a0150-36
+  type: DOI
+date:
+- type: published
+  at: '1936'
+- type: approved
+  at: '1936-01-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

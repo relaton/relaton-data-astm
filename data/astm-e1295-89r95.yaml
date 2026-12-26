@@ -1,0 +1,65 @@
+---
+id: ASTME129589R95
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide for Conducting Three-Brood, Renewal Toxicity Tests with Ceriodaphnia
+    dubia
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e1295-89r95
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E1295-89R95
+docidentifier:
+- content: ASTM E1295-89R95
+  type: ASTM
+  primary: true
+- content: 10.1520/e1295-89r95
+  type: DOI
+date:
+- type: published
+  at: '1989'
+- type: approved
+  at: '1995-03-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E47 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

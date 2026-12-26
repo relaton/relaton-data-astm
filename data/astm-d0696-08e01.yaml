@@ -1,0 +1,65 @@
+---
+id: ASTMD069608E01
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Coefficient of Linear Thermal Expansion of Plastics Between
+    -30C and 30C with a Vitreous Silica Dilatometer
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d0696-08e01
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D696-08E1
+docidentifier:
+- content: ASTM D0696-08E01
+  type: ASTM
+  primary: true
+- content: 10.1520/d0696-08e01
+  type: DOI
+date:
+- type: published
+  at: '2008'
+- type: approved
+  at: '2008-11-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D20 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

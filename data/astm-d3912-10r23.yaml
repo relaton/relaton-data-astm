@@ -1,0 +1,65 @@
+---
+id: ASTMD391210R23
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Chemical Resistance of Coatings and Linings for Use in
+    Nuclear Power Plants
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d3912-10r23
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D3912-10R23
+docidentifier:
+- content: ASTM D3912-10R23
+  type: ASTM
+  primary: true
+- content: 10.1520/d3912-10r23
+  type: DOI
+date:
+- type: published
+  at: '2010'
+- type: approved
+  at: '2023-04-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D33 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,65 @@
+---
+id: ASTMA0178A0178M02R07
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Electric-Resistance-Welded Carbon Steel and Carbon-Manganese
+    Steel Boiler and Superheater Tubes
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0178_a0178m-02r07
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A178A178M-02R07
+docidentifier:
+- content: ASTM A0178/A0178M-02R07
+  type: ASTM
+  primary: true
+- content: 10.1520/a0178_a0178m-02r07
+  type: DOI
+date:
+- type: published
+  at: '2002'
+- type: approved
+  at: '2007-11-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

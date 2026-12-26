@@ -1,0 +1,63 @@
+---
+id: ASTMD8563
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Guide for Measurement of Gas Permeability and Gas Diffusivity
+    of Carbon  and Graphite
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d8563
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D8563
+docidentifier:
+- content: ASTM D8563
+  type: ASTM
+  primary: true
+- content: 10.1520/d8563
+  type: DOI
+date:
+- type: created
+  at: '2025-01-09'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D02 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,60 @@
+---
+id: ASTMC156903R09
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Wind Resistance of Concrete and Clay Roof Tiles (Wind Tunnel
+    Method)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/c1569-03r09
+- type: src
+  content: http://www.astm.org/doiLink.cgi?C1569
+docidentifier:
+- content: ASTM C1569-03R09
+  type: ASTM
+  primary: true
+- content: 10.1520/c1569-03r09
+  type: DOI
+date:
+- type: issued
+  at: '2009'
+- type: published
+  at: '2009'
+- type: approved
+  at: '2009-06-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: C15 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

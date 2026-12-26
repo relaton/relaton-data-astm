@@ -1,0 +1,62 @@
+---
+id: ASTME3008E3008M
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Classification for Transportation Surface ElementsUNIFORMAT II
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e3008_e3008m
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E3008E3008M
+docidentifier:
+- content: ASTM E3008/E3008M
+  type: ASTM
+  primary: true
+- content: 10.1520/e3008_e3008m
+  type: DOI
+date:
+- type: created
+  at: '2016-06-27'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E06 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

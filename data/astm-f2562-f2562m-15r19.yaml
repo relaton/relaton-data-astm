@@ -1,0 +1,65 @@
+---
+id: ASTMF2562F2562M15R19
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Steel Reinforced Thermoplastic Ribbed Pipe and Fittings
+    for Non-Pressure Drainage and Sewerage
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f2562_f2562m-15r19
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F2562F2562M-15R19
+docidentifier:
+- content: ASTM F2562/F2562M-15R19
+  type: ASTM
+  primary: true
+- content: 10.1520/f2562_f2562m-15r19
+  type: DOI
+date:
+- type: published
+  at: '2015'
+- type: approved
+  at: '2019-11-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F17 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

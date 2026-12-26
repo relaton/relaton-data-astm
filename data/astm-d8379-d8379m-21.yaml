@@ -1,0 +1,65 @@
+---
+id: ASTMD8379D8379M21
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Practice for Evaluating Nighttime Retroreflective Sheeting Effectiveness  Using
+    Positive-Contrast Textual Sign Scenario Performance Analysis
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d8379_d8379m-21
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D8379D8379M-21
+docidentifier:
+- content: ASTM D8379/D8379M-21
+  type: ASTM
+  primary: true
+- content: 10.1520/d8379_d8379m-21
+  type: DOI
+date:
+- type: published
+  at: '2021'
+- type: approved
+  at: '2021-11-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D04 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

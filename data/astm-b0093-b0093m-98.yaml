@@ -1,0 +1,65 @@
+---
+id: ASTMB0093B0093M98
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Magnesium Alloys in Ingot Form for Sand Castings, Permanent
+    Mold Castings, and Die Castings
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/b0093_b0093m-98
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?B93B93M-98
+docidentifier:
+- content: ASTM B0093/B0093M-98
+  type: ASTM
+  primary: true
+- content: 10.1520/b0093_b0093m-98
+  type: DOI
+date:
+- type: published
+  at: '1998'
+- type: approved
+  at: '1998-10-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: B07 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

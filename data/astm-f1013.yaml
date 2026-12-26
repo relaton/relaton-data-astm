@@ -1,0 +1,63 @@
+---
+id: ASTMF1013
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Determining the Performance of a Liquid/Liquid Separator System
+    Employing a Single-Pass, Constant-Rate, Non-Solids Test (Discontinued 2002)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f1013
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F1013
+docidentifier:
+- content: ASTM F1013
+  type: ASTM
+  primary: true
+- content: 10.1520/f1013
+  type: DOI
+date:
+- type: approved
+  at: '2002-05-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F21 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

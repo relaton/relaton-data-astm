@@ -1,0 +1,64 @@
+---
+id: ASTMC138714
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide for the Determination of Technetium-99 in Soil
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/c1387-14
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?C1387-14
+docidentifier:
+- content: ASTM C1387-14
+  type: ASTM
+  primary: true
+- content: 10.1520/c1387-14
+  type: DOI
+date:
+- type: published
+  at: '2014'
+- type: approved
+  at: '2014-01-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: C26 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

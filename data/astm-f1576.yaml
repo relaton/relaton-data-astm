@@ -1,0 +1,60 @@
+---
+id: ASTMF1576
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Guide for:Selection of Security Control Systems Part II-Defining
+    the Central Control System (Discontinued 1999)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f1576
+- type: src
+  content: http://www.astm.org/doiLink.cgi?F1576
+docidentifier:
+- content: ASTM F1576
+  type: ASTM
+  primary: true
+- content: 10.1520/f1576
+  type: DOI
+date:
+- type: issued
+  at: '1999'
+- type: published
+  at: '1999'
+- type: approved
+  at: '1999-01-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F33 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

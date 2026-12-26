@@ -1,0 +1,65 @@
+---
+id: ASTME0580E0580M11AE01
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Installation of Ceiling Suspension Systems for Acoustical
+    Tile and Lay-in Panels in Areas Subject to Earthquake Ground Motions
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e0580_e0580m-11ae01
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E580E580M-11AE1
+docidentifier:
+- content: ASTM E0580/E0580M-11AE01
+  type: ASTM
+  primary: true
+- content: 10.1520/e0580_e0580m-11ae01
+  type: DOI
+date:
+- type: published
+  at: '2011'
+- type: approved
+  at: '2011-05-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E33 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

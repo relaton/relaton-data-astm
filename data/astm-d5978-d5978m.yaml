@@ -1,0 +1,62 @@
+---
+id: ASTMD5978D5978M
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide for Maintenance and Rehabilitation of Groundwater Monitoring Wells
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d5978_d5978m
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D5978D5978M
+docidentifier:
+- content: ASTM D5978/D5978M
+  type: ASTM
+  primary: true
+- content: 10.1520/d5978_d5978m
+  type: DOI
+date:
+- type: created
+  at: '2016-07-19'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D18 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

@@ -1,0 +1,65 @@
+---
+id: ASTMA0226A0226M95
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Specification for:Electric-Resistance-Welded Carbon Steel Boiler
+    and Superheater Tubes for High-Pressure Service (Discontinued 1997)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0226_a0226m-95
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A226A226M-95
+docidentifier:
+- content: ASTM A0226/A0226M-95
+  type: ASTM
+  primary: true
+- content: 10.1520/a0226_a0226m-95
+  type: DOI
+date:
+- type: published
+  at: '1995'
+- type: approved
+  at: '1997-03-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

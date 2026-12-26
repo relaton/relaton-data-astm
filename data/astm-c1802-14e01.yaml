@@ -1,0 +1,65 @@
+---
+id: ASTMC180214E01
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Design, Testing, Manufacture, Selection, and Installation
+    of Fabricated Metal Access Hatches for Utility, Water, and Wastewater Structures
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/c1802-14e01
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?C1802-14E1
+docidentifier:
+- content: ASTM C1802-14E01
+  type: ASTM
+  primary: true
+- content: 10.1520/c1802-14e01
+  type: DOI
+date:
+- type: published
+  at: '2014'
+- type: approved
+  at: '2014-12-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: C27 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

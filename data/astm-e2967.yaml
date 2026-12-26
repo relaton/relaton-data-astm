@@ -1,0 +1,64 @@
+---
+id: ASTME2967
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Assessing the Ability of Pre-wetted Towelettes to Remove
+    and Transfer Bacterial Contamination on Hard, Non-Porous Environmental Surfaces
+    Using the Wiperator
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e2967
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E2967
+docidentifier:
+- content: ASTM E2967
+  type: ASTM
+  primary: true
+- content: 10.1520/e2967
+  type: DOI
+date:
+- type: approved
+  at: '2024-01-02'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E35 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

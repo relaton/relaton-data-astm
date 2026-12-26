@@ -1,0 +1,64 @@
+---
+id: ASTMC160323
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Measurement of Solids in Water
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/c1603-23
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?C1603-23
+docidentifier:
+- content: ASTM C1603-23
+  type: ASTM
+  primary: true
+- content: 10.1520/c1603-23
+  type: DOI
+date:
+- type: published
+  at: '2023'
+- type: approved
+  at: '2023-02-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: C09 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

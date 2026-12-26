@@ -1,0 +1,64 @@
+---
+id: ASTME2831E2831M11R25
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide for Deployment of Blast Resistant Trash Receptacles in Crowded Places
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e2831_e2831m-11r25
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E2831E2831M-11R25
+docidentifier:
+- content: ASTM E2831/E2831M-11R25
+  type: ASTM
+  primary: true
+- content: 10.1520/e2831_e2831m-11r25
+  type: DOI
+date:
+- type: published
+  at: '2011'
+- type: approved
+  at: '2025-03-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E54 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

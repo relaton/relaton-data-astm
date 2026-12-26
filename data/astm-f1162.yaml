@@ -1,0 +1,59 @@
+---
+id: ASTMF1162
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Pole Vault Landing Systems
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f1162
+- type: src
+  content: http://www.astm.org/doiLink.cgi?F1162
+docidentifier:
+- content: ASTM F1162
+  type: ASTM
+  primary: true
+- content: 10.1520/f1162
+  type: DOI
+date:
+- type: issued
+  at: '2011'
+- type: published
+  at: '2011'
+- type: approved
+  at: '2011-03-31'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F08 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

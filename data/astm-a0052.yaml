@@ -1,0 +1,63 @@
+---
+id: ASTMA0052
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Lap-Welded and Seamless Steel and Wrought-Iron Boiler
+    Tubes for Stationary Service; Replaced by A 83
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0052
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A52
+docidentifier:
+- content: ASTM A0052
+  type: ASTM
+  primary: true
+- content: 10.1520/a0052
+  type: DOI
+date:
+- type: approved
+  at: '1924-01-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

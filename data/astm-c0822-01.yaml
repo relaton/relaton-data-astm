@@ -1,0 +1,64 @@
+---
+id: ASTMC082201
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Terminology Relating to Concrete Pipe and Related Products
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/c0822-01
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?C822-01
+docidentifier:
+- content: ASTM C0822-01
+  type: ASTM
+  primary: true
+- content: 10.1520/c0822-01
+  type: DOI
+date:
+- type: published
+  at: '2001'
+- type: approved
+  at: '2001-06-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: C13 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

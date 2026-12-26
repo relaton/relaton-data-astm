@@ -1,0 +1,67 @@
+---
+id: ASTMA057184R97
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Austenitic Ductile Iron Castings for Pressure-Containing
+    Parts Suitable for Low-Temperature Service [Metric](Discontinued 2001)Replaced
+    by A 571/A 571M A0571_A0571M |Specification for Austenitic Ductile Iron Castings
+    for Pressure-Containing Parts Suitable for Low-Temperature Service
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0571-84r97
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A571-84R97
+docidentifier:
+- content: ASTM A0571-84R97
+  type: ASTM
+  primary: true
+- content: 10.1520/a0571-84r97
+  type: DOI
+date:
+- type: published
+  at: '1984'
+- type: approved
+  at: '1997-04-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A04 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

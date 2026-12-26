@@ -1,0 +1,64 @@
+---
+id: ASTME051719
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Plastic Strain Ratio r for Sheet Metal
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e0517-19
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E517-19
+docidentifier:
+- content: ASTM E0517-19
+  type: ASTM
+  primary: true
+- content: 10.1520/e0517-19
+  type: DOI
+date:
+- type: published
+  at: '2019'
+- type: approved
+  at: '2019-10-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E28 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

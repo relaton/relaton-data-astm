@@ -1,0 +1,64 @@
+---
+id: ASTMD401083R95
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for:Waterless Hand Cleaner
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d4010-83r95
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D4010-83R95
+docidentifier:
+- content: ASTM D4010-83R95
+  type: ASTM
+  primary: true
+- content: 10.1520/d4010-83r95
+  type: DOI
+date:
+- type: published
+  at: '1983'
+- type: approved
+  at: '1995-03-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D12 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

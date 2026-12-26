@@ -1,0 +1,65 @@
+---
+id: ASTME043097R03
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Methods for Measurement of Gloss of High-Gloss Surfaces by Abridged
+    Goniophotometry
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e0430-97r03
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E430-97R03
+docidentifier:
+- content: ASTM E0430-97R03
+  type: ASTM
+  primary: true
+- content: 10.1520/e0430-97r03
+  type: DOI
+date:
+- type: published
+  at: '1997'
+- type: approved
+  at: '2003-01-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E12 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

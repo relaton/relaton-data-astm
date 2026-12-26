@@ -1,0 +1,63 @@
+---
+id: ASTMD7586D7586M
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Quantification of Air Intrusion in Low-Sloped Mechanically
+    Attached Membrane Roof Assemblies
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d7586_d7586m
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D7586D7586M
+docidentifier:
+- content: ASTM D7586/D7586M
+  type: ASTM
+  primary: true
+- content: 10.1520/d7586_d7586m
+  type: DOI
+date:
+- type: approved
+  at: '2020-01-07'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D08 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

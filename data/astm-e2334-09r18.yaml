@@ -1,0 +1,66 @@
+---
+id: ASTME233409R18
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Setting an Upper Confidence Bound For a Fraction or Number
+    of Non-Conforming items, or a Rate of Occurrence for Non-conformities, Using Attribute
+    Data, When There is a Zero Response in the Sample
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e2334-09r18
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E2334-09R18
+docidentifier:
+- content: ASTM E2334-09R18
+  type: ASTM
+  primary: true
+- content: 10.1520/e2334-09r18
+  type: DOI
+date:
+- type: published
+  at: '2009'
+- type: approved
+  at: '2018-09-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E11 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

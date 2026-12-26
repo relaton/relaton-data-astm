@@ -1,0 +1,62 @@
+---
+id: ASTMA0951A0951M
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Steel Wire for Masonry Joint Reinforcement
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0951_a0951m
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A951A951M
+docidentifier:
+- content: ASTM A0951/A0951M
+  type: ASTM
+  primary: true
+- content: 10.1520/a0951_a0951m
+  type: DOI
+date:
+- type: created
+  at: '2008-12-18'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

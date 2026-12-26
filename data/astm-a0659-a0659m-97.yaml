@@ -1,0 +1,65 @@
+---
+id: ASTMA0659A0659M97
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Commercial Steel (CS), Sheet and Strip, Carbon (0.16
+    Maximum to 0.25 Maximum Percent), Hot-Rolled
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a0659_a0659m-97
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A659A659M-97
+docidentifier:
+- content: ASTM A0659/A0659M-97
+  type: ASTM
+  primary: true
+- content: 10.1520/a0659_a0659m-97
+  type: DOI
+date:
+- type: published
+  at: '1997'
+- type: approved
+  at: '1997-03-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: A01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

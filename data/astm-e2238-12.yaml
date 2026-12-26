@@ -1,0 +1,64 @@
+---
+id: ASTME223812
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide for Evacuation Route Diagrams
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e2238-12
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E2238-12
+docidentifier:
+- content: ASTM E2238-12
+  type: ASTM
+  primary: true
+- content: 10.1520/e2238-12
+  type: DOI
+date:
+- type: published
+  at: '2012'
+- type: approved
+  at: '2012-10-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E34 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

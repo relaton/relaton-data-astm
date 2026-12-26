@@ -1,0 +1,65 @@
+---
+id: ASTMD8650D8650M26
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Test Method for Determining Low-Temperature Flexibility of Liquid-Applied
+    Polymeric  Membranes Used in Roofing and Waterproofing
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d8650_d8650m-26
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D8650D8650M-26
+docidentifier:
+- content: ASTM D8650/D8650M-26
+  type: ASTM
+  primary: true
+- content: 10.1520/d8650_d8650m-26
+  type: DOI
+date:
+- type: published
+  at: '1926'
+- type: approved
+  at: '2026-05-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D08 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

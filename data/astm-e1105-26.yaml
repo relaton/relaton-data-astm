@@ -1,0 +1,66 @@
+---
+id: ASTME110526
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Field Determination of Water Penetration of Installed Exterior
+    Windows, Skylights, Doors, and Curtain Walls, by Uniform or Cyclic Static Air
+    Pressure Difference
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e1105-26
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E1105-26
+docidentifier:
+- content: ASTM E1105-26
+  type: ASTM
+  primary: true
+- content: 10.1520/e1105-26
+  type: DOI
+date:
+- type: published
+  at: '1926'
+- type: approved
+  at: '2026-10-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E06 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

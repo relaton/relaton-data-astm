@@ -1,0 +1,65 @@
+---
+id: ASTMA20161
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Carbon-Silicon Steel Plates of Intermediate Tensile Ranges
+    for Fusion-Welded Boilers and Other Pressure Vessels; Replaced by A 515, A 516
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/a201-61
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?A201-61
+docidentifier:
+- content: ASTM A201-61
+  type: ASTM
+  primary: true
+- content: 10.1520/a201-61
+  type: DOI
+date:
+- type: published
+  at: '1961'
+- type: approved
+  at: '1961-01-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

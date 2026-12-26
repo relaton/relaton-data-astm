@@ -1,0 +1,60 @@
+---
+id: ASTMD4816
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for:Specific Heat of Aircraft Turbine Fuels by Thermal Analysis
+    (Discontinued 2000; Replaced by E 1269)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d4816
+- type: src
+  content: http://www.astm.org/doiLink.cgi?D4816
+docidentifier:
+- content: ASTM D4816
+  type: ASTM
+  primary: true
+- content: 10.1520/d4816
+  type: DOI
+date:
+- type: issued
+  at: '1999'
+- type: published
+  at: '1999'
+- type: approved
+  at: '1999-11-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D02 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

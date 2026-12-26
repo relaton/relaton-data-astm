@@ -1,0 +1,65 @@
+---
+id: ASTMF106403
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Sampling and Inspection of Complete and Incomplete Alpine
+    Ski/Binding/Boot Systems in Rental Applications
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f1064-03
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F1064-03
+docidentifier:
+- content: ASTM F1064-03
+  type: ASTM
+  primary: true
+- content: 10.1520/f1064-03
+  type: DOI
+date:
+- type: published
+  at: '2003'
+- type: approved
+  at: '2003-07-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F27 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

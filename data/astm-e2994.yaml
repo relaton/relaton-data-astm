@@ -1,0 +1,64 @@
+---
+id: ASTME2994
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Test Method for Analysis of Titanium and Titanium Alloys by Spark
+    Atomic Emission Spectrometry and Glow Discharge Atomic Emission Spectrometry (Performance-Based
+    Method)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/e2994
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?E2994
+docidentifier:
+- content: ASTM E2994
+  type: ASTM
+  primary: true
+- content: 10.1520/e2994
+  type: DOI
+date:
+- type: created
+  at: '2016-05-12'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: E01 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

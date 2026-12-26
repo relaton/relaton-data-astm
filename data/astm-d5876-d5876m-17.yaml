@@ -1,0 +1,66 @@
+---
+id: ASTMD5876D5876M17
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide for Use of Direct Rotary Wireline Casing Advancement Drilling Methods
+    for Geoenvironmental Exploration and Installation of Subsurface Water-Quality
+    Monitoring Devices
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d5876_d5876m-17
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D5876D5876M-17
+docidentifier:
+- content: ASTM D5876/D5876M-17
+  type: ASTM
+  primary: true
+- content: 10.1520/d5876_d5876m-17
+  type: DOI
+date:
+- type: published
+  at: '2017'
+- type: approved
+  at: '2017-12-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D18 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

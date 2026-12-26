@@ -1,0 +1,64 @@
+---
+id: ASTMD419588R03
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Guide for Water Analysis for Reverse Osmosis and Nanofiltration Application
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d4195-88r03
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D4195-88R03
+docidentifier:
+- content: ASTM D4195-88R03
+  type: ASTM
+  primary: true
+- content: 10.1520/d4195-88r03
+  type: DOI
+date:
+- type: published
+  at: '1988'
+- type: approved
+  at: '2003-06-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D19 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: guide
+  flavor: astm

@@ -1,0 +1,65 @@
+---
+id: ASTMD592799A
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Classification System for andBasis for Specifications for Thermoplastic
+    Polyester (TPES) Injection and Extrusion Materials Based on ISO Test Methods
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d5927-99a
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D5927-99A
+docidentifier:
+- content: ASTM D5927-99A
+  type: ASTM
+  primary: true
+- content: 10.1520/d5927-99a
+  type: DOI
+date:
+- type: published
+  at: '1999'
+- type: approved
+  at: '1999-11-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D20 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

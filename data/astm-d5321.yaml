@@ -1,0 +1,60 @@
+---
+id: ASTMD5321
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Determining the Coefficient of Soil and Geosynthetic or
+    Geosynthetic and Geosynthetic Friction by the Direct Shear Method
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d5321
+- type: src
+  content: http://www.astm.org/doiLink.cgi?D5321
+docidentifier:
+- content: ASTM D5321
+  type: ASTM
+  primary: true
+- content: 10.1520/d5321
+  type: DOI
+date:
+- type: issued
+  at: '1900'
+- type: published
+  at: '1900'
+- type: approved
+  at: '1900-07-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D35 Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

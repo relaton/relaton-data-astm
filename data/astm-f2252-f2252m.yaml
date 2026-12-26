@@ -1,0 +1,63 @@
+---
+id: ASTMF2252F2252M
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Practice for Evaluating Ink or Coating Adhesion to Flexible Packaging Materials
+    Using Tape
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f2252_f2252m
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F2252F2252M
+docidentifier:
+- content: ASTM F2252/F2252M
+  type: ASTM
+  primary: true
+- content: 10.1520/f2252_f2252m
+  type: DOI
+date:
+- type: created
+  at: '2013-10-11'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F02 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

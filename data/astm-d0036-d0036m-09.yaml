@@ -1,0 +1,64 @@
+---
+id: ASTMD0036D0036M09
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Softening Point of Bitumen (Ring-and-Ball Apparatus)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d0036_d0036m-09
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D36D36M-09
+docidentifier:
+- content: ASTM D0036/D0036M-09
+  type: ASTM
+  primary: true
+- content: 10.1520/d0036_d0036m-09
+  type: DOI
+date:
+- type: published
+  at: '2009'
+- type: approved
+  at: '2009-12-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D08 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

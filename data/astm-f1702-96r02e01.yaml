@@ -1,0 +1,65 @@
+---
+id: ASTMF170296R02E01
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Test Method for Measuring Impact-Attenuation Characteristics of Natural
+    Playing Surface Systems Using a Lightweight Portable Apparatus
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/f1702-96r02e01
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?F1702-96R02E1
+docidentifier:
+- content: ASTM F1702-96R02E01
+  type: ASTM
+  primary: true
+- content: 10.1520/f1702-96r02e01
+  type: DOI
+date:
+- type: published
+  at: '1996'
+- type: approved
+  at: '2002-08-16'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: F08 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,65 @@
+---
+id: ASTMD542393R99
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Forced-Convection Laboratory Ovens for Evaluation of
+    Electrical Insulation
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d5423-93r99
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D5423-93R99
+docidentifier:
+- content: ASTM D5423-93R99
+  type: ASTM
+  primary: true
+- content: 10.1520/d5423-93r99
+  type: DOI
+date:
+- type: published
+  at: '1993'
+- type: approved
+  at: '1999-03-10'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D09 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

@@ -1,0 +1,63 @@
+---
+id: ASTMD3754
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Specification for Fiberglass (Glass-Fiber-Reinforced Thermosetting-Resin)
+    Sewer and Industrial Pressure Pipe
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d3754
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D3754
+docidentifier:
+- content: ASTM D3754
+  type: ASTM
+  primary: true
+- content: 10.1520/d3754
+  type: DOI
+date:
+- type: created
+  at: '2008-12-18'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: D20 Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm

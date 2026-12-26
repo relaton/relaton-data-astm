@@ -1,0 +1,64 @@
+---
+id: ASTMD420593R94E01
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Standard Guide for:Flammability and Combustion Testing of Rubber-Like Materials
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.1520/d4205-93r94e01
+- type: src
+  content: http://www.astm.org/cgi-bin/resolver.cgi?D4205-93R94E1
+docidentifier:
+- content: ASTM D4205-93R94E01
+  type: ASTM
+  primary: true
+- content: 10.1520/d4205-93r94e01
+  type: DOI
+date:
+- type: published
+  at: '1993'
+- type: approved
+  at: '1994-12-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: _ Committee
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: ASTM International
+    abbreviation:
+      content: ASTM
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASTM International
+    abbreviation:
+      content: ASTM
+    identifier:
+    - type: uri
+      content: https://www.astm.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: West Conshohocken
+  region:
+  - content: PA
+ext:
+  doctype:
+    content: standard
+  flavor: astm
