@@ -1,0 +1,45 @@
+= relaton-data-astm
+
+Bibliographic data of ASTM International publications in Relaton YAML format, for the
+`Relaton::Astm` flavor of the
+https://github.com/relaton/relaton[relaton] gem.
+
+== Source
+
+ASTM International deposits every standard with a DOI under the Crossref prefix `10.1520` — 110,620 works of type `standard` at the 2026-12-26 count — and the deposit is the catalogue: the designation is read off the DOI suffix (`10.1520/f0136-11` is `ASTM F0136-11`). The storefront (store.astm.org) is deliberately not the source: its `robots.txt` disallows the catalogue paths and its product data sits behind a GraphQL endpoint.
+
+Only factual bibliographic metadata is copied: the designation, title,
+publication dates, edition, status, relations and the publisher as the
+source states them.
+
+== Contents
+
+`data/*.yaml`:: one Relaton YAML document per ASTM International document
+`index-v2.yaml`, `index-v2.zip`:: the pubid (`Pubid::Astm::Identifier`)
+  index
+
+The machine index (manifest and shards) is published on GitHub Pages at
+https://relaton.github.io/relaton-data-astm/ and read by
+`Relaton::Astm::Bibliography`.
+
+== Crawl
+
+[source,sh]
+----
+bundle install
+bundle exec relaton-fetch astm        # crawl into ./
+bundle exec relaton-fetch check astm  # round-trip check of data/*.yaml
+bundle exec ruby check_data.rb              # the shared check-data workflow
+----
+
+The daily `Crawler` workflow runs `relaton-fetch astm`, records
+`provenance.json` and `crawl-report.json`, and commits the result. `Deploy`
+then publishes the Pages index, and `api.relaton.org ingest` tells the API
+to re-ingest the flavor.
+
+== Workflows
+
+The files in `.github/workflows/` are managed by
+https://github.com/relaton/support[relaton/support] (Cimas), except
+`api-relaton-dispatch.yml`, which this repo owns. Do not edit the synced
+ones here: change the templates in `support/cimas-config/gh-actions/`.
