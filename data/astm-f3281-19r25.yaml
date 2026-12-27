@@ -4,8 +4,8 @@ schema_version: v1.5.6
 type: standard
 title:
 - script: Latn
-  content: 'Additive manufacturing	Design	Part 2: Laser-based powder bed fusion of
-    polymers'
+  content: "Additive manufacturing\tDesign\tPart 2: Laser-based powder bed fusion
+    of polymers"
   type: main
 source:
 - type: DOI

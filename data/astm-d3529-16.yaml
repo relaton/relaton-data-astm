@@ -4,10 +4,8 @@ schema_version: v1.5.6
 type: standard
 title:
 - script: Latn
-  content: |-
-    Test Methods for Constituent Content of Composite Prepreg
-    D3529_D3529M								   |Test Method for
-    Matrix Solids Content and Matrix Content of Composite Prepreg
+  content: "Test Methods for Constituent Content of Composite Prepreg\nD3529_D3529M\t\t\t\t\t\t\t\t
+    \  |Test Method for\nMatrix Solids Content and Matrix Content of Composite Prepreg"
   type: main
 source:
 - type: DOI

@@ -4,8 +4,8 @@ schema_version: v1.5.6
 type: standard
 title:
 - script: Latn
-  content: 'Test Method for Evaluating the Performance of Antimicrobials in or on
-    Polymeric Solids Against Staining by Streptomyce species	(A Pink Stain Organism)'
+  content: "Test Method for Evaluating the Performance of Antimicrobials in or on
+    Polymeric Solids Against Staining by Streptomyce species\t(A Pink Stain Organism)"
   type: main
 source:
 - type: DOI

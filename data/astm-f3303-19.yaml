@@ -4,8 +4,8 @@ schema_version: v1.5.6
 type: standard
 title:
 - script: Latn
-  content: 'Additive Manufacturing	Process Characteristics and Performance: Practice
-    for Metal Powder Bed Fusion Process to Meet Critical Applications'
+  content: "Additive Manufacturing\tProcess Characteristics and Performance: Practice
+    for Metal Powder Bed Fusion Process to Meet Critical Applications"
   type: main
 source:
 - type: DOI

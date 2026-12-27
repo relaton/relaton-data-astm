@@ -4,9 +4,9 @@ schema_version: v1.5.6
 type: standard
 title:
 - script: Latn
-  content: 'Practice for Determination of Nonylphenol Polyethoxylates (NPnEO, 3	n  18)
-    and Octylphenol Polyethoxylates (OPnEO, 2  n  12) in Water by Single Reaction
-    Monitoring (SRM) Liquid Chromatography/ Tandem Mass Spectrometry (LC/MS/MS)'
+  content: "Practice for Determination of Nonylphenol Polyethoxylates (NPnEO, 3\tn
+    \ 18) and Octylphenol Polyethoxylates (OPnEO, 2  n  12) in Water by Single Reaction
+    Monitoring (SRM) Liquid Chromatography/ Tandem Mass Spectrometry (LC/MS/MS)"
   type: main
 source:
 - type: DOI
