@@ -4,9 +4,9 @@ schema_version: v1.5.6
 type: standard
 title:
 - script: Latn
-  content: "Guide for Additive manufacturing\tInstallation/Operation and Performance
+  content: 'Guide for Additive manufacturing	Installation/Operation and Performance
     Qualification (IQ/OQ/PQ) of Laser-Beam Powder Bed Fusion Equipment for Production
-    Manufacturing"
+    Manufacturing'
   type: main
 source:
 - type: DOI

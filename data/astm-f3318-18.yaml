@@ -4,8 +4,8 @@ schema_version: v1.5.6
 type: standard
 title:
 - script: Latn
-  content: "for Additive Manufacturing\tFinished Part Properties  Specification for
-    AlSi10Mg with Powder Bed Fusion  Laser Beam"
+  content: 'for Additive Manufacturing	Finished Part Properties  Specification for
+    AlSi10Mg with Powder Bed Fusion  Laser Beam'
   type: main
 source:
 - type: DOI

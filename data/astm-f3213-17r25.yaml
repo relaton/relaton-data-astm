@@ -4,8 +4,8 @@ schema_version: v1.5.6
 type: standard
 title:
 - script: Latn
-  content: "for Additive Manufacturing\tFinished Part Properties  Standard Specification
-    for Cobalt-28 Chromium-6 Molybdenum via Powder Bed Fusion"
+  content: 'for Additive Manufacturing	Finished Part Properties  Standard Specification
+    for Cobalt-28 Chromium-6 Molybdenum via Powder Bed Fusion'
   type: main
 source:
 - type: DOI

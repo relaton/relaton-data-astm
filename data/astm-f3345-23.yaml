@@ -4,8 +4,8 @@ schema_version: v1.5.6
 type: standard
 title:
 - script: Latn
-  content: "Additive manufacturing\tTest artifacts\tGeometric capability assessment
-    of additive manufacturing systems"
+  content: 'Additive manufacturing	Test artifacts	Geometric capability assessment
+    of additive manufacturing systems'
   type: main
 source:
 - type: DOI
