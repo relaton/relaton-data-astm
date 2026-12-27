@@ -4,9 +4,9 @@ schema_version: v1.5.6
 type: standard
 title:
 - script: Latn
-  content: "Additive manufacturing\tSystem performance and reliability  Acceptance
+  content: 'Additive manufacturing	System performance and reliability  Acceptance
     tests for laser metal powder-bed fusion machines for metallic materials for aerospace
-    application"
+    application'
   type: main
 source:
 - type: DOI
