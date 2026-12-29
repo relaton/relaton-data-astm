@@ -651696,6 +651696,13 @@
   :file: data/astm-d6769-d6769m-02r18.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '6769'
+    year: '1926'
+    letter: D
+    dual_m: true
+  :file: data/astm-d6769-d6769m-26.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '6770'
     year: '2002'
     letter: D
