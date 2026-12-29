@@ -1169,6 +1169,12 @@
   :file: data/astm-g0005-94r99e01.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0005'
+    year: '2018'
+    letter: C
+  :file: data/astm-c0005-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0006'
     year: '2000'
     letter: A
@@ -13384,6 +13390,13 @@
   :file: data/astm-g0063-99r07.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0063'
+    year: '2007'
+    letter: B
+    reapproval: R18
+  :file: data/astm-b0063-07r18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0064'
     letter: A
   :file: data/astm-a0064.yaml
@@ -17237,6 +17250,14 @@
     sub_year: A
     reapproval: R13
   :file: data/astm-g0081-97ar13.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0081'
+    year: '1997'
+    letter: G
+    sub_year: A
+    reapproval: R18
+  :file: data/astm-g0081-97ar18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0082'
@@ -29068,6 +29089,12 @@
   :file: data/astm-g0124-95r03.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0124'
+    year: '2018'
+    letter: G
+  :file: data/astm-g0124-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0125'
     year: '2024'
     letter: A
@@ -35967,6 +35994,12 @@
     letter: G
     reapproval: R26
   :file: data/astm-g0148-97r26.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0148'
+    year: '2018'
+    letter: B
+  :file: data/astm-b0148-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0149'
@@ -48126,6 +48159,12 @@
   :file: data/astm-f0204-76r96e01.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0204'
+    year: '2018'
+    letter: C
+  :file: data/astm-c0204-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0205'
     letter: B
   :file: data/astm-b0205.yaml
@@ -58803,6 +58842,13 @@
   :file: data/astm-b0253-87r99e01.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0253'
+    year: '2018'
+    letter: E
+    sub_year: A
+  :file: data/astm-e0253-18a.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0254'
     year: '1997'
     letter: A
@@ -59408,6 +59454,12 @@
     letter: E
     reapproval: R96
   :file: data/astm-e0258-67r96e01.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0258'
+    year: '2018'
+    letter: B
+  :file: data/astm-b0258-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0259'
@@ -67408,6 +67460,12 @@
   :file: data/astm-c0308-18r23.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0308'
+    year: '2018'
+    letter: C
+  :file: data/astm-c0308-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0309'
     year: '2001'
     letter: A
@@ -68460,6 +68518,13 @@
     letter: F
     reapproval: R03
   :file: data/astm-f0312-97r03.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0312'
+    year: '2018'
+    letter: A
+    dual_m: true
+  :file: data/astm-a0312-a0312m-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0313'
@@ -98385,6 +98450,13 @@
   :file: data/astm-f0457-94r99.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0457'
+    year: '1967'
+    letter: B
+    reapproval: R18
+  :file: data/astm-b0457-67r18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0458'
     year: '1988'
     letter: A
@@ -105799,6 +105871,14 @@
     letter: F
     reapproval: R98
   :file: data/astm-f0484-83r98e01.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0484'
+    year: '2018'
+    letter: A
+    dual_m: true
+    sub_year: A
+  :file: data/astm-a0484-a0484m-18a.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0485'
@@ -122811,6 +122891,13 @@
   :file: data/astm-f0556-88r96e01.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0556'
+    year: '2018'
+    letter: A
+    dual_m: true
+  :file: data/astm-a0556-a0556m-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0557'
     letter: A
     dual_m: true
@@ -125157,6 +125244,12 @@
     letter: F
     reapproval: R97
   :file: data/astm-f0564-85r97e01.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0564'
+    year: '2018'
+    letter: B
+  :file: data/astm-b0564-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0565'
@@ -129831,6 +129924,13 @@
   :file: data/astm-f0582-78r91e1.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0582'
+    year: '2007'
+    letter: B
+    reapproval: R18
+  :file: data/astm-b0582-07r18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0583'
     letter: A
   :file: data/astm-a0583.yaml
@@ -134020,6 +134120,13 @@
   :file: data/astm-f0602-98ar03.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0602'
+    year: '1994'
+    letter: A
+    reapproval: R18
+  :file: data/astm-a0602-94r18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0603'
     year: '2019'
     letter: A
@@ -136558,6 +136665,13 @@
     letter: E
     reapproval: R15
   :file: data/astm-e0611-08r15e01.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0611'
+    year: '2013'
+    letter: B
+    reapproval: R18
+  :file: data/astm-b0611-13r18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0612'
@@ -147050,6 +147164,13 @@
   :file: data/astm-c0655m-19ar25.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0655'
+    year: '2018'
+    letter: C
+    dual_m: true
+  :file: data/astm-c0655m-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0656'
     year: '2000'
     letter: A
@@ -154675,6 +154796,13 @@
     letter: F
     reapproval: R11
   :file: data/astm-f0689-97r11.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0689'
+    year: '1997'
+    letter: A
+    reapproval: R18
+  :file: data/astm-a0689-97r18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0690'
@@ -169840,6 +169968,13 @@
   :file: data/astm-f0753-87r92.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0753'
+    year: '2007'
+    letter: B
+    reapproval: R18
+  :file: data/astm-b0753-07r18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0754'
     year: '2006'
     letter: A
@@ -176092,6 +176227,13 @@
     sub_year: A
     reapproval: R98
   :file: data/astm-f0780-93ar98.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0780'
+    year: '2018'
+    letter: C
+    sub_year: A
+  :file: data/astm-c0780-18a.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0781'
@@ -183282,6 +183424,12 @@
     letter: F
     reapproval: R98
   :file: data/astm-f0807-83r98e01.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0807'
+    year: '2018'
+    letter: D
+  :file: data/astm-d0807-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0808'
@@ -201201,6 +201349,13 @@
   :file: data/astm-f0880m-02r15.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0880'
+    year: '2018'
+    letter: C
+    dual_m: true
+  :file: data/astm-c0880-c0880m-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0881'
     year: '2002'
     letter: A
@@ -204589,6 +204744,13 @@
     letter: E
     reapproval: R92
   :file: data/astm-e0892-87r92.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0892'
+    year: '2018'
+    letter: C
+    sub_year: A
+  :file: data/astm-c0892-18a.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0893'
@@ -213107,6 +213269,13 @@
   :file: data/astm-f0924-90r99.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0924'
+    year: '2018'
+    letter: A
+    dual_m: true
+  :file: data/astm-a0924-a0924m-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0925'
     year: '2003'
     letter: A
@@ -221407,6 +221576,13 @@
   :file: data/astm-f0957-91r96.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0957'
+    year: '1991'
+    letter: F
+    reapproval: R18
+  :file: data/astm-f0957-91r18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0958'
     year: '2000'
     letter: A
@@ -229293,6 +229469,14 @@
     letter: F
     reapproval: R97
   :file: data/astm-f0986-86r97.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0986'
+    edition: '01'
+    year: '1986'
+    letter: F
+    reapproval: R18
+  :file: data/astm-f0986-86r18e01.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0987'
@@ -241917,6 +242101,13 @@
   :file: data/astm-f1043-18r26.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '1043'
+    year: '2018'
+    letter: A
+    dual_m: true
+  :file: data/astm-a1043-a1043m-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '1044'
     year: '2005'
     letter: A
@@ -246467,6 +246658,13 @@
     dual_m: true
     reapproval: R25
   :file: data/astm-e1065-e1065m-20r25.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '1065'
+    year: '2018'
+    letter: A
+    dual_m: true
+  :file: data/astm-a1065-a1065m-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1066'
@@ -262045,6 +262243,12 @@
   :file: data/astm-e1156-88r93e01.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '1156'
+    year: '2018'
+    letter: C
+  :file: data/astm-c1156-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '1157'
     year: '2000'
     letter: C
@@ -276797,6 +277001,12 @@
   :file: data/astm-f1254-90r95e01.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '1254'
+    year: '2018'
+    letter: C
+  :file: data/astm-c1254-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '1255'
     year: '2011'
     letter: C
@@ -280785,6 +280995,12 @@
   :file: data/astm-f1280-90r99.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '1280'
+    year: '2018'
+    letter: C
+  :file: data/astm-c1280-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '1281'
     year: '2003'
     letter: C
@@ -282131,6 +282347,12 @@
     letter: E
     reapproval: R03
   :file: data/astm-e1289-97r03.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '1289'
+    year: '2018'
+    letter: C
+  :file: data/astm-c1289-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1290'
@@ -285010,6 +285232,13 @@
     letter: F
     reapproval: R23
   :file: data/astm-f1308-98r23.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '1308'
+    year: '1998'
+    letter: F
+    reapproval: R18
+  :file: data/astm-f1308-98r18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1309'
@@ -289509,6 +289738,12 @@
     letter: E
     reapproval: R99
   :file: data/astm-e1334-95r99.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '1334'
+    year: '2018'
+    letter: F
+  :file: data/astm-f1334-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1335'
@@ -305735,6 +305970,13 @@
     letter: F
     reapproval: R09
   :file: data/astm-f1445-00r09.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '1445'
+    year: '2013'
+    letter: C
+    reapproval: R18
+  :file: data/astm-c1445-13r18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1446'
@@ -323212,6 +323454,12 @@
     letter: F
     reapproval: R22
   :file: data/astm-f1560-00r22.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '1560'
+    year: '2018'
+    letter: E
+  :file: data/astm-e1560-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1561'
@@ -341928,6 +342176,12 @@
     letter: F
     reapproval: R23
   :file: data/astm-f1692-01r23.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '1692'
+    year: '2018'
+    letter: C
+  :file: data/astm-c1692-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1693'
@@ -362556,6 +362810,13 @@
     letter: F
     reapproval: R23
   :file: data/astm-f1835-97r23.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '1835'
+    year: '1997'
+    letter: F
+    reapproval: R18
+  :file: data/astm-f1835-97r18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1836'
@@ -383344,6 +383605,12 @@
   :file: data/astm-f2001-15r22.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2001'
+    year: '2018'
+    letter: E
+  :file: data/astm-e2001-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2002'
     letter: D
   :file: data/astm-d2002.yaml
@@ -396116,6 +396383,13 @@
   :file: data/astm-f2112-02r19.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2112'
+    year: '2018'
+    letter: E
+    sub_year: A
+  :file: data/astm-e2112-18a.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2113'
     year: '2006'
     letter: D
@@ -397577,6 +397851,13 @@
     letter: F
     reapproval: R10
   :file: data/astm-f2126-06r10.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2126'
+    year: '2006'
+    letter: F
+    reapproval: R18
+  :file: data/astm-f2126-06r18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2127'
@@ -400864,6 +401145,13 @@
     year: '2014'
     letter: F
   :file: data/astm-f2159-14.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2159'
+    year: '2018'
+    letter: F
+    sub_year: A
+  :file: data/astm-f2159-18a.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2160'
@@ -421646,6 +421934,14 @@
   :file: data/astm-f2359-04r19.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2359'
+    year: '2013'
+    letter: E
+    dual_m: true
+    reapproval: R18
+  :file: data/astm-e2359-e2359m-13r18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '236'
     year: '1966'
     letter: E
@@ -426318,6 +426614,12 @@
   :file: data/astm-e2413-04r09.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2413'
+    year: '2018'
+    letter: F
+  :file: data/astm-f2413-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2414'
     year: '2000'
     letter: D
@@ -427957,6 +428259,14 @@
     letter: F
     reapproval: R18
   :file: data/astm-f2430-04r18.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2430'
+    year: '2013'
+    letter: E
+    dual_m: true
+    reapproval: R18
+  :file: data/astm-e2430-e2430m-13r18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2431'
@@ -442959,6 +443269,13 @@
     letter: D
     reapproval: R24
   :file: data/astm-d2612-99r24.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '2612'
+    year: '1999'
+    letter: D
+    reapproval: R18
+  :file: data/astm-d2612-99r18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '2613'
@@ -461845,6 +462162,12 @@
   :file: data/astm-f2836-18r24.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2836'
+    year: '2018'
+    letter: F
+  :file: data/astm-f2836-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2837'
     year: '2001'
     letter: D
@@ -476934,6 +477257,13 @@
   :file: data/astm-f3013-13r26.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '3013'
+    year: '2013'
+    letter: F
+    reapproval: R18
+  :file: data/astm-f3013-13r18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '3014'
     year: '2004'
     letter: D
@@ -480144,6 +480474,13 @@
   :file: data/astm-e3053-18r26.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '3053'
+    edition: '01'
+    year: '2018'
+    letter: E
+  :file: data/astm-e3053-18e01.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '3054'
     year: '1998'
     letter: D
@@ -481744,6 +482081,12 @@
     number: '3075'
     letter: E
   :file: data/astm-e3075.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '3075'
+    year: '2018'
+    letter: E
+  :file: data/astm-e3075-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '3076'
@@ -485130,6 +485473,12 @@
     letter: D
     reapproval: R99
   :file: data/astm-d3123-98r99e01.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '3123'
+    year: '2018'
+    letter: F
+  :file: data/astm-f3123-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '3124'
@@ -490600,6 +490949,12 @@
     letter: D
     reapproval: R20
   :file: data/astm-d3191-10r20.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '3191'
+    year: '2018'
+    letter: E
+  :file: data/astm-e3191-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '3192'
@@ -496140,6 +496495,13 @@
   :file: data/astm-f3264.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '3264'
+    year: '2018'
+    letter: F
+    sub_year: B
+  :file: data/astm-f3264-18b.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '3265'
     year: '2000'
     letter: D
@@ -497058,6 +497420,12 @@
     letter: D
     reapproval: R23
   :file: data/astm-d3275-18r23.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '3275'
+    year: '2018'
+    letter: D
+  :file: data/astm-d3275-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '3276'
@@ -500881,6 +501249,12 @@
     letter: F
     reapproval: R23
   :file: data/astm-f3331-18r23.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '3331'
+    year: '2018'
+    letter: F
+  :file: data/astm-f3331-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '3332'
@@ -520503,6 +520877,13 @@
   :file: data/astm-f3699.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '3699'
+    year: '2018'
+    letter: D
+    sub_year: A
+  :file: data/astm-d3699-18a.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '37'
     year: '1927'
     letter: A
@@ -536269,6 +536650,13 @@
   :file: data/astm-d4057-95r00.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '4057'
+    year: '2012'
+    letter: D
+    reapproval: R18
+  :file: data/astm-d4057-12r18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '4058'
     year: '1925'
     letter: D
@@ -543400,6 +543788,13 @@
   :file: data/astm-d4239.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '4239'
+    edition: '01'
+    year: '2018'
+    letter: D
+  :file: data/astm-d4239-18e01.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '4240'
     letter: D
   :file: data/astm-d4240.yaml
@@ -545447,6 +545842,12 @@
     letter: D
     reapproval: R99
   :file: data/astm-d4296-83r99.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '4296'
+    year: '2018'
+    letter: D
+  :file: data/astm-d4296-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '4297'
@@ -549229,6 +549630,12 @@
     letter: D
     reapproval: R12
   :file: data/astm-d4400-99r12e01.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '4400'
+    year: '2018'
+    letter: D
+  :file: data/astm-d4400-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '4401'
@@ -553321,6 +553728,13 @@
     letter: D
     reapproval: R99
   :file: data/astm-d4497-94r99.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '4497'
+    year: '2010'
+    letter: D
+    reapproval: R18
+  :file: data/astm-d4497-10r18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '4498'
@@ -596874,6 +597288,12 @@
   :file: data/astm-d5500-98r14.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '5500'
+    year: '2018'
+    letter: D
+  :file: data/astm-d5500-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '5501'
     year: '2004'
     letter: D
@@ -599142,6 +599562,13 @@
   :file: data/astm-d5560.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '5560'
+    year: '1995'
+    letter: D
+    reapproval: R18
+  :file: data/astm-d5560-95r18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '5562'
     year: '1995'
     letter: D
@@ -599179,6 +599606,13 @@
     letter: D
     reapproval: R25
   :file: data/astm-d5562-95r25.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '5562'
+    year: '1995'
+    letter: D
+    reapproval: R18
+  :file: data/astm-d5562-95r18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5563'
@@ -607478,6 +607912,12 @@
   :file: data/astm-d5767-95r99.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '5767'
+    year: '2018'
+    letter: D
+  :file: data/astm-d5767-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '5768'
     year: '2002'
     letter: D
@@ -610413,6 +610853,13 @@
     letter: D
     reapproval: R23
   :file: data/astm-d5828-97r23.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '5828'
+    year: '1997'
+    letter: D
+    reapproval: R18
+  :file: data/astm-d5828-97r18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5829'
@@ -619603,6 +620050,12 @@
   :file: data/astm-d6046-02r12.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '6046'
+    year: '2018'
+    letter: D
+  :file: data/astm-d6046-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '6047'
     year: '2015'
     letter: D
@@ -619697,6 +620150,13 @@
     letter: D
     reapproval: R23
   :file: data/astm-d6048-07r23.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '6048'
+    year: '2007'
+    letter: D
+    reapproval: R18
+  :file: data/astm-d6048-07r18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '6049'
@@ -620487,6 +620947,13 @@
     letter: D
     reapproval: R02
   :file: data/astm-d6068-96r02e01.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '6068'
+    year: '2010'
+    letter: D
+    reapproval: R18
+  :file: data/astm-d6068-10r18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '6069'
@@ -626103,6 +626570,12 @@
     number: '6194'
     letter: D
   :file: data/astm-d6194.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '6194'
+    year: '2018'
+    letter: D
+  :file: data/astm-d6194-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '6195'
@@ -655952,6 +656425,12 @@
   :file: data/astm-d6886-03r09.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '6886'
+    year: '2018'
+    letter: D
+  :file: data/astm-d6886-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '6887'
     year: '2003'
     letter: D
@@ -681546,6 +682025,13 @@
   :file: data/astm-d7635-d7635m-18r24.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '7635'
+    year: '2018'
+    letter: D
+    dual_m: true
+  :file: data/astm-d7635-d7635m-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '7636'
     year: '2011'
     letter: D
@@ -691878,6 +692364,12 @@
   :file: data/astm-d8047.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '8047'
+    year: '2018'
+    letter: D
+  :file: data/astm-d8047-18.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '8048'
     year: '2016'
     letter: D
@@ -694942,6 +695434,12 @@
     number: '8186'
     letter: D
   :file: data/astm-d8186.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '8186'
+    year: '2018'
+    letter: D
+  :file: data/astm-d8186-18.yaml
 - :id:
     _type: pubid:astm:standard
     number: '8187'
