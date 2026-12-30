@@ -461236,6 +461236,13 @@
   :file: data/astm-f2824-10r25.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '2824'
+    year: '1926'
+    letter: D
+    dual_m: true
+  :file: data/astm-d2824-d2824m-26.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '2825'
     year: '2002'
     letter: D
@@ -529616,6 +529623,17 @@
   :file: data/astm-d3884-09r17.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '3884'
+    year: '1926'
+    letter: F
+  :file: data/astm-f3884-26.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '3884'
+    letter: F
+  :file: data/astm-f3884.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '3885'
     year: '2002'
     letter: D
@@ -552755,6 +552773,13 @@
     dual_m: true
     reapproval: R24
   :file: data/astm-d4479-d4479m-07r24.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '4479'
+    year: '1926'
+    letter: D
+    dual_m: true
+  :file: data/astm-d4479-d4479m-26.yaml
 - :id:
     _type: pubid:astm:standard
     number: '448'

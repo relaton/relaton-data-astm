@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-astm",
   "workflow": "Crawler",
-  "run_id": "52617865571",
+  "run_id": "52837612392",
   "run_attempt": "1",
-  "source_revision": "0e70b939fd30804a3d06b45eab3b90ddd1cb2c0f",
+  "source_revision": "1c99a58ce390e927a64a872d8ee5fa97de45d1e6",
   "crawler": "bundle exec relaton-fetch astm",
-  "crawled_at": "2026-12-29T22:13:57Z"
+  "crawled_at": "2026-12-30T21:30:30Z"
 }
