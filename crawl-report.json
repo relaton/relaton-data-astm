@@ -2,10 +2,10 @@
   "counts": {
     "records_seen": 110625,
     "records_enumerated": 110625,
-    "records_skipped": 110621,
-    "records_fetched": 4,
+    "records_skipped": 110625,
+    "records_fetched": 0,
     "records_unchanged": 0,
-    "records_written": 4,
+    "records_written": 0,
     "records_failed": 0,
     "records_unindexed": 137,
     "records_pruned": 0,
@@ -222,377 +222,377 @@
       {
         "file": "data/astm-isoastm51026-15.yaml",
         "id": "ASTM ISOASTM51026-15",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51204-04.yaml",
         "id": "ASTM ISOASTM51204-04",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51205-09.yaml",
         "id": "ASTM ISOASTM51205-09",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51205-17.yaml",
         "id": "ASTM ISOASTM51205-17",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51261-02.yaml",
         "id": "ASTM ISOASTM51261-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51261-13.yaml",
         "id": "ASTM ISOASTM51261-13",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51275-02.yaml",
         "id": "ASTM ISOASTM51275-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51275-04.yaml",
         "id": "ASTM ISOASTM51275-04",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51275-13.yaml",
         "id": "ASTM ISOASTM51275-13",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51276-12.yaml",
         "id": "ASTM ISOASTM51276-12",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51310-02.yaml",
         "id": "ASTM ISOASTM51310-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51310-04.yaml",
         "id": "ASTM ISOASTM51310-04",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51310-04r12.yaml",
         "id": "ASTM ISOASTM51310-04R12",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51400-02.yaml",
         "id": "ASTM ISOASTM51400-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51400-03.yaml",
         "id": "ASTM ISOASTM51400-03",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51401-02.yaml",
         "id": "ASTM ISOASTM51401-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51401-03.yaml",
         "id": "ASTM ISOASTM51401-03",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51401-13.yaml",
         "id": "ASTM ISOASTM51401-13",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51431-02.yaml",
         "id": "ASTM ISOASTM51431-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51431-05.yaml",
         "id": "ASTM ISOASTM51431-05",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51538-09.yaml",
         "id": "ASTM ISOASTM51538-09",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51538-17.yaml",
         "id": "ASTM ISOASTM51538-17",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51539-02.yaml",
         "id": "ASTM ISOASTM51539-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51539-05.yaml",
         "id": "ASTM ISOASTM51539-05",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51539-05r13.yaml",
         "id": "ASTM ISOASTM51539-05R13",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51540-02.yaml",
         "id": "ASTM ISOASTM51540-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51540-04.yaml",
         "id": "ASTM ISOASTM51540-04",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51540-04r12.yaml",
         "id": "ASTM ISOASTM51540-04R12",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51607-02.yaml",
         "id": "ASTM ISOASTM51607-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51607-04.yaml",
         "id": "ASTM ISOASTM51607-04",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51607-13.yaml",
         "id": "ASTM ISOASTM51607-13",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51608-02.yaml",
         "id": "ASTM ISOASTM51608-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51608-05.yaml",
         "id": "ASTM ISOASTM51608-05",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51608-15.yaml",
         "id": "ASTM ISOASTM51608-15",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51631-02.yaml",
         "id": "ASTM ISOASTM51631-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51631-03.yaml",
         "id": "ASTM ISOASTM51631-03",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51631-13.yaml",
         "id": "ASTM ISOASTM51631-13",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51649-02.yaml",
         "id": "ASTM ISOASTM51649-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51649-05.yaml",
         "id": "ASTM ISOASTM51649-05",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51649-15.yaml",
         "id": "ASTM ISOASTM51649-15",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51650-02.yaml",
         "id": "ASTM ISOASTM51650-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51650-05.yaml",
         "id": "ASTM ISOASTM51650-05",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51650-13.yaml",
         "id": "ASTM ISOASTM51650-13",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51702-02.yaml",
         "id": "ASTM ISOASTM51702-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51702-04.yaml",
         "id": "ASTM ISOASTM51702-04",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51702-13.yaml",
         "id": "ASTM ISOASTM51702-13",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51707-02.yaml",
         "id": "ASTM ISOASTM51707-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51707-05.yaml",
         "id": "ASTM ISOASTM51707-05",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51707-15.yaml",
         "id": "ASTM ISOASTM51707-15",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51818-09.yaml",
         "id": "ASTM ISOASTM51818-09",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51818-13.yaml",
         "id": "ASTM ISOASTM51818-13",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51900-09.yaml",
         "id": "ASTM ISOASTM51900-09",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51900-97.yaml",
         "id": "ASTM ISOASTM51900-97",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51939-02.yaml",
         "id": "ASTM ISOASTM51939-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51939-05.yaml",
         "id": "ASTM ISOASTM51939-05",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51939-05r13.yaml",
         "id": "ASTM ISOASTM51939-05R13",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51939-17.yaml",
         "id": "ASTM ISOASTM51939-17",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51940-02.yaml",
         "id": "ASTM ISOASTM51940-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51940-04.yaml",
         "id": "ASTM ISOASTM51940-04",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51940-13.yaml",
         "id": "ASTM ISOASTM51940-13",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51956-02.yaml",
         "id": "ASTM ISOASTM51956-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51956-05.yaml",
         "id": "ASTM ISOASTM51956-05",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm51956-13.yaml",
         "id": "ASTM ISOASTM51956-13",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm52116-02.yaml",
         "id": "ASTM ISOASTM52116-02",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm52116-13.yaml",
         "id": "ASTM ISOASTM52116-13",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm52303-15.yaml",
         "id": "ASTM ISOASTM52303-15",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm52628-13.yaml",
         "id": "ASTM ISOASTM52628-13",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm52701-13.yaml",
         "id": "ASTM ISOASTM52701-13",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm52900-15.yaml",
         "id": "ASTM ISOASTM52900-15",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm52901-16.yaml",
         "id": "ASTM ISOASTM52901-16",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm52910-17.yaml",
         "id": "ASTM ISOASTM52910-17",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm52915-13.yaml",
         "id": "ASTM ISOASTM52915-13",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm52915-16.yaml",
         "id": "ASTM ISOASTM52915-16",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm52921-13.yaml",
         "id": "ASTM ISOASTM52921-13",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-isoastm52921-13r19.yaml",
         "id": "ASTM ISOASTM52921-13R19",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-mnlds67d2016fm.yaml",
@@ -602,121 +602,121 @@
       {
         "file": "data/astm-naceastmg0031-12.yaml",
         "id": "ASTM NACEASTMG0031-12",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-naceastmg0031-12a.yaml",
         "id": "ASTM NACEASTMG0031-12A",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-naceastmg0031-72r04.yaml",
         "id": "ASTM NACEASTMG0031-72R04",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-naceastmg0031-72r99.yaml",
         "id": "ASTM NACEASTMG0031-72R99",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-naceastmg0193-09.yaml",
         "id": "ASTM NACEASTMG0193-09",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-naceastmg0193-09a.yaml",
         "id": "ASTM NACEASTMG0193-09A",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-naceastmg0193-10.yaml",
         "id": "ASTM NACEASTMG0193-10",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-naceastmg0193-10a.yaml",
         "id": "ASTM NACEASTMG0193-10A",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-naceastmg0193-10b.yaml",
         "id": "ASTM NACEASTMG0193-10B",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-naceastmg0193-11.yaml",
         "id": "ASTM NACEASTMG0193-11",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-naceastmg0193-11a.yaml",
         "id": "ASTM NACEASTMG0193-11A",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-naceastmg0193-12.yaml",
         "id": "ASTM NACEASTMG0193-12",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-naceastmg0193-12a.yaml",
         "id": "ASTM NACEASTMG0193-12A",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-naceastmg0193-12b.yaml",
         "id": "ASTM NACEASTMG0193-12B",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-naceastmg0193-12c.yaml",
         "id": "ASTM NACEASTMG0193-12C",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-naceastmg0193-12d.yaml",
         "id": "ASTM NACEASTMG0193-12D",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-r0028.yaml",
         "id": "ASTM R0028",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-r0030.yaml",
         "id": "ASTM R0030",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-r0069.yaml",
         "id": "ASTM R0069",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-r0070.yaml",
         "id": "ASTM R0070",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       },
       {
         "file": "data/astm-r0143.yaml",
         "id": "ASTM R0143",
-        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', [\\x41-\\x47], 'UOP', 'SI', [\\x30-\\x39]] at line 1 char 6."
+        "error": "Failed to match: expected one of ['RR', 'TR', 'ANSI/ASTM/ISO', 'ANSI/ISO/IEC', 'NACE/ASTM', 'IEC/ASTM', 'ISO/ASTM', 'ISO/IEC', 'MNL', 'MONO', 'DS', 'WK', 'ADJ', 'UOP', 'SI', 'BP', [\\x41-\\x47], [\\x30-\\x39]] at line 1 char 6."
       }
     ],
     "pruned": [],
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-30T20:52:52+00:00",
-  "finished_at": "2026-12-30T21:30:24+00:00",
-  "duration_seconds": 2252.68,
+  "started_at": "2026-12-31T21:04:13+00:00",
+  "finished_at": "2026-12-31T21:33:23+00:00",
+  "duration_seconds": 1749.827,
   "version": 1,
   "dataset": "astm",
   "repository": "relaton/relaton-data-astm",
-  "run_id": "52837612392",
-  "source_revision": "1c99a58ce390e927a64a872d8ee5fa97de45d1e6",
+  "run_id": "53037673674",
+  "source_revision": "99f3c619c8daea34e7eed158839f6fcb7ee3f6cf",
   "options": {
     "output": ".",
     "limit": null,
