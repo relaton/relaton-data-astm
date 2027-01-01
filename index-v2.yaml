@@ -6766,6 +6766,11 @@
   :file: data/astm-g0028-02r15.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0028'
+    letter: R
+  :file: data/astm-r0028.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0029'
     year: '2003'
     letter: A
@@ -7399,6 +7404,11 @@
   :file: data/astm-g0030-97r16.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0030'
+    letter: R
+  :file: data/astm-r0030.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0031'
     year: '2000'
     letter: A
@@ -7811,6 +7821,37 @@
     letter: G
     reapproval: R99
   :file: data/astm-g0031-72r99.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0031'
+    publisher: NACE/ASTM
+    year: '2012'
+    letter: G
+  :file: data/astm-naceastmg0031-12.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0031'
+    publisher: NACE/ASTM
+    year: '2012'
+    letter: G
+    sub_year: A
+  :file: data/astm-naceastmg0031-12a.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0031'
+    publisher: NACE/ASTM
+    year: '1972'
+    letter: G
+    reapproval: R04
+  :file: data/astm-naceastmg0031-72r04.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0031'
+    publisher: NACE/ASTM
+    year: '1972'
+    letter: G
+    reapproval: R99
+  :file: data/astm-naceastmg0031-72r99.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0032'
@@ -14461,6 +14502,11 @@
   :file: data/astm-g0069-97r09.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0069'
+    letter: R
+  :file: data/astm-r0069.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0070'
     year: '1944'
     letter: A
@@ -14695,6 +14741,11 @@
     letter: G
     reapproval: R98
   :file: data/astm-g0070-81r98.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0070'
+    letter: R
+  :file: data/astm-r0070.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0071'
@@ -34844,6 +34895,11 @@
   :file: data/astm-g0143-03r18.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0143'
+    letter: R
+  :file: data/astm-r0143.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0144'
     year: '2002'
     letter: A
@@ -45949,6 +46005,98 @@
     letter: G
     sub_year: D
   :file: data/astm-g0193-12d.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0193'
+    publisher: NACE/ASTM
+    year: '2009'
+    letter: G
+  :file: data/astm-naceastmg0193-09.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0193'
+    publisher: NACE/ASTM
+    year: '2009'
+    letter: G
+    sub_year: A
+  :file: data/astm-naceastmg0193-09a.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0193'
+    publisher: NACE/ASTM
+    year: '2010'
+    letter: G
+  :file: data/astm-naceastmg0193-10.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0193'
+    publisher: NACE/ASTM
+    year: '2010'
+    letter: G
+    sub_year: A
+  :file: data/astm-naceastmg0193-10a.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0193'
+    publisher: NACE/ASTM
+    year: '2010'
+    letter: G
+    sub_year: B
+  :file: data/astm-naceastmg0193-10b.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0193'
+    publisher: NACE/ASTM
+    year: '2011'
+    letter: G
+  :file: data/astm-naceastmg0193-11.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0193'
+    publisher: NACE/ASTM
+    year: '2011'
+    letter: G
+    sub_year: A
+  :file: data/astm-naceastmg0193-11a.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0193'
+    publisher: NACE/ASTM
+    year: '2012'
+    letter: G
+  :file: data/astm-naceastmg0193-12.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0193'
+    publisher: NACE/ASTM
+    year: '2012'
+    letter: G
+    sub_year: A
+  :file: data/astm-naceastmg0193-12a.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0193'
+    publisher: NACE/ASTM
+    year: '2012'
+    letter: G
+    sub_year: B
+  :file: data/astm-naceastmg0193-12b.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0193'
+    publisher: NACE/ASTM
+    year: '2012'
+    letter: G
+    sub_year: C
+  :file: data/astm-naceastmg0193-12c.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0193'
+    publisher: NACE/ASTM
+    year: '2012'
+    letter: G
+    sub_year: D
+  :file: data/astm-naceastmg0193-12d.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0194'
@@ -63870,6 +64018,12 @@
     letter: D
     reapproval: R99
   :file: data/astm-d0284-88r99.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0284'
+    letter: A
+    dual_m: true
+  :file: data/astm-a0284-a0284.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0285'
@@ -92452,6 +92606,12 @@
   :file: data/astm-f0430-75r99.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0430'
+    letter: A
+    dual_m: true
+  :file: data/astm-a0430-a0430.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0431'
     year: '1966'
     letter: A
@@ -94394,6 +94554,12 @@
     dual_m: true
     reapproval: R08
   :file: data/astm-f0441-f0441m-02r08.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0441'
+    letter: A
+    dual_m: true
+  :file: data/astm-a0441-a0441.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0442'
@@ -112780,6 +112946,13 @@
   :file: data/astm-f0509-86r95.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0509'
+    year: '1926'
+    letter: E
+    dual_m: true
+  :file: data/astm-e0509-e0509m-26.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0510'
     year: '2000'
     letter: A
@@ -125953,6 +126126,14 @@
   :file: data/astm-f0567-93r98.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0567'
+    year: '1998'
+    letter: B
+    sub_year: A
+    reapproval: '2009'
+  :file: data/astm-b0567-98r09a.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0568'
     year: '2000'
     letter: A
@@ -134824,6 +135005,12 @@
     letter: F
     reapproval: R96
   :file: data/astm-f0605-88r96e01.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0605'
+    letter: A
+    dual_m: true
+  :file: data/astm-a0605-a0605.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0606'
@@ -156249,6 +156436,15 @@
     letter: F
     reapproval: R09
   :file: data/astm-f0695-01r09.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0695'
+    edition: '01'
+    year: '1990'
+    letter: A
+    sub_year: B
+    reapproval: '1995'
+  :file: data/astm-a0695-90b95e01.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0696'
@@ -179864,6 +180060,12 @@
   :file: data/astm-f0792-88r93e01.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '0792'
+    year: '1926'
+    letter: D
+  :file: data/astm-d0792-26.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '0793'
     year: '1996'
     letter: A
@@ -202258,6 +202460,13 @@
     letter: F
     reapproval: R22
   :file: data/astm-f0883-13r22.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '0883'
+    year: '1926'
+    letter: D
+    sub_year: C
+  :file: data/astm-d0883-26c.yaml
 - :id:
     _type: pubid:astm:standard
     number: '0884'
@@ -261983,6 +262192,12 @@
     sub_year: A
     reapproval: R04
   :file: data/astm-f1154-99ar04.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '1154'
+    year: '1926'
+    letter: C
+  :file: data/astm-c1154-26.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1155'
@@ -331673,6 +331888,12 @@
   :file: data/astm-d1618-99r11.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '1618'
+    year: '1926'
+    letter: D
+  :file: data/astm-d1618-26.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '1619'
     year: '2005'
     letter: C
@@ -366527,6 +366748,13 @@
   :file: data/astm-f1863-98r04.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '1863'
+    year: '2018'
+    letter: E
+    reapproval: R26
+  :file: data/astm-e1863-18r26.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '1864'
     year: '2017'
     letter: C
@@ -376036,6 +376264,12 @@
     letter: F
     reapproval: R17
   :file: data/astm-f1938-98r17.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '1938'
+    year: '1926'
+    letter: D
+  :file: data/astm-d1938-26.yaml
 - :id:
     _type: pubid:astm:standard
     number: '1939'
@@ -490340,6 +490574,13 @@
   :file: data/astm-f3184-16r23.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '3184'
+    year: '2011'
+    letter: D
+    reapproval: R26
+  :file: data/astm-d3184-11r26.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '3185'
     year: '2005'
     letter: D
@@ -491193,6 +491434,13 @@
     letter: D
     reapproval: R22
   :file: data/astm-d3194-17r22.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '3194'
+    year: '2017'
+    letter: D
+    reapproval: R26
+  :file: data/astm-d3194-17r26.yaml
 - :id:
     _type: pubid:astm:standard
     number: '3195'
@@ -509691,6 +509939,12 @@
   :file: data/astm-f3475.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '3475'
+    year: '1926'
+    letter: D
+  :file: data/astm-d3475-26.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '3476'
     year: '1925'
     letter: E
@@ -510052,6 +510306,13 @@
     letter: D
     reapproval: R02
   :file: data/astm-d3484-97r02.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '3484'
+    year: '2006'
+    letter: D
+    reapproval: R26
+  :file: data/astm-d3484-06r26.yaml
 - :id:
     _type: pubid:astm:standard
     number: '3485'
@@ -514713,6 +514974,13 @@
     letter: D
     reapproval: R02
   :file: data/astm-d3568-98r02.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '3568'
+    year: '2003'
+    letter: D
+    reapproval: R26
+  :file: data/astm-d3568-03r26.yaml
 - :id:
     _type: pubid:astm:standard
     number: '3569'
@@ -528062,6 +528330,13 @@
   :file: data/astm-d3848-98r02.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '3848'
+    year: '2003'
+    letter: D
+    reapproval: R26
+  :file: data/astm-d3848-03r26.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '3849'
     year: '2002'
     letter: D
@@ -528346,6 +528621,13 @@
     letter: D
     reapproval: R17
   :file: data/astm-d3853-12r17.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '3853'
+    year: '2022'
+    letter: D
+    reapproval: R26
+  :file: data/astm-d3853-22r26.yaml
 - :id:
     _type: pubid:astm:standard
     number: '3854'
@@ -535088,6 +535370,12 @@
     number: '4020'
     letter: D
   :file: data/astm-d4020.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '4020'
+    year: '1926'
+    letter: D
+  :file: data/astm-d4020-26.yaml
 - :id:
     _type: pubid:astm:standard
     number: '4021'
@@ -549914,6 +550202,13 @@
   :file: data/astm-d4409-95r99.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '441'
+    year: '1985'
+    letter: A
+    dual_m: true
+  :file: data/astm-a441a441m-85.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '4410'
     year: '2003'
     letter: D
@@ -550335,6 +550630,13 @@
     letter: D
     reapproval: R95
   :file: data/astm-d4419-90r95e01.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '442'
+    year: '1990'
+    letter: A
+    dual_m: true
+  :file: data/astm-a442a442m-90.yaml
 - :id:
     _type: pubid:astm:standard
     number: '4420'
@@ -556684,6 +556986,13 @@
   :file: data/astm-d4575-99r05.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '4575'
+    year: '2009'
+    letter: D
+    reapproval: R26
+  :file: data/astm-d4575-09r26.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '4576'
     year: '2001'
     letter: D
@@ -558903,6 +559212,13 @@
     letter: D
     reapproval: R08
   :file: data/astm-d4631-95r08.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '4631'
+    year: '2018'
+    letter: D
+    reapproval: R26
+  :file: data/astm-d4631-18r26.yaml
 - :id:
     _type: pubid:astm:standard
     number: '4632'
@@ -561598,6 +561914,13 @@
     letter: D
     reapproval: R08
   :file: data/astm-d4696-92r08.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '4696'
+    year: '2018'
+    letter: D
+    reapproval: R26
+  :file: data/astm-d4696-18r26.yaml
 - :id:
     _type: pubid:astm:standard
     number: '4697'
@@ -569290,6 +569613,13 @@
   :file: data/astm-e486-73r87e1.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '486'
+    year: '1984'
+    letter: A
+    dual_m: true
+  :file: data/astm-a486a486m-84.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '4860'
     year: '2007'
     letter: D
@@ -570354,6 +570684,13 @@
     number: '4883'
     letter: D
   :file: data/astm-d4883.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '4883'
+    year: '2018'
+    letter: D
+    reapproval: R26
+  :file: data/astm-d4883-18r26.yaml
 - :id:
     _type: pubid:astm:standard
     number: '4884'
@@ -579875,6 +580212,12 @@
     letter: D
   :file: data/astm-d5102.yaml
 - :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51026'
+    publisher: ISO/ASTM
+    year: '2015'
+  :file: data/astm-isoastm51026-15.yaml
+- :id:
     _type: pubid:astm:standard
     number: '5103'
     year: '2001'
@@ -580536,6 +580879,24 @@
     reapproval: R95
   :file: data/astm-d5120-90r95e01.yaml
 - :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51204'
+    publisher: ISO/ASTM
+    year: '2004'
+  :file: data/astm-isoastm51204-04.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51205'
+    publisher: ISO/ASTM
+    year: '2009'
+  :file: data/astm-isoastm51205-09.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51205'
+    publisher: ISO/ASTM
+    year: '2017'
+  :file: data/astm-isoastm51205-17.yaml
+- :id:
     _type: pubid:astm:standard
     number: '5121'
     year: '2006'
@@ -580726,6 +581087,18 @@
     reapproval: R10
   :file: data/astm-d5126-d5126m-90r10e01.yaml
 - :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51261'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51261-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51261'
+    publisher: ISO/ASTM
+    year: '2013'
+  :file: data/astm-isoastm51261-13.yaml
+- :id:
     _type: pubid:astm:standard
     number: '5127'
     year: '2007'
@@ -580761,6 +581134,30 @@
     letter: D
     reapproval: R18
   :file: data/astm-d5127-13r18.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51275'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51275-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51275'
+    publisher: ISO/ASTM
+    year: '2004'
+  :file: data/astm-isoastm51275-04.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51275'
+    publisher: ISO/ASTM
+    year: '2013'
+  :file: data/astm-isoastm51275-13.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51276'
+    publisher: ISO/ASTM
+    year: '2012'
+  :file: data/astm-isoastm51276-12.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5128'
@@ -580921,6 +581318,25 @@
     letter: D
     reapproval: R95
   :file: data/astm-d5131-90r95.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51310'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51310-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51310'
+    publisher: ISO/ASTM
+    year: '2004'
+  :file: data/astm-isoastm51310-04.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51310'
+    publisher: ISO/ASTM
+    year: '2004'
+    reapproval: R12
+  :file: data/astm-isoastm51310-04r12.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5132'
@@ -581364,6 +581780,36 @@
     letter: D
   :file: data/astm-d5140.yaml
 - :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51400'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51400-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51400'
+    publisher: ISO/ASTM
+    year: '2003'
+  :file: data/astm-isoastm51400-03.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51401'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51401-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51401'
+    publisher: ISO/ASTM
+    year: '2003'
+  :file: data/astm-isoastm51401-03.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51401'
+    publisher: ISO/ASTM
+    year: '2013'
+  :file: data/astm-isoastm51401-13.yaml
+- :id:
     _type: pubid:astm:standard
     number: '5141'
     year: '2009'
@@ -581501,6 +581947,18 @@
     letter: D
     reapproval: R04
   :file: data/astm-d5143-91r04e01.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51431'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51431-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51431'
+    publisher: ISO/ASTM
+    year: '2005'
+  :file: data/astm-isoastm51431-05.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5144'
@@ -581949,6 +582407,37 @@
     reapproval: R97
   :file: data/astm-d5153-91r97.yaml
 - :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51538'
+    publisher: ISO/ASTM
+    year: '2009'
+  :file: data/astm-isoastm51538-09.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51538'
+    publisher: ISO/ASTM
+    year: '2017'
+  :file: data/astm-isoastm51538-17.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51539'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51539-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51539'
+    publisher: ISO/ASTM
+    year: '2005'
+  :file: data/astm-isoastm51539-05.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51539'
+    publisher: ISO/ASTM
+    year: '2005'
+    reapproval: R13
+  :file: data/astm-isoastm51539-05r13.yaml
+- :id:
     _type: pubid:astm:standard
     number: '5154'
     year: '2003'
@@ -581997,6 +582486,25 @@
     number: '5154'
     letter: D
   :file: data/astm-d5154.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51540'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51540-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51540'
+    publisher: ISO/ASTM
+    year: '2004'
+  :file: data/astm-isoastm51540-04.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51540'
+    publisher: ISO/ASTM
+    year: '2004'
+    reapproval: R12
+  :file: data/astm-isoastm51540-04r12.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5155'
@@ -582273,6 +582781,42 @@
     reapproval: R98
   :file: data/astm-d5160-95r98.yaml
 - :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51607'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51607-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51607'
+    publisher: ISO/ASTM
+    year: '2004'
+  :file: data/astm-isoastm51607-04.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51607'
+    publisher: ISO/ASTM
+    year: '2013'
+  :file: data/astm-isoastm51607-13.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51608'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51608-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51608'
+    publisher: ISO/ASTM
+    year: '2005'
+  :file: data/astm-isoastm51608-05.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51608'
+    publisher: ISO/ASTM
+    year: '2015'
+  :file: data/astm-isoastm51608-15.yaml
+- :id:
     _type: pubid:astm:standard
     number: '5161'
     year: '2004'
@@ -582401,6 +582945,24 @@
     reapproval: R96
   :file: data/astm-d5163-91r96.yaml
 - :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51631'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51631-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51631'
+    publisher: ISO/ASTM
+    year: '2003'
+  :file: data/astm-isoastm51631-03.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51631'
+    publisher: ISO/ASTM
+    year: '2013'
+  :file: data/astm-isoastm51631-13.yaml
+- :id:
     _type: pubid:astm:standard
     number: '5164'
     year: '2005'
@@ -582447,6 +583009,24 @@
     reapproval: R96
   :file: data/astm-d5164-91r96.yaml
 - :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51649'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51649-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51649'
+    publisher: ISO/ASTM
+    year: '2005'
+  :file: data/astm-isoastm51649-05.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51649'
+    publisher: ISO/ASTM
+    year: '2015'
+  :file: data/astm-isoastm51649-15.yaml
+- :id:
     _type: pubid:astm:standard
     number: '5165'
     year: '2012'
@@ -582485,6 +583065,24 @@
     letter: D
     reapproval: R99
   :file: data/astm-d5165-93r99.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51650'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51650-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51650'
+    publisher: ISO/ASTM
+    year: '2005'
+  :file: data/astm-isoastm51650-05.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51650'
+    publisher: ISO/ASTM
+    year: '2013'
+  :file: data/astm-isoastm51650-13.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5166'
@@ -582689,6 +583287,42 @@
     letter: D
     reapproval: R21
   :file: data/astm-d5170-98r21.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51702'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51702-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51702'
+    publisher: ISO/ASTM
+    year: '2004'
+  :file: data/astm-isoastm51702-04.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51702'
+    publisher: ISO/ASTM
+    year: '2013'
+  :file: data/astm-isoastm51702-13.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51707'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51707-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51707'
+    publisher: ISO/ASTM
+    year: '2005'
+  :file: data/astm-isoastm51707-05.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51707'
+    publisher: ISO/ASTM
+    year: '2015'
+  :file: data/astm-isoastm51707-15.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5171'
@@ -583098,6 +583732,18 @@
     letter: D
     reapproval: R97
   :file: data/astm-d5181-91r97e01.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51818'
+    publisher: ISO/ASTM
+    year: '2009'
+  :file: data/astm-isoastm51818-09.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51818'
+    publisher: ISO/ASTM
+    year: '2013'
+  :file: data/astm-isoastm51818-13.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5182'
@@ -583529,6 +584175,18 @@
     letter: D
   :file: data/astm-d5190.yaml
 - :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51900'
+    publisher: ISO/ASTM
+    year: '2009'
+  :file: data/astm-isoastm51900-09.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51900'
+    publisher: ISO/ASTM
+    year: '1997'
+  :file: data/astm-isoastm51900-97.yaml
+- :id:
     _type: pubid:astm:standard
     number: '5191'
     year: '2001'
@@ -583783,6 +584441,31 @@
     dual_m: true
   :file: data/astm-d5193-d5193m.yaml
 - :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51939'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51939-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51939'
+    publisher: ISO/ASTM
+    year: '2005'
+  :file: data/astm-isoastm51939-05.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51939'
+    publisher: ISO/ASTM
+    year: '2005'
+    reapproval: R13
+  :file: data/astm-isoastm51939-05r13.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51939'
+    publisher: ISO/ASTM
+    year: '2017'
+  :file: data/astm-isoastm51939-17.yaml
+- :id:
     _type: pubid:astm:standard
     number: '5194'
     year: '2004'
@@ -583851,6 +584534,24 @@
     letter: D
   :file: data/astm-d5194.yaml
 - :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51940'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51940-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51940'
+    publisher: ISO/ASTM
+    year: '2004'
+  :file: data/astm-isoastm51940-04.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51940'
+    publisher: ISO/ASTM
+    year: '2013'
+  :file: data/astm-isoastm51940-13.yaml
+- :id:
     _type: pubid:astm:standard
     number: '5195'
     year: '2002'
@@ -583892,6 +584593,24 @@
     number: '5195'
     letter: D
   :file: data/astm-d5195.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51956'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm51956-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51956'
+    publisher: ISO/ASTM
+    year: '2005'
+  :file: data/astm-isoastm51956-05.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '51956'
+    publisher: ISO/ASTM
+    year: '2013'
+  :file: data/astm-isoastm51956-13.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5196'
@@ -584600,6 +585319,18 @@
     number: '5211'
     letter: D
   :file: data/astm-d5211.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '52116'
+    publisher: ISO/ASTM
+    year: '2002'
+  :file: data/astm-isoastm52116-02.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '52116'
+    publisher: ISO/ASTM
+    year: '2013'
+  :file: data/astm-isoastm52116-13.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5212'
@@ -585342,6 +586073,12 @@
     number: '5230'
     letter: D
   :file: data/astm-d5230.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '52303'
+    publisher: ISO/ASTM
+    year: '2015'
+  :file: data/astm-isoastm52303-15.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5231'
@@ -586760,6 +587497,12 @@
     reapproval: R26
   :file: data/astm-d5262-21r26.yaml
 - :id:
+    _type: pubid:astm:iso-dual-published
+    number: '52628'
+    publisher: ISO/ASTM
+    year: '2013'
+  :file: data/astm-isoastm52628-13.yaml
+- :id:
     _type: pubid:astm:standard
     number: '5263'
     year: '2015'
@@ -587046,6 +587789,13 @@
   :file: data/astm-d5269-96r08.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '527'
+    year: '1990'
+    letter: A
+    dual_m: true
+  :file: data/astm-a527a527m-90.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '5270'
     year: '2020'
     letter: D
@@ -587083,6 +587833,12 @@
     number: '5270'
     letter: D
   :file: data/astm-d5270.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '52701'
+    publisher: ISO/ASTM
+    year: '2013'
+  :file: data/astm-isoastm52701-13.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5271'
@@ -587872,6 +588628,18 @@
     letter: D
   :file: data/astm-d5290.yaml
 - :id:
+    _type: pubid:astm:iso-dual-published
+    number: '52900'
+    publisher: ISO/ASTM
+    year: '2015'
+  :file: data/astm-isoastm52900-15.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '52901'
+    publisher: ISO/ASTM
+    year: '2016'
+  :file: data/astm-isoastm52901-16.yaml
+- :id:
     _type: pubid:astm:standard
     number: '5291'
     year: '2001'
@@ -587939,6 +588707,24 @@
     reapproval: R15
   :file: data/astm-d5291-10r15.yaml
 - :id:
+    _type: pubid:astm:iso-dual-published
+    number: '52910'
+    publisher: ISO/ASTM
+    year: '2017'
+  :file: data/astm-isoastm52910-17.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '52915'
+    publisher: ISO/ASTM
+    year: '2013'
+  :file: data/astm-isoastm52915-13.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '52915'
+    publisher: ISO/ASTM
+    year: '2016'
+  :file: data/astm-isoastm52915-16.yaml
+- :id:
     _type: pubid:astm:standard
     number: '5292'
     year: '1999'
@@ -587978,6 +588764,19 @@
     letter: D
     reapproval: R14
   :file: data/astm-d5292-99r14.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '52921'
+    publisher: ISO/ASTM
+    year: '2013'
+  :file: data/astm-isoastm52921-13.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '52921'
+    publisher: ISO/ASTM
+    year: '2013'
+    reapproval: R19
+  :file: data/astm-isoastm52921-13r19.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5293'
@@ -588300,6 +589099,13 @@
     letter: D
     reapproval: R12
   :file: data/astm-d5299-99r12e01.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '5299'
+    year: '1926'
+    letter: D
+    dual_m: true
+  :file: data/astm-d5299-d5299m-26.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5300'
@@ -591751,6 +592557,13 @@
     dual_m: true
     reapproval: R26
   :file: data/astm-d5379-d5379m-19r26.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '538'
+    year: '1982'
+    letter: A
+    dual_m: true
+  :file: data/astm-a538a538m-82.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5380'
@@ -597317,6 +598130,28 @@
     year: '2018'
     letter: D
   :file: data/astm-d5500-18.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '55000'
+    publisher: ANSI/ASTM/ISO
+    year: '2024'
+  :file: data/astm-ansiastmiso55000-24.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '55000'
+    publisher: ANSI/ASTM/ISO
+  :file: data/astm-ansiastmiso55000.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '55001'
+    publisher: ANSI/ASTM/ISO
+    year: '2024'
+  :file: data/astm-ansiastmiso55001-24.yaml
+- :id:
+    _type: pubid:astm:iso-dual-published
+    number: '55001'
+    publisher: ANSI/ASTM/ISO
+  :file: data/astm-ansiastmiso55001.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5501'
@@ -604049,6 +604884,13 @@
     year: '1953'
     letter: D
   :file: data/astm-d567-53.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '567'
+    year: '1984'
+    letter: A
+    dual_m: true
+  :file: data/astm-a567a567m-84.yaml
 - :id:
     _type: pubid:astm:standard
     number: '5670'
@@ -617342,6 +618184,14 @@
   :file: data/astm-d5981-96r08.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '5981'
+    year: '2018'
+    letter: D
+    dual_m: true
+    reapproval: R26
+  :file: data/astm-d5981-d5981m-18r26.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '5982'
     year: '2002'
     letter: D
@@ -620233,6 +621083,13 @@
     letter: D
     reapproval: R22
   :file: data/astm-d6049-03r22.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '605'
+    year: '1982'
+    letter: A
+    dual_m: true
+  :file: data/astm-a605a605m-82.yaml
 - :id:
     _type: pubid:astm:standard
     number: '6050'
@@ -630615,6 +631472,24 @@
   :file: data/astm-d6288-98r03.yaml
 - :id:
     _type: pubid:astm:standard
+    number: 62885-6
+    publisher: IEC/ASTM
+    year: '2018'
+  :file: data/astm-iec-astm62885-6-18.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: 62885-7
+    publisher: IEC/ASTM
+    year: '2020'
+  :file: data/astm-iec-astm62885-7-20.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: 62885-7
+    publisher: IEC/ASTM
+    year: '2022'
+  :file: data/astm-iec-astm62885-7-22.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '6289'
     year: '2003'
     letter: D
@@ -636553,6 +637428,13 @@
     year: '1988'
     letter: B
   :file: data/astm-b642-88e1.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '642'
+    year: '1990'
+    letter: A
+    dual_m: true
+  :file: data/astm-a642a642m-90.yaml
 - :id:
     _type: pubid:astm:standard
     number: '6420'
@@ -653176,6 +654058,14 @@
   :file: data/astm-a68-65.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '680'
+    edition: '1'
+    year: '1981'
+    letter: A
+    dual_m: true
+  :file: data/astm-a680a680m-81e1.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '6800'
     year: '2002'
     letter: D
@@ -659119,6 +660009,12 @@
   :file: data/astm-d6953.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '6953'
+    year: '1926'
+    letter: D
+  :file: data/astm-d6953-26.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '6954'
     year: '2004'
     letter: D
@@ -661257,6 +662153,13 @@
     number: '7015'
     letter: D
   :file: data/astm-d7015.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '7015'
+    year: '1926'
+    letter: D
+    dual_m: true
+  :file: data/astm-d7015-d7015m-26.yaml
 - :id:
     _type: pubid:astm:standard
     number: '7016'
@@ -669470,6 +670373,13 @@
   :file: data/astm-d7246-06r21.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '7246'
+    year: '2006'
+    letter: D
+    reapproval: R26
+  :file: data/astm-d7246-06r26.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '7247'
     year: '2006'
     letter: D
@@ -671530,6 +672440,13 @@
     number: '7309'
     letter: D
   :file: data/astm-d7309.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '731'
+    year: '1991'
+    letter: A
+    dual_m: true
+  :file: data/astm-a731a731m-91.yaml
 - :id:
     _type: pubid:astm:standard
     number: '7310'
@@ -682668,6 +683585,13 @@
   :file: data/astm-c766-84r88e1.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '766'
+    year: '1987'
+    letter: A
+    dual_m: true
+  :file: data/astm-a766a766m-87.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '7660'
     year: '2010'
     letter: D
@@ -691663,6 +692587,13 @@
   :file: data/astm-d8015-15r19.yaml
 - :id:
     _type: pubid:astm:standard
+    number: '8015'
+    year: '2015'
+    letter: D
+    reapproval: R26
+  :file: data/astm-d8015-15r26.yaml
+- :id:
+    _type: pubid:astm:standard
     number: '8016'
     year: '2015'
     letter: D
@@ -692741,6 +693672,13 @@
     year: '1993'
     letter: B
   :file: data/astm-b806-93.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '806'
+    year: '1988'
+    letter: A
+    dual_m: true
+  :file: data/astm-a806a806m-88.yaml
 - :id:
     _type: pubid:astm:standard
     number: '8060'
@@ -699084,6 +700022,15 @@
     year: '1968'
     letter: A
   :file: data/astm-a84-68.yaml
+- :id:
+    _type: pubid:astm:standard
+    number: '840'
+    edition: '1'
+    year: '1991'
+    letter: A
+    dual_m: true
+    reapproval: R96
+  :file: data/astm-a840a840m-91r96e1.yaml
 - :id:
     _type: pubid:astm:standard
     number: '8400'

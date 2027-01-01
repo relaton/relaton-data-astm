@@ -1,11 +1,11 @@
 {
   "version": 1,
   "index": "index-v2",
-  "sha256": "0d6cd7815636383a6a1aa1274a1c14b7a7303a0944bd2e06bc49b04cd7ed01f6",
-  "bytes": 890967,
-  "count": 110400,
-  "generated": "2026-12-30T21:34:13Z",
-  "source_revision": "1c99a58ce390e927a64a872d8ee5fa97de45d1e6",
-  "run_id": "52837612392",
+  "sha256": "057de8dfc3a536263f4063afd033b68ab410f0155249d75f5b8a415d3c985f0e",
+  "bytes": 892914,
+  "count": 110547,
+  "generated": "2027-01-01T22:04:21Z",
+  "source_revision": "5723f2e3bb7672fc6c3b5f5d4040ae0898bf6662",
+  "run_id": "53202114712",
   "repository": "relaton/relaton-data-astm"
 }
