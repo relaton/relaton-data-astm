@@ -1,14 +1,14 @@
 {
   "counts": {
-    "records_seen": 110650,
-    "records_enumerated": 110650,
-    "records_skipped": 110625,
-    "records_fetched": 25,
+    "records_seen": 110647,
+    "records_enumerated": 110647,
+    "records_skipped": 110507,
+    "records_fetched": 140,
     "records_unchanged": 0,
-    "records_written": 25,
+    "records_written": 140,
     "records_failed": 0,
-    "records_unindexed": 3,
-    "records_pruned": 0,
+    "records_unindexed": 0,
+    "records_pruned": 132,
     "prune_refused": 0,
     "collisions": 0,
     "sources_fetched": 0,
@@ -18,34 +18,415 @@
   "upstream_errors": {},
   "lists": {
     "failed": [],
-    "unindexed": [
+    "unindexed": [],
+    "pruned": [
       {
-        "file": "data/astm-e0255-07r14-e010114.yaml",
-        "id": "ASTM E0255-07R14-E010114",
-        "error": "Failed to match: expected one of [' ', 'e', 'E', '9TH', '8TH', '7TH', '6TH', '5TH', '4TH', '3RD', '2ND', '1ST', '#'] at line 1 char 17."
+        "file": "astm-10-1520-iec-astm62885-6-18"
       },
       {
-        "file": "data/astm-e1361-02r14e01-e010114.yaml",
-        "id": "ASTM E1361-02R14E01-E010114",
-        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ', '#'] at line 1 char 20."
+        "file": "astm-a0199-a0199"
       },
       {
-        "file": "data/astm-mnlds67d2016fm.yaml",
-        "id": "ASTM MNLDS67D2016FM",
-        "error": "Failed to match: expected one of ['TP', [\\x30-\\x39]] at line 1 char 9."
+        "file": "astm-a0284-a0284"
+      },
+      {
+        "file": "astm-a0430-a0430"
+      },
+      {
+        "file": "astm-a0441-a0441"
+      },
+      {
+        "file": "astm-a0442-a0442"
+      },
+      {
+        "file": "astm-a0486-a0486"
+      },
+      {
+        "file": "astm-a0538-a0538"
+      },
+      {
+        "file": "astm-a0557-a0557"
+      },
+      {
+        "file": "astm-a0567-a0567"
+      },
+      {
+        "file": "astm-a0605-a0605"
+      },
+      {
+        "file": "astm-a0658-a0658"
+      },
+      {
+        "file": "astm-a0680-a0680"
+      },
+      {
+        "file": "astm-a0695-90b95e01"
+      },
+      {
+        "file": "astm-a0731-a0731"
+      },
+      {
+        "file": "astm-a0766-a0766"
+      },
+      {
+        "file": "astm-a0791-a0791"
+      },
+      {
+        "file": "astm-a441a441m-85"
+      },
+      {
+        "file": "astm-a442a442m-90"
+      },
+      {
+        "file": "astm-a486a486m-84"
+      },
+      {
+        "file": "astm-a527a527m-90"
+      },
+      {
+        "file": "astm-a538a538m-82"
+      },
+      {
+        "file": "astm-a567a567m-84"
+      },
+      {
+        "file": "astm-a605a605m-82"
+      },
+      {
+        "file": "astm-a642a642m-90"
+      },
+      {
+        "file": "astm-a680a680m-81e1"
+      },
+      {
+        "file": "astm-a731a731m-91"
+      },
+      {
+        "file": "astm-a766a766m-87"
+      },
+      {
+        "file": "astm-a806a806m-88"
+      },
+      {
+        "file": "astm-a840a840m-91r96e1"
+      },
+      {
+        "file": "astm-ansiastmiso55000-24"
+      },
+      {
+        "file": "astm-ansiastmiso55000"
+      },
+      {
+        "file": "astm-ansiastmiso55001-24"
+      },
+      {
+        "file": "astm-ansiastmiso55001"
+      },
+      {
+        "file": "astm-b0567-98r09a"
+      },
+      {
+        "file": "astm-e0255-07r14-e010114"
+      },
+      {
+        "file": "astm-e1361-02r14e01-e010114"
+      },
+      {
+        "file": "astm-iec-astm62885-6-18"
+      },
+      {
+        "file": "astm-iec-astm62885-7-20"
+      },
+      {
+        "file": "astm-iec-astm62885-7-22"
+      },
+      {
+        "file": "astm-isoastm51026-15"
+      },
+      {
+        "file": "astm-isoastm51204-04"
+      },
+      {
+        "file": "astm-isoastm51205-09"
+      },
+      {
+        "file": "astm-isoastm51205-17"
+      },
+      {
+        "file": "astm-isoastm51261-02"
+      },
+      {
+        "file": "astm-isoastm51261-13"
+      },
+      {
+        "file": "astm-isoastm51275-02"
+      },
+      {
+        "file": "astm-isoastm51275-04"
+      },
+      {
+        "file": "astm-isoastm51275-13"
+      },
+      {
+        "file": "astm-isoastm51276-12"
+      },
+      {
+        "file": "astm-isoastm51310-02"
+      },
+      {
+        "file": "astm-isoastm51310-04"
+      },
+      {
+        "file": "astm-isoastm51310-04r12"
+      },
+      {
+        "file": "astm-isoastm51400-02"
+      },
+      {
+        "file": "astm-isoastm51400-03"
+      },
+      {
+        "file": "astm-isoastm51401-02"
+      },
+      {
+        "file": "astm-isoastm51401-03"
+      },
+      {
+        "file": "astm-isoastm51401-13"
+      },
+      {
+        "file": "astm-isoastm51431-02"
+      },
+      {
+        "file": "astm-isoastm51431-05"
+      },
+      {
+        "file": "astm-isoastm51538-09"
+      },
+      {
+        "file": "astm-isoastm51538-17"
+      },
+      {
+        "file": "astm-isoastm51539-02"
+      },
+      {
+        "file": "astm-isoastm51539-05"
+      },
+      {
+        "file": "astm-isoastm51539-05r13"
+      },
+      {
+        "file": "astm-isoastm51540-02"
+      },
+      {
+        "file": "astm-isoastm51540-04"
+      },
+      {
+        "file": "astm-isoastm51540-04r12"
+      },
+      {
+        "file": "astm-isoastm51607-02"
+      },
+      {
+        "file": "astm-isoastm51607-04"
+      },
+      {
+        "file": "astm-isoastm51607-13"
+      },
+      {
+        "file": "astm-isoastm51608-02"
+      },
+      {
+        "file": "astm-isoastm51608-05"
+      },
+      {
+        "file": "astm-isoastm51608-15"
+      },
+      {
+        "file": "astm-isoastm51631-02"
+      },
+      {
+        "file": "astm-isoastm51631-03"
+      },
+      {
+        "file": "astm-isoastm51631-13"
+      },
+      {
+        "file": "astm-isoastm51649-02"
+      },
+      {
+        "file": "astm-isoastm51649-05"
+      },
+      {
+        "file": "astm-isoastm51649-15"
+      },
+      {
+        "file": "astm-isoastm51650-02"
+      },
+      {
+        "file": "astm-isoastm51650-05"
+      },
+      {
+        "file": "astm-isoastm51650-13"
+      },
+      {
+        "file": "astm-isoastm51702-02"
+      },
+      {
+        "file": "astm-isoastm51702-04"
+      },
+      {
+        "file": "astm-isoastm51702-13"
+      },
+      {
+        "file": "astm-isoastm51707-02"
+      },
+      {
+        "file": "astm-isoastm51707-05"
+      },
+      {
+        "file": "astm-isoastm51707-15"
+      },
+      {
+        "file": "astm-isoastm51818-09"
+      },
+      {
+        "file": "astm-isoastm51818-13"
+      },
+      {
+        "file": "astm-isoastm51900-09"
+      },
+      {
+        "file": "astm-isoastm51900-97"
+      },
+      {
+        "file": "astm-isoastm51939-02"
+      },
+      {
+        "file": "astm-isoastm51939-05"
+      },
+      {
+        "file": "astm-isoastm51939-05r13"
+      },
+      {
+        "file": "astm-isoastm51939-17"
+      },
+      {
+        "file": "astm-isoastm51940-02"
+      },
+      {
+        "file": "astm-isoastm51940-04"
+      },
+      {
+        "file": "astm-isoastm51940-13"
+      },
+      {
+        "file": "astm-isoastm51956-02"
+      },
+      {
+        "file": "astm-isoastm51956-05"
+      },
+      {
+        "file": "astm-isoastm51956-13"
+      },
+      {
+        "file": "astm-isoastm52116-02"
+      },
+      {
+        "file": "astm-isoastm52116-13"
+      },
+      {
+        "file": "astm-isoastm52303-15"
+      },
+      {
+        "file": "astm-isoastm52628-13"
+      },
+      {
+        "file": "astm-isoastm52701-13"
+      },
+      {
+        "file": "astm-isoastm52900-15"
+      },
+      {
+        "file": "astm-isoastm52901-16"
+      },
+      {
+        "file": "astm-isoastm52910-17"
+      },
+      {
+        "file": "astm-isoastm52915-13"
+      },
+      {
+        "file": "astm-isoastm52915-16"
+      },
+      {
+        "file": "astm-isoastm52921-13"
+      },
+      {
+        "file": "astm-isoastm52921-13r19"
+      },
+      {
+        "file": "astm-mnlds67d2016fm"
+      },
+      {
+        "file": "astm-naceastmg0031-12"
+      },
+      {
+        "file": "astm-naceastmg0031-12a"
+      },
+      {
+        "file": "astm-naceastmg0031-72r04"
+      },
+      {
+        "file": "astm-naceastmg0031-72r99"
+      },
+      {
+        "file": "astm-naceastmg0193-09"
+      },
+      {
+        "file": "astm-naceastmg0193-09a"
+      },
+      {
+        "file": "astm-naceastmg0193-10"
+      },
+      {
+        "file": "astm-naceastmg0193-10a"
+      },
+      {
+        "file": "astm-naceastmg0193-10b"
+      },
+      {
+        "file": "astm-naceastmg0193-11"
+      },
+      {
+        "file": "astm-naceastmg0193-11a"
+      },
+      {
+        "file": "astm-naceastmg0193-12"
+      },
+      {
+        "file": "astm-naceastmg0193-12a"
+      },
+      {
+        "file": "astm-naceastmg0193-12b"
+      },
+      {
+        "file": "astm-naceastmg0193-12c"
+      },
+      {
+        "file": "astm-naceastmg0193-12d"
       }
     ],
-    "pruned": [],
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2027-01-01T21:27:19+00:00",
-  "finished_at": "2027-01-01T22:00:38+00:00",
-  "duration_seconds": 1998.668,
+  "started_at": "2027-01-01T22:05:09+00:00",
+  "finished_at": "2027-01-01T22:36:45+00:00",
+  "duration_seconds": 1895.989,
   "version": 1,
   "dataset": "astm",
   "repository": "relaton/relaton-data-astm",
-  "run_id": "53202114712",
+  "run_id": "53205090843",
   "source_revision": "5723f2e3bb7672fc6c3b5f5d4040ae0898bf6662",
   "options": {
     "output": ".",
@@ -55,7 +436,7 @@
     "force": false,
     "prune": true,
     "workers": 4,
-    "delay": 0.5,
+    "delay": 1.5,
     "rows_file": null,
     "since": null,
     "index_name": null,
@@ -70,9 +451,9 @@
     "throttled": 0
   },
   "pacing": {
-    "gap": 0.5,
+    "gap": 1.5,
     "requests": 112,
-    "slept": 0.0,
+    "slept": 0.152,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false
